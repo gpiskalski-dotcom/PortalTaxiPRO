@@ -1,8 +1,8 @@
-// Artykuł: interpretacja GIP — kierowca na JDG jako pracownik (1.12.2026)
+// Artykuł: interpretacja GIP — kierowca na JDG jako pracownik (30.11.2026)
 module.exports = {
   "id": "p70",
-  "pub": "2026-12-01T10:00:00+01:00",
-  "date": "1 grudnia 2026",
+  "pub": "2026-11-30T22:45:00+01:00",
+  "date": "30 listopada 2026",
   "cat": "regulacje-ue",
   "cats": [
     "regulacje-ue",

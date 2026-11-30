@@ -1,4 +1,4 @@
-// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-11-30T21:43:50.754Z (build/build.js).
+// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-11-30T21:49:20.306Z (build/build.js).
 // Artykuł z polem pub (ISO) pojawia się w serwisie dopiero od tej chwili (harmonogram publikacji).
 
 const PRO = {
@@ -52,8 +52,8 @@ const PRO = {
   "articles": [
     {
       "id": "p70",
-      "pub": "2026-12-01T10:00:00+01:00",
-      "date": "1 grudnia 2026",
+      "pub": "2026-11-30T22:45:00+01:00",
+      "date": "30 listopada 2026",
       "cat": "regulacje-ue",
       "cats": [
         "regulacje-ue",
