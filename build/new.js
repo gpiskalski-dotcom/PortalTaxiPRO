@@ -9,6 +9,7 @@ module.exports = [
   title: 'Dyrektywa platformowa: Polska nie zdąży na 2 grudnia',
   lead: 'Projekt ustawy wdrażającej dyrektywę 2024/2831 wciąż czeka na przyjęcie przez rząd. Termin transpozycji mija 2 grudnia 2026 r. Co przewiduje projekt i co oznacza dla platform i partnerów flotowych.',
   body: [
+    '> Aktualizacja 9 grudnia 2026 r.: termin wdrożenia minął 2 grudnia, a Polska nie ma ustawy. Kolejne kroki, stanowiska stron i stan wdrożenia w UE opisujemy na bieżąco w [artykule live](@p71).',
     'Polska nie wdroży dyrektywy o pracy platformowej w terminie. Państwa UE mają czas do 2 grudnia 2026 r., a polski projekt ustawy (UC160) wciąż czeka na przyjęcie przez rząd. Po nim musi przejść jeszcze przez Sejm i Senat oraz zostać podpisany przez prezydenta.',
     '## Gdzie jest projekt',
     'Projekt ustawy o wykonywaniu pracy za pośrednictwem cyfrowych platform pracy przygotowało Ministerstwo Rodziny, Pracy i Polityki Społecznej. Trafił do wykazu prac legislacyjnych rządu 4 sierpnia 2026 r., a jego tekst opublikowano 6 sierpnia. Według wykazu Rada Ministrów ma go przyjąć w IV kwartale 2026 r. Ustawa ma wejść w życie około miesiąca po publikacji (stan na 4.11.2026).',
@@ -311,4 +312,6 @@ module.exports = [
 require('./new_p68.js'),
 require('./new_p69.js'),
 require('./new_p70.js'),
+require('./new_p71.js'),
+require('./new_p72.js'),
 ];

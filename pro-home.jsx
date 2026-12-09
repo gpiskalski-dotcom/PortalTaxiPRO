@@ -108,7 +108,7 @@ const ArticleRow = ({ a, onOpen }) => {
               <span style={{ fontFamily: T.ui, fontWeight: 700, fontSize: 11, color: T.ink, background: T.yellow, padding: '3px 8px', letterSpacing: '0.06em', textTransform: 'uppercase', whiteSpace: 'nowrap' }}>{window.t('Przegląd prasy')}</span>
               <span style={{ fontFamily: T.ui, fontSize: 12.5, color: T.ink2, fontWeight: 600, fontStyle: 'italic' }}>{a.source}</span>
             </> :
-          <window.Badge cat={a.cat} small />}
+          <><window.LiveBadge a={a} small /><window.Badge cat={a.cat} small /></>}
           <span style={{ fontFamily: T.mono, fontSize: 11, letterSpacing: '0.04em', color: T.inkFaint }}>{a.date}</span>
         </div>
         <h3 style={{ fontFamily: T.ui, fontWeight: 800, fontSize: 21, lineHeight: 1.2, letterSpacing: '-0.015em', color: T.ink, margin: '0 0 8px', transition: 'color .15s' }}>
@@ -157,7 +157,7 @@ const SideTabs = ({ onOpen }) => {
             <span style={{ fontFamily: T.mono, fontWeight: 500, fontSize: 11, letterSpacing: '0.03em', color: window.catColor(a.cat), lineHeight: 1.25 }}>{a.date.replace(/^(\d+)\s+(\w{3})\w*/, '$1 $2')}</span> :
             <span style={{ fontFamily: T.mono, fontWeight: 800, fontSize: 16, color: T.goldText, lineHeight: 1 }}>{idx + 1}</span>}
               <div>
-                <div style={{ fontFamily: T.ui, fontWeight: 600, fontSize: 14, lineHeight: 1.3, color: T.ink }}>{a.title}</div>
+                <div style={{ fontFamily: T.ui, fontWeight: 600, fontSize: 14, lineHeight: 1.3, color: T.ink }}>{a.live && <span style={{ color: '#c8102e', fontWeight: 800 }}>● {window.t('NA ŻYWO')} · </span>}{a.title}</div>
               </div>
             </div>
           )}
@@ -272,6 +272,7 @@ const HeroLead = ({ onOpen }) => {
           </div>
           <div style={{ fontFamily: T.mono, fontSize: 10, letterSpacing: '0.1em', color: T.inkFaint, margin: '8px 0 16px' }}>{(lead.imgHomeCaption || lead.imgCaption || window.t('Fot. materiały własne')).toUpperCase()}</div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14 }}>
+            <window.LiveBadge a={lead} small />
             <window.Badge cat={lead.cat} small />
             <span style={{ fontFamily: T.mono, fontSize: 11, letterSpacing: '0.04em', color: T.inkFaint }}>{lead.date} · {lead.read} MIN</span>
           </div>

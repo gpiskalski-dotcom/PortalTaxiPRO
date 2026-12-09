@@ -89,6 +89,10 @@ const ProBlock = ({ p }) => {
   const T = window.T;
   const txt = String(p);
   const lines = txt.split('\n');
+  if (/^###\s/.test(txt)) {
+    // wpis w artykule live / podtytuł 3. stopnia
+    return <h3 style={{ fontFamily: T.ui, fontWeight: 800, fontSize: 17, letterSpacing: '-0.005em', color: T.ink, margin: '28px 0 8px', paddingLeft: 12, borderLeft: '4px solid #c8102e' }}>{proInline(txt.replace(/^###\s+/, ''))}</h3>;
+  }
   if (/^#{2,3}\s/.test(txt) || /^\d+\.\s/.test(txt)) {
     const h = txt.replace(/^#{2,3}\s+/, '').replace(/^\d+\.\s+/, '');
     return <h2 style={{ fontFamily: T.ui, fontWeight: 800, fontSize: 20, letterSpacing: '-0.01em', color: T.ink, margin: '32px 0 12px' }}>{proInline(h)}</h2>;
@@ -143,7 +147,7 @@ const ArticlePage = ({ article, onOpen, onNav, onOpenAI }) => {
 
       <div className="pro-article-grid" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,760px) 1fr', gap: 56, padding: '24px 0 0' }}>
         <article>
-          <div style={{ marginBottom: 16 }}><window.Badge cat={article.cat} /></div>
+          <div style={{ marginBottom: 16, display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap' }}><window.LiveBadge a={article} /><window.Badge cat={article.cat} /></div>
           <h1 style={{ fontFamily: T.ui, fontWeight: 800, fontSize: 38, lineHeight: 1.12, letterSpacing: '-0.025em', color: T.ink, margin: '0 0 18px' }}>
             {article.title}
           </h1>
@@ -159,7 +163,7 @@ const ArticlePage = ({ article, onOpen, onNav, onOpenAI }) => {
               window.t('Redakcja PortalTaxiPRO')}
             </span>
             <span style={{ width: 3, height: 3, borderRadius: '50%', background: T.inkSoft }} />
-            <span style={{ fontFamily: T.mono, fontSize: 11.5, letterSpacing: '0.03em', color: T.inkSoft }}>{article.date}</span>
+            <span style={{ fontFamily: T.mono, fontSize: 11.5, letterSpacing: '0.03em', color: T.inkSoft }}>{article.date}{article.live && article.updated ? ' · ' + window.t('aktualizacja') + ' ' + window.proLiveTime(article.updated) : ''}</span>
             <span style={{ width: 3, height: 3, borderRadius: '50%', background: T.inkSoft }} />
             <span style={{ fontFamily: T.mono, fontSize: 11.5, letterSpacing: '0.03em', color: T.inkSoft }}>{article.read} {window.t('min czytania')}</span>
           </div>

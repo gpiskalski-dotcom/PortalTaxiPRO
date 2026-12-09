@@ -56,6 +56,23 @@ const Badge = ({ cat, small }) => (
 );
 window.Badge = Badge;
 
+// ===== Etykieta artykułu aktualizowanego na żywo (pole live: true, updated: ISO) =====
+const proLiveTime = (iso) => {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  const pad = (n) => String(n).padStart(2, '0');
+  return pad(d.getDate()) + '.' + pad(d.getMonth() + 1) + ', ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+};
+window.proLiveTime = proLiveTime;
+const LiveBadge = ({ a, small }) => !a || !a.live ? null : (
+  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7, fontFamily: T.mono, fontWeight: 700, fontSize: small ? 10 : 11, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#fff', background: '#c8102e', padding: small ? '4px 8px' : '5px 9px', borderRadius: 5, whiteSpace: 'nowrap' }}>
+    <span className="pro-live-dot" style={{ width: 7, height: 7, borderRadius: '50%', background: '#fff', display: 'inline-block' }} />
+    {window.t('Na żywo')}{a.updated ? ' · ' + proLiveTime(a.updated) : ''}
+  </span>
+);
+window.LiveBadge = LiveBadge;
+
 // ===== Top utility bar =====
 const ProTopBar = ({ onNav }) => (
   <div style={{ background: T.ink, color: '#cfcabc' }}>

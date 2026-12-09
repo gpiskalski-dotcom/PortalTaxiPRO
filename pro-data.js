@@ -1,4 +1,4 @@
-// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-11-30T21:49:20.306Z (build/build.js).
+// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-09T12:45:04.071Z (build/build.js).
 // Artykuł z polem pub (ISO) pojawia się w serwisie dopiero od tej chwili (harmonogram publikacji).
 
 const PRO = {
@@ -50,6 +50,106 @@ const PRO = {
     }
   ],
   "articles": [
+    {
+      "id": "p71",
+      "pub": "2026-12-09T13:30:00+01:00",
+      "updated": "2026-12-09T13:44:00+01:00",
+      "live": true,
+      "featured": true,
+      "hot": true,
+      "date": "9 grudnia 2026",
+      "cat": "regulacje-ue",
+      "cats": [
+        "regulacje-ue",
+        "rynek-polski"
+      ],
+      "img": "pro/n-live-dyrektywa-bolt-warszawa.jpg",
+      "imgCaption": "Samochód z oznaczeniem Bolt w Warszawie, 31 maja 2024 r. (zdjęcie archiwalne, ilustracyjne). Fot. Raf24 / Wikimedia Commons, CC BY 4.0",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Wdrażanie dyrektywy platformowej na żywo: etap prac w Polsce, kto już wdrożył, stanowiska stron",
+      "lead": "Termin wdrożenia dyrektywy (UE) 2024/2831 minął 2 grudnia 2026 r. Polska nie ma ustawy, a projekt UC160 jest w uzgodnieniach w komitetach Rady Ministrów. W tym artykule zapisujemy na bieżąco kolejne kroki: etap prac, treść projektu, stanowiska stron i stan wdrożenia w innych państwach UE.",
+      "body": [
+        "> Ostatnia aktualizacja: 9 grudnia 2026 r., 13:44. Najnowsze wpisy są na górze. Projekt ustawy nie jest obowiązującym prawem.",
+        "## Stan w skrócie",
+        "| | Stan na 9.12.2026 |\n| --- | --- |\n| Termin wdrożenia dyrektywy | minął 2.12.2026 (art. 29 dyrektywy) |\n| Polska — etap | projekt UC160 (druga wersja z 23.11) w uzgodnieniach w komitetach Rady Ministrów; przed nim przyjęcie przez rząd, Sejm, Senat i podpis prezydenta |\n| Polska — termin przyjęcia przez rząd | brak nowej daty; wykaz prac wskazywał IV kw. 2026 |\n| Państwa, które zdążyły (wg ETUC) | Słowacja, Włochy, Estonia, Litwa |\n| Główne spory w Polsce | definicje, domniemanie stosunku pracy, uprawnienia PIP, kary |",
+        "## Wpisy",
+        "### 9 grudnia 2026, 13:44 — tydzień po terminie",
+        "Etap prac nad UC160 się nie zmienił. Rząd nie podał daty przyjęcia projektu. W tym artykule będziemy zapisywać kolejne kroki: stanowiska komitetów, przyjęcie projektu przez Radę Ministrów i numer druku sejmowego.",
+        "### 4 grudnia 2026 — siedem organizacji pracodawców chce wstrzymania prac",
+        "Organizacje pracodawców z Rady Dialogu Społecznego — BCC, Federacja Przedsiębiorców Polskich, Konfederacja Lewiatan, Związek Przedsiębiorców i Pracodawców, Pracodawcy RP, Związek Rzemiosła Polskiego i Polskie Towarzystwo Gospodarcze — zaapelowały o wstrzymanie rządowych prac nad projektem i merytoryczne konsultacje z partnerami społecznymi. Według Lewiatana druga wersja nie uwzględnia większości uwag zgłoszonych w opiniowaniu, a rozwiązania dotyczące definicji, domniemania stosunku pracy, uprawnień PIP i przetwarzania danych są niejasne i nieproporcjonalne do celów dyrektywy ([Lewiatan, 4.12.2026](https://lewiatan.org/pracodawcy-apeluja-o-wstrzymanie-prac-nad-ustawa-o-pracy-platformowej/)).",
+        "Tego samego dnia [Prawo.pl](https://www.prawo.pl/kadry/przedsiebiorcy-nie-wiedza-kto-bedzie-podlegal-pod-przepisy-o-pracy-platformowej,1559375.html) opisało uwagi resortów do drugiej wersji. Ministerstwo Sprawiedliwości podtrzymało uwagę, że projekt nie uzasadnia wyboru odpowiedzialności wykroczeniowej zamiast kar administracyjnych (art. 51), i przypomniało, że dyrektywa tego nie wymaga. Rządowe Centrum Legislacyjne przesłało pisma 1 i 2 grudnia, a zgłaszający utrzymali rozbieżności zapisane w protokole.",
+        "### 2 grudnia 2026 — termin minął. Według ETUC zdążyły cztery państwa",
+        "Europejska Konfederacja Związków Zawodowych podała, że terminu dotrzymały tylko Słowacja, Włochy, Estonia i Litwa, a 23 państwa go nie dotrzymały ([Agence Europe, 2.12.2026](https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc)). Zestawienia różnią się metodą: tracker DLA Piper z 1 listopada wskazywał tylko Słowację jako państwo z ostateczną ustawą. O Słowacji pisaliśmy w listopadzie: [Słowacja pierwsza z ustawą platformową](/artykul/p55-slowacja-pierwsza-z-ustawa-platformowa-gdzie-jest-reszta-ue).",
+        "### 1 grudnia 2026 — koniec uwag resortów",
+        "Minął termin zgłaszania uwag do drugiej wersji projektu w Komitecie do Spraw Europejskich (1 grudnia, godz. 10:00).",
+        "### 23–24 listopada 2026 — druga wersja projektu",
+        "Na stronach Rządowego Centrum Legislacji opublikowano drugą wersję projektu UC160. Projekt trafił do Komitetu do Spraw Europejskich i Komitetu Rady Ministrów do Spraw Cyfryzacji ([Prawo.pl, 24.11.2026](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html)).",
+        "### 17 listopada 2026 — raport PZPA",
+        "Polski Związek Partnerów Aplikacyjnych opublikował raport o branży ride-hailingu z propozycją rejestru pośredników i zabezpieczenia finansowego. Omówienie: [raport PZPA](/artykul/p69-partnerzy-flotowi-chca-rejestru-posrednikow-i-600-tys-zl-zabezpieczeni).",
+        "### Wrzesień 2026 — stanowiska w konsultacjach",
+        "Związek Przedsiębiorców i Pracodawców (4.09) poparł cele dyrektywy, ale zgłosił uwagi do projektu ([ZPP](https://zpp.net.pl/stanowisko-zpp-do-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/)). Konfederacja Lewiatan przedstawiła stanowisko z tabelą uwag 10 września ([Lewiatan](https://lewiatan.org/praca-za-posrednictwem-cyfrowych-platform-stanowisko-lewiatana/)). Prezydium Komisji Krajowej NSZZ „Solidarność” (decyzja nr 99/26) poparło projekt warunkowo i podkreśliło, że domniemanie ma być wzruszalnym domniemaniem prawnym, a nie tylko przerzuceniem ciężaru dowodu ([Solidarność](https://www.solidarnosc.org.pl/dok/wp-content/uploads/2026/09/Decyzja_Prezydium_KK_nr_99-26.pdf)).",
+        "### 4–6 sierpnia 2026 — projekt UC160 w wykazie prac i w konsultacjach",
+        "Ministerstwo Rodziny, Pracy i Polityki Społecznej wpisało projekt do wykazu prac legislacyjnych rządu, a 6 sierpnia jego tekst trafił do konsultacji. Szczegóły: [Dyrektywa platformowa: Polska nie zdąży na 2 grudnia](/artykul/p54-dyrektywa-platformowa-polska-nie-zdazy-na-2-grudnia).",
+        "## Co jest w projekcie (druga wersja z 23.11.2026)",
+        "Opis według omówień [Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html) i [Finwire](https://finwire.pl/artykuly/praca-platformowa-projekt-ustawy-uc160-grzywny-2000-60000-zl); numery artykułów mogą się zmienić w kolejnych wersjach.",
+        "- **Domniemanie stosunku pracy (art. 10):** powstaje, gdy osoba wykonująca pracę lub jej przedstawiciele uprawdopodobnią, że platforma albo pośrednik sprawuje kierownictwo, w tym kontrolę; działa niezależnie od nazwy umowy; obalić je musi platforma lub pośrednik.\n- **Pośrednicy:** kierowca rozliczany przez pośrednika (np. partnera flotowego) nie jest wyłączony; domniemanie może dotyczyć platformy albo pośrednika.\n- **Tryb przed PIP:** wniosek wykonawcy albo kontrola → 14 dni na obalenie domniemania → decyzja okręgowego inspektora pracy → odwołanie do sądu pracy w ciągu miesiąca.\n- **Kary (art. 51):** grzywny od 2 tys. do 60 tys. zł.\n- **Umowy trwające (art. 55):** domniemanie stosuje się „wyłącznie do okresu trwania umowy liczonego od dnia 2 grudnia 2026 r.”.\n- **Wejście w życie (art. 57):** miesiąc po publikacji; ocena skutków regulacji zakłada 2027 r.",
+        "## Stanowiska stron",
+        "| Strona | Stanowisko | Źródło |\n| --- | --- | --- |\n| 7 organizacji pracodawców z RDS | wstrzymać prace i przeprowadzić konsultacje | apel, 4.12.2026 |\n| Konfederacja Lewiatan | definicje i domniemanie niejasne, ryzyko reklasyfikacji umów w wielu branżach | stanowisko 10.09, apel 4.12 |\n| ZPP | popiera cele dyrektywy, krytykuje szczegóły projektu | stanowisko 4.09 |\n| NSZZ „Solidarność” | warunkowe poparcie; domniemanie jako realne domniemanie prawne | decyzja Prezydium KK 99/26 |\n| Ministerstwo Sprawiedliwości | brak uzasadnienia dla odpowiedzialności wykroczeniowej zamiast kar administracyjnych | Prawo.pl, 4.12 |\n| PZPA (partnerzy aplikacyjni) | rejestr pośredników i zabezpieczenie finansowe | raport, 17.11 |\n| Platformy (Uber, Bolt, Freenow) | w grudniu nie znaleźliśmy nowych publicznych stanowisk | — |",
+        "## Stan wdrożenia w UE",
+        "| Państwo | Stan |\n| --- | --- |\n| Słowacja | ustawa uchwalona 23.09.2026, obowiązuje od 2.12.2026 |\n| Włochy | dekret wdrażający, obowiązuje od 2.12.2026 |\n| Estonia, Litwa | wdrożenie w terminie według ETUC |\n| Niemcy, Luksemburg, Polska | projekty, bez uchwalonej ustawy |\n| Francja | przyznała, że nie zdąży |",
+        "Kontekst dla flot: [GIP o kierowcy na działalności](/artykul/p70-gip-kierowca-na-dzialalnosci-moze-byc-pracownikiem-co-przesadzilo-w-in) i [konsolidacja rynku pośredników](/artykul/p59-znikaja-firmy-taksowkowe-rosna-posrednicy-konsolidacja-rynku-w-2026-ro).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 9.12.2026."
+      ],
+      "sources": [
+        "EUR-Lex — Dyrektywa (UE) 2024/2831 — https://eur-lex.europa.eu/eli/dir/2024/2831/oj",
+        "KPRM — karta projektu UC160 — https://www.gov.pl/web/premier/projekt-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy",
+        "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "Prawo.pl — Przedsiębiorcy nie wiedzą, kto będzie podlegał pod przepisy o pracy platformowej, 4.12.2026 — https://www.prawo.pl/kadry/przedsiebiorcy-nie-wiedza-kto-bedzie-podlegal-pod-przepisy-o-pracy-platformowej,1559375.html",
+        "Finwire — Ustawa o pracy platformowej z grzywnami do 60 000 zł mimo krytyki, 3.12.2026 — https://finwire.pl/artykuly/praca-platformowa-projekt-ustawy-uc160-grzywny-2000-60000-zl",
+        "Konfederacja Lewiatan — Pracodawcy apelują o wstrzymanie prac nad ustawą o pracy platformowej, 4.12.2026 — https://lewiatan.org/pracodawcy-apeluja-o-wstrzymanie-prac-nad-ustawa-o-pracy-platformowej/",
+        "Konfederacja Lewiatan — stanowisko do UC160, 10.09.2026 — https://lewiatan.org/praca-za-posrednictwem-cyfrowych-platform-stanowisko-lewiatana/",
+        "ZPP — stanowisko do UC160, 4.09.2026 — https://zpp.net.pl/stanowisko-zpp-do-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/",
+        "NSZZ „Solidarność” — decyzja Prezydium KK nr 99/26 — https://www.solidarnosc.org.pl/dok/wp-content/uploads/2026/09/Decyzja_Prezydium_KK_nr_99-26.pdf",
+        "Agence Europe — Only four Member States transposed EU Platform Work Directive on time, says ETUC, 2.12.2026 — https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc",
+        "DLA Piper — Updated tracker for the European Platform Work Directive, 1.11.2026 — https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/updated-tracker-for-the-european-platform-work-directive",
+        "Wikimedia Commons — Škoda Bolt WAW.jpg, Raf24, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:%C5%A0koda_Bolt_WAW.jpg"
+      ],
+      "read": 5
+    },
+    {
+      "id": "p72",
+      "pub": "2026-12-09T13:25:00+01:00",
+      "date": "9 grudnia 2026",
+      "cat": "przeglad-prasy",
+      "cats": [
+        "przeglad-prasy",
+        "rynek-polski",
+        "regulacje-ue"
+      ],
+      "img": "pro/n-przeglad-listopad-freenow.jpg",
+      "imgCaption": "Taksówka Freenow we Wrocławiu, 26 kwietnia 2024 r. (zdjęcie archiwalne, ilustracyjne). Fot. Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Listopad 2026 w branży: druga wersja ustawy platformowej, Lyft zamiast Freenow, raport PZPA",
+      "lead": "W listopadzie rząd opublikował drugą wersję projektu ustawy platformowej, Lyft zapowiedział zastąpienie marki Freenow w Polsce, a partnerzy flotowi przedstawili własne propozycje regulacji. Najważniejsze wydarzenia miesiąca.",
+      "body": [
+        "Listopad zamknął się przed upływem terminu wdrożenia dyrektywy platformowej (2 grudnia). Najważniejsze dla flot były druga wersja projektu UC160, zapowiedź zmiany marki Freenow na Lyft oraz raport Polskiego Związku Partnerów Aplikacyjnych. Dalsze wydarzenia wokół dyrektywy opisujemy na bieżąco w [artykule live](/artykul/p71-wdrazanie-dyrektywy-platformowej-na-zywo-etap-prac-w-polsce-kto-juz-wd).",
+        "## Regulacje",
+        "- **4–6 listopada — UC160 i UD431.** Opisaliśmy, dlaczego Polska nie zdąży z ustawą platformową na 2 grudnia, oraz projekt UD431 Ministerstwa Infrastruktury (ogólnopolski identyfikator kierowcy, OC taksówki, obowiązki pośredników). Szczegóły: [dyrektywa platformowa](/artykul/p54-dyrektywa-platformowa-polska-nie-zdazy-na-2-grudnia), [projekt UD431](/artykul/p56-projekt-ud431-identyfikator-kierowcy-oc-taksowki-i-nowe-obowiazki-posr).\n- **5 listopada — Słowacja.** Pierwsze państwo UE z ustawą wdrażającą dyrektywę w całości. Szczegóły: [Słowacja pierwsza z ustawą](/artykul/p55-slowacja-pierwsza-z-ustawa-platformowa-gdzie-jest-reszta-ue).\n- **23–24 listopada — druga wersja UC160.** Projekt trafił do Komitetu do Spraw Europejskich i Komitetu Rady Ministrów do Spraw Cyfryzacji; resorty mogły zgłaszać uwagi do 1 grudnia ([Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html)).\n- **30 listopada — interpretacja GIP.** Główny Inspektor Pracy uznał, że kierowcy na działalności gospodarczej w ocenianym przypadku powinni mieć umowę o pracę. Szczegóły: [GIP o kierowcy na B2B](/artykul/p70-gip-kierowca-na-dzialalnosci-moze-byc-pracownikiem-co-przesadzilo-w-in).",
+        "## Platformy i rynek",
+        "- **3–5 listopada — Lyft zamiast Freenow.** Lyft, właściciel Freenow, zapowiedział zastąpienie marki w Polsce w I kwartale 2027 r. Szczegóły: [Lyft wchodzi do Polski](/artykul/p68-lyft-wchodzi-do-polski-freenow-zmienia-sie-w-lyft-co-to-oznacza-dla-fl).\n- **4 listopada — Bolt Drive.** Pierwsza własna flota platformy w Polsce (wynajem aut na minuty w Warszawie). Szczegóły: [Bolt Drive](/artykul/p57-bolt-drive-w-warszawie-pierwsza-wlasna-flota-platformy-w-polsce).\n- **10 listopada — konsolidacja.** W I półroczu 2026 r. z rejestrów wykreślono ok. 1,2 tys. firm taksówkowych; rosną pośrednicy flotowi. Szczegóły: [konsolidacja rynku](/artykul/p59-znikaja-firmy-taksowkowe-rosna-posrednicy-konsolidacja-rynku-w-2026-ro).\n- **16 listopada — Bolt w Bolesławcu.** Lokalny portal informował o starcie przewozów Bolt w Bolesławcu ([bolec.info](https://www.bolec.info/boleslawiec/informacje/kategoria/45895/przewozy-bolt-w-boleslawcu-od-16-listopada-czy-to-koniec-zwyklych-taksowek-bedzie-taniej-czy-drozej)).",
+        "## Branża i bezpieczeństwo",
+        "- **9 listopada — kontrole.** Fałszywe prawa jazdy i kierowcy bez uprawnień w kontrolach przewozów na aplikację. Szczegóły: [wyniki kontroli](/artykul/p65-falszywe-prawa-jazdy-i-kierowcy-bez-uprawnien-co-wykazaly-kontrole-prz).\n- **16–19 listopada — PZPA.** Związek partnerów aplikacyjnych podwoił liczbę członków i 17 listopada opublikował raport z propozycją rejestru pośredników i zabezpieczenia finansowego. Szczegóły: [PZPA](/artykul/p58-pzpa-podwoil-liczbe-czlonkow-zwiazek-partnerow-aplikacyjnych-przed-ust), [raport PZPA](/artykul/p69-partnerzy-flotowi-chca-rejestru-posrednikow-i-600-tys-zl-zabezpieczeni).",
+        "## Zagranica",
+        "- **12 listopada — robotaxi w Europie.** Zagrzeb ma już przejazdy, Monachium i Madryt czekają. Szczegóły: [robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce).\n- **13 listopada — Monachium.** Sąd wstrzymał miejskie ceny minimalne dla Ubera i Bolta. Szczegóły: [wyrok w Monachium](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta).",
+        "Poprzednie przeglądy: [wrzesień i październik](/artykul/p62-wrzesien-i-pazdziernik-2026-w-branzy-slowacja-ceny-paliw-wyrok-w-monac), [sierpień](/artykul/p61-sierpien-2026-w-branzy-projekt-ustawy-platformowej-i-robotaxi-w-europi), [lipiec](/artykul/p60-lipiec-2026-w-branzy-projekt-ud431-kontrole-w-warszawie-zwolnienia-w-p)."
+      ],
+      "sources": [
+        "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "bolec.info — Przewozy Bolt w Bolesławcu od 16 listopada — https://www.bolec.info/boleslawiec/informacje/kategoria/45895/przewozy-bolt-w-boleslawcu-od-16-listopada-czy-to-koniec-zwyklych-taksowek-bedzie-taniej-czy-drozej",
+        "Wikimedia Commons — FreeNow, Wroclaw (P1180339).jpg, Matti Blume, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:FreeNow%2C_Wroclaw_(P1180339).jpg"
+      ],
+      "read": 2
+    },
     {
       "id": "p70",
       "pub": "2026-11-30T22:45:00+01:00",
@@ -507,6 +607,7 @@ const PRO = {
       "title": "Dyrektywa platformowa: Polska nie zdąży na 2 grudnia",
       "lead": "Projekt ustawy wdrażającej dyrektywę 2024/2831 wciąż czeka na przyjęcie przez rząd. Termin transpozycji mija 2 grudnia 2026 r. Co przewiduje projekt i co oznacza dla platform i partnerów flotowych.",
       "body": [
+        "> Aktualizacja 9 grudnia 2026 r.: termin wdrożenia minął 2 grudnia, a Polska nie ma ustawy. Kolejne kroki, stanowiska stron i stan wdrożenia w UE opisujemy na bieżąco w [artykule live](/artykul/p71-wdrazanie-dyrektywy-platformowej-na-zywo-etap-prac-w-polsce-kto-juz-wd).",
         "Polska nie wdroży dyrektywy o pracy platformowej w terminie. Państwa UE mają czas do 2 grudnia 2026 r., a polski projekt ustawy (UC160) wciąż czeka na przyjęcie przez rząd. Po nim musi przejść jeszcze przez Sejm i Senat oraz zostać podpisany przez prezydenta.",
         "## Gdzie jest projekt",
         "Projekt ustawy o wykonywaniu pracy za pośrednictwem cyfrowych platform pracy przygotowało Ministerstwo Rodziny, Pracy i Polityki Społecznej. Trafił do wykazu prac legislacyjnych rządu 4 sierpnia 2026 r., a jego tekst opublikowano 6 sierpnia. Według wykazu Rada Ministrów ma go przyjąć w IV kwartale 2026 r. Ustawa ma wejść w życie około miesiąca po publikacji (stan na 4.11.2026).",
@@ -1790,21 +1891,35 @@ const PRO = {
       "cat": "autonomiczne",
       "cats": [
         "autonomiczne",
-        "newsy-platform",
-        "przeglad-prasy"
+        "przeglad-prasy",
+        "rynek-polski"
       ],
-      "img": "pro/real-ue-1.jpg",
-      "title": "Taksówki bez kierowców wyjadą na polskie ulice. Szykuje się przełom",
-      "lead": "RP ustaliła, że Eternis planuje jeszcze w 2026 r. zakup pojazdów autonomicznych i pierwsze testy w Polsce. Umożliwia to nowelizacja Prawa o ruchu drogowym (podpisana 12.2025), wchodząca w życie pod koniec czerwca 2026 r. Uber, realizujący miliony autonomicznych przejazdów m.in. w Dubaju, także analizuje polski rynek.",
-      "source": "Rzeczpospolita (Cyfrowa)",
+      "img": "pro/n-robotaxi-waymo-2026.jpg",
+      "title": "Robotaxi w Polsce: co pisały media w maju 2026 r. Eternis, Bolt i nowelizacja Prawa o ruchu drogowym",
+      "lead": "Na początku maja 2026 r. kilka redakcji opisało plany testów pojazdów autonomicznych w Polsce po nowelizacji Prawa o ruchu drogowym. Zebraliśmy cztery teksty w jednym przeglądzie i dodaliśmy aktualizację z listopada.",
+      "source": "Przegląd prasy: Rzeczpospolita, Spider's Web, Interia, Business Insider",
       "sourceAuthor": "Michał Duszczyk",
       "sourceCat": "Autonomiczne taksówki",
       "region": "Polska",
-      "link": "https://cyfrowa.rp.pl/globalne-interesy/art44314931-taksowki-bez-kierowcow-wyjada-na-polskie-ulice-szykuje-sie-przelom",
       "date": "6 maja 2026",
       "read": 2,
-      "body": [],
-      "hot": true
+      "body": [
+        "> Aktualizacja 9 grudnia 2026 r.: ten przegląd łączy cztery wcześniejsze wpisy z 6 maja 2026 r. Stan robotaxi w Europie w listopadzie opisujemy w tekście [Robotaxi w Europie: Zagrzeb jeździ, Monachium i Madryt w kolejce](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce).",
+        "## Co pisały media",
+        "- **Rzeczpospolita (Cyfrowa):** według ustaleń dziennika Eternis planuje jeszcze w 2026 r. zakup pojazdów autonomicznych i pierwsze testy w Polsce. Umożliwia to nowelizacja Prawa o ruchu drogowym podpisana w grudniu 2025 r. i wchodząca w życie pod koniec czerwca 2026 r. Uber także analizuje polski rynek ([rp.pl](https://cyfrowa.rp.pl/globalne-interesy/art44314931-taksowki-bez-kierowcow-wyjada-na-polskie-ulice-szykuje-sie-przelom)).\n- **Spider's Web:** Bolt rozwija współpracę z Nvidią, Pony.ai i Stellantisem i zapowiada 100 tys. robotaxi do 2035 r. ([spidersweb.pl](https://spidersweb.pl/2026/05/taksowki-autonomiczne-w-polsce.html)).\n- **Interia (GeekWeek):** nowelizacja tworzy ramy prawne dla testów pojazdów zautomatyzowanych; 35 proc. Polaków deklaruje pozytywne nastawienie do tej technologii ([interia.pl](https://geekweek.interia.pl/transport/news-robotaxi-nad-wisla-taksowki-bez-kierowcy-wyjada-jeszcze-w-ty,nId,23473343)).\n- **Business Insider Polska:** za „Rzeczpospolitą” pisze, że pierwsze autonomiczne taksówki mogą pojawić się na polskich drogach przed końcem 2026 r.; wśród liderów wymienia Waymo, Zoox i Baidu ([biznesinfo.pl](https://www.biznesinfo.pl/taksowki-bez-kierowcy-wyjada-na-polskie-ulice-jeszcze-w-2026-r-rozpocznie-sie-nowa-era-js-wem-060506)).",
+        "## Co z tego wynika dla flot",
+        "Wszystkie cztery teksty opierają się w dużej mierze na tych samych informacjach: nowelizacji Prawa o ruchu drogowym i zapowiedziach Eternis. Do grudnia 2026 r. nie znaleźliśmy potwierdzenia rozpoczęcia publicznych testów robotaxi w Polsce. Zapowiedzi traktujemy jako plany, nie jako harmonogram."
+      ],
+      "hot": true,
+      "imgCaption": "Autonomiczny Jaguar I-Pace firmy Waymo w San Francisco, styczeń 2026 r. (ilustracyjne). Fot. 4300streetcar / Wikimedia Commons, CC BY 4.0",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "sources": [
+        "Rzeczpospolita (Cyfrowa) — Taksówki bez kierowców wyjadą na polskie ulice, 6.05.2026 — https://cyfrowa.rp.pl/globalne-interesy/art44314931-taksowki-bez-kierowcow-wyjada-na-polskie-ulice-szykuje-sie-przelom",
+        "Spider's Web — Robotaxi wjeżdżają do Polski, 6.05.2026 — https://spidersweb.pl/2026/05/taksowki-autonomiczne-w-polsce.html",
+        "Interia (GeekWeek) — Robotaxi nad Wisłą, 6.05.2026 — https://geekweek.interia.pl/transport/news-robotaxi-nad-wisla-taksowki-bez-kierowcy-wyjada-jeszcze-w-ty,nId,23473343",
+        "Business Insider Polska — Taksówki bez kierowcy wyjadą na polskie ulice, 6.05.2026 — https://www.biznesinfo.pl/taksowki-bez-kierowcy-wyjada-na-polskie-ulice-jeszcze-w-2026-r-rozpocznie-sie-nowa-era-js-wem-060506",
+        "Wikimedia Commons — Waymo Jaguar I-Pace in San Francisco January 2026.jpg, 4300streetcar, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_January_2026.jpg"
+      ]
     },
     {
       "id": "p36",
@@ -1824,7 +1939,8 @@ const PRO = {
       "link": "https://spidersweb.pl/2026/05/taksowki-autonomiczne-w-polsce.html",
       "date": "6 maja 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "pub": "2099-01-01T00:00:00+01:00"
     },
     {
       "id": "p37",
@@ -1844,7 +1960,8 @@ const PRO = {
       "link": "https://geekweek.interia.pl/transport/news-robotaxi-nad-wisla-taksowki-bez-kierowcy-wyjada-jeszcze-w-ty,nId,23473343",
       "date": "6 maja 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "pub": "2099-01-01T00:00:00+01:00"
     },
     {
       "id": "p38",
@@ -1864,7 +1981,8 @@ const PRO = {
       "link": "https://www.biznesinfo.pl/taksowki-bez-kierowcy-wyjada-na-polskie-ulice-jeszcze-w-2026-r-rozpocznie-sie-nowa-era-js-wem-060506",
       "date": "6 maja 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "pub": "2099-01-01T00:00:00+01:00"
     },
     {
       "id": "p39",

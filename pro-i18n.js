@@ -46,6 +46,9 @@
     // strona główna
     'Czytaj więcej →': 'Read more →',
     'Czytaj tekst': 'Read',
+    'Na żywo': 'Live',
+    'NA ŻYWO': 'LIVE',
+    'aktualizacja': 'updated',
     'Najnowsze': 'Latest',
     'Popularne': 'Popular',
     'Więcej wiadomości →': 'All articles →',

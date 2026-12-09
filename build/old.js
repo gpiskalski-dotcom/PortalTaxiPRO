@@ -1,6 +1,34 @@
 // Przeredagowane teksty (id bez zmian -> adresy URL bez zmian). Pola nie podane tu zostają z oryginału.
 const UPD = 'Zastrzeżenie: tekst zaktualizowany redakcyjnie 4 listopada 2026 r.';
 module.exports = {
+// 9.12.2026: cztery przeglądy prasy o robotaxi z 6.05.2026 (p35–p38) scalone w p35; p36–p38 ukryte (przekierowania 301 w _redirects)
+p35: {
+  cats: ['autonomiczne', 'przeglad-prasy', 'rynek-polski'],
+  img: 'pro/n-robotaxi-waymo-2026.jpg',
+  imgCaption: 'Autonomiczny Jaguar I-Pace firmy Waymo w San Francisco, styczeń 2026 r. (ilustracyjne). Fot. 4300streetcar / Wikimedia Commons, CC BY 4.0',
+  source: 'Przegląd prasy: Rzeczpospolita, Spider\'s Web, Interia, Business Insider',
+  link: undefined,
+  author: 'Redakcja PRO.portaltaxi.pl',
+  title: 'Robotaxi w Polsce: co pisały media w maju 2026 r. Eternis, Bolt i nowelizacja Prawa o ruchu drogowym',
+  lead: 'Na początku maja 2026 r. kilka redakcji opisało plany testów pojazdów autonomicznych w Polsce po nowelizacji Prawa o ruchu drogowym. Zebraliśmy cztery teksty w jednym przeglądzie i dodaliśmy aktualizację z listopada.',
+  body: [
+    '> Aktualizacja 9 grudnia 2026 r.: ten przegląd łączy cztery wcześniejsze wpisy z 6 maja 2026 r. Stan robotaxi w Europie w listopadzie opisujemy w tekście [Robotaxi w Europie: Zagrzeb jeździ, Monachium i Madryt w kolejce](@p66).',
+    '## Co pisały media',
+    '- **Rzeczpospolita (Cyfrowa):** według ustaleń dziennika Eternis planuje jeszcze w 2026 r. zakup pojazdów autonomicznych i pierwsze testy w Polsce. Umożliwia to nowelizacja Prawa o ruchu drogowym podpisana w grudniu 2025 r. i wchodząca w życie pod koniec czerwca 2026 r. Uber także analizuje polski rynek ([rp.pl](https://cyfrowa.rp.pl/globalne-interesy/art44314931-taksowki-bez-kierowcow-wyjada-na-polskie-ulice-szykuje-sie-przelom)).\n- **Spider\'s Web:** Bolt rozwija współpracę z Nvidią, Pony.ai i Stellantisem i zapowiada 100 tys. robotaxi do 2035 r. ([spidersweb.pl](https://spidersweb.pl/2026/05/taksowki-autonomiczne-w-polsce.html)).\n- **Interia (GeekWeek):** nowelizacja tworzy ramy prawne dla testów pojazdów zautomatyzowanych; 35 proc. Polaków deklaruje pozytywne nastawienie do tej technologii ([interia.pl](https://geekweek.interia.pl/transport/news-robotaxi-nad-wisla-taksowki-bez-kierowcy-wyjada-jeszcze-w-ty,nId,23473343)).\n- **Business Insider Polska:** za „Rzeczpospolitą” pisze, że pierwsze autonomiczne taksówki mogą pojawić się na polskich drogach przed końcem 2026 r.; wśród liderów wymienia Waymo, Zoox i Baidu ([biznesinfo.pl](https://www.biznesinfo.pl/taksowki-bez-kierowcy-wyjada-na-polskie-ulice-jeszcze-w-2026-r-rozpocznie-sie-nowa-era-js-wem-060506)).',
+    '## Co z tego wynika dla flot',
+    'Wszystkie cztery teksty opierają się w dużej mierze na tych samych informacjach: nowelizacji Prawa o ruchu drogowym i zapowiedziach Eternis. Do grudnia 2026 r. nie znaleźliśmy potwierdzenia rozpoczęcia publicznych testów robotaxi w Polsce. Zapowiedzi traktujemy jako plany, nie jako harmonogram.'
+  ],
+  sources: [
+    'Rzeczpospolita (Cyfrowa) — Taksówki bez kierowców wyjadą na polskie ulice, 6.05.2026 — https://cyfrowa.rp.pl/globalne-interesy/art44314931-taksowki-bez-kierowcow-wyjada-na-polskie-ulice-szykuje-sie-przelom',
+    'Spider\'s Web — Robotaxi wjeżdżają do Polski, 6.05.2026 — https://spidersweb.pl/2026/05/taksowki-autonomiczne-w-polsce.html',
+    'Interia (GeekWeek) — Robotaxi nad Wisłą, 6.05.2026 — https://geekweek.interia.pl/transport/news-robotaxi-nad-wisla-taksowki-bez-kierowcy-wyjada-jeszcze-w-ty,nId,23473343',
+    'Business Insider Polska — Taksówki bez kierowcy wyjadą na polskie ulice, 6.05.2026 — https://www.biznesinfo.pl/taksowki-bez-kierowcy-wyjada-na-polskie-ulice-jeszcze-w-2026-r-rozpocznie-sie-nowa-era-js-wem-060506',
+    'Wikimedia Commons — Waymo Jaguar I-Pace in San Francisco January 2026.jpg, 4300streetcar, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_January_2026.jpg'
+  ]
+},
+p36: { pub: '2099-01-01T00:00:00+01:00' },
+p37: { pub: '2099-01-01T00:00:00+01:00' },
+p38: { pub: '2099-01-01T00:00:00+01:00' },
 p53: {
   author: 'Redakcja PRO.portaltaxi.pl',
   title: 'Sondaż IBRiS dla „Rz”: 84 proc. badanych chce polskiego egzaminu na prawo jazdy dla taksówkarzy z zagranicy',
