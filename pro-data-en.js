@@ -31,6 +31,73 @@ window.PRO_EN = {
   ],
   "articles": [
     {
+      "id": "p71",
+      "plId": "p71",
+      "slug": "platform-work-directive-live-tracker",
+      "cat": "regulacje-ue",
+      "cats": [
+        "regulacje-ue",
+        "rynek-polski"
+      ],
+      "date": "9 December 2026",
+      "img": "pro/n-live-dyrektywa-bolt-warszawa.jpg",
+      "imgCaption": "Car with Bolt markings in Warsaw, 31 May 2024 (archive photo, illustrative). Photo: Raf24 / Wikimedia Commons, CC BY 4.0",
+      "hot": true,
+      "live": true,
+      "updated": "2026-12-09T13:44:00+01:00",
+      "featured": true,
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "Platform Work Directive in Poland, live: bill stage, who has transposed it, positions of the parties",
+      "lead": "The deadline for transposing Directive (EU) 2024/2831 passed on 2 December 2026. Poland has no act, and bill UC160 is under review in government committees. We track the stage of work, the bill's content, the parties' positions and transposition in other EU countries.",
+      "body": [
+        "> Last updated: 9 December 2026, 13:44 CET. Newest entries first. The bill is not law.",
+        "## At a glance",
+        "| | Status on 9.12.2026 |\n| --- | --- |\n| Transposition deadline | passed on 2.12.2026 (Art. 29 of the Directive) |\n| Poland – stage | bill UC160 (second version of 23.11) under inter-ministerial review in government committees; adoption by the government, the Sejm, the Senate and the President's signature still ahead |\n| Poland – government adoption date | no new date; the legislative plan indicated Q4 2026 |\n| Countries that met the deadline (according to ETUC) | Slovakia, Italy, Estonia, Lithuania |\n| Main disputes in Poland | definitions, presumption of employment, labour inspectorate powers, penalties |",
+        "## Updates",
+        "### 9 December 2026, 13:44 – one week after the deadline",
+        "The stage of work on UC160 has not changed. The government has not set a date for adopting the bill. We will record the next steps here: committee positions, government adoption and the Sejm print number.",
+        "### 4 December 2026 – seven employers' organisations call for a halt",
+        "Employers' organisations in the Social Dialogue Council (*Rada Dialogu Społecznego*) – BCC, the Federation of Polish Entrepreneurs, the Lewiatan Confederation, the Union of Entrepreneurs and Employers (ZPP), Employers of Poland, the Polish Crafts Association and the Polish Economic Society – called on the government to halt work on the bill and hold substantive consultations with social partners. According to Lewiatan, the second version ignores most comments submitted during consultation, and its provisions on definitions, the presumption of employment, labour inspectorate powers and data processing are unclear and disproportionate to the Directive's aims ([Lewiatan, 4.12.2026](https://lewiatan.org/pracodawcy-apeluja-o-wstrzymanie-prac-nad-ustawa-o-pracy-platformowej/)).",
+        "On the same day [Prawo.pl](https://www.prawo.pl/kadry/przedsiebiorcy-nie-wiedza-kto-bedzie-podlegal-pod-przepisy-o-pracy-platformowej,1559375.html) reported on ministries' comments. The Ministry of Justice maintained its objection that the bill does not justify choosing liability for petty offences instead of administrative fines (Art. 51), noting that the Directive does not require it.",
+        "### 2 December 2026 – deadline passed. Four countries made it, according to ETUC",
+        "The European Trade Union Confederation said only Slovakia, Italy, Estonia and Lithuania met the deadline, while 23 member states missed it ([Agence Europe, 2.12.2026](https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc)). Trackers use different methods: DLA Piper's tracker of 1 November listed only Slovakia as having final legislation.",
+        "### 1 December 2026 – ministries' comments closed",
+        "The deadline for comments on the second version in the European Affairs Committee passed on 1 December at 10:00.",
+        "### 23–24 November 2026 – second version of the bill",
+        "The Government Legislation Centre published the second version of UC160. It went to the European Affairs Committee and the Council of Ministers' Committee for Digital Affairs ([Prawo.pl, 24.11.2026](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html)).",
+        "### 17 November 2026 – PZPA report",
+        "The Polish Association of App Partners (PZPA) published a report on ride-hailing, proposing a register of intermediaries and a financial guarantee. See [our summary](/en/article/polish-fleet-partners-want-register-of-intermediaries-pzpa-report).",
+        "### September 2026 – consultation positions",
+        "ZPP (4.09) supported the Directive's aims but criticised details of the bill. Lewiatan submitted its position with a table of comments on 10 September. The Presidium of the NSZZ \"Solidarność\" trade union (decision 99/26) gave conditional support, stressing that the presumption must be a genuine rebuttable legal presumption, not merely a shift of the burden of proof.",
+        "### 4–6 August 2026 – UC160 enters the legislative plan",
+        "The Ministry of Family, Labour and Social Policy added the bill to the government's legislative plan; on 6 August it was sent to public consultation. Background: [Platform Work Directive: Poland will miss the 2 December deadline](/en/article/platform-work-directive-poland-will-miss-deadline).",
+        "## What the bill provides (second version, 23.11.2026)",
+        "Based on summaries by Prawo.pl and Finwire; article numbers may change in later versions.",
+        "- **Presumption of employment (Art. 10):** arises when the worker or their representatives show it is plausible that the platform or an intermediary exercises direction, including control; applies regardless of the contract's name; the platform or intermediary must rebut it.\n- **Intermediaries:** a driver paid through an intermediary (for example a fleet partner) is not excluded; the presumption may apply to the platform or the intermediary.\n- **Labour inspectorate procedure:** worker's request or inspection → 14 days to rebut the presumption → decision of the district labour inspector → appeal to the labour court within one month.\n- **Penalties (Art. 51):** fines from PLN 2,000 to PLN 60,000 (~EUR 455–13,650).\n- **Ongoing contracts (Art. 55):** the presumption applies \"only to the period of the contract counted from 2 December 2026\" (our translation).\n- **Entry into force (Art. 57):** one month after publication; the impact assessment assumes 2027.",
+        "## Positions",
+        "| Party | Position | Source |\n| --- | --- | --- |\n| 7 employers' organisations (Social Dialogue Council) | halt work, hold consultations | appeal, 4.12.2026 |\n| Lewiatan Confederation | unclear definitions and presumption; risk of reclassifying contracts in many sectors | position 10.09, appeal 4.12 |\n| ZPP | supports the Directive's aims, criticises the bill's details | position 4.09 |\n| NSZZ \"Solidarność\" | conditional support; presumption as a genuine legal presumption | Presidium decision 99/26 |\n| Ministry of Justice | no justification for petty-offence liability instead of administrative fines | Prawo.pl, 4.12 |\n| PZPA (app partners) | register of intermediaries and a financial guarantee | report, 17.11 |\n| Platforms (Uber, Bolt, Freenow) | we found no new public positions in December | – |",
+        "## Transposition across the EU",
+        "| Country | Status |\n| --- | --- |\n| Slovakia | act passed on 23.09.2026, in force since 2.12.2026 |\n| Italy | implementing decree, in force since 2.12.2026 |\n| Estonia, Lithuania | transposed on time according to ETUC |\n| Germany, Luxembourg, Poland | drafts, no act passed |\n| France | admitted it would miss the deadline |",
+        "Context for fleets: [Labour inspectorate: a self-employed driver can be an employee](/en/article/labour-inspectorate-b2b-driver-employee) and [market consolidation](/en/article/taxi-companies-disappear-intermediaries-grow).",
+        "*Disclaimer: this article is for information only and is not legal advice. EUR amounts are approximate (EUR 1 ≈ PLN 4.39). Sources checked on 9.12.2026.*"
+      ],
+      "sources": [
+        "EUR-Lex — Directive (EU) 2024/2831 — https://eur-lex.europa.eu/eli/dir/2024/2831/oj",
+        "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "Prawo.pl — Przedsiębiorcy nie wiedzą, kto będzie podlegał pod przepisy o pracy platformowej, 4.12.2026 — https://www.prawo.pl/kadry/przedsiebiorcy-nie-wiedza-kto-bedzie-podlegal-pod-przepisy-o-pracy-platformowej,1559375.html",
+        "Finwire — Ustawa o pracy platformowej z grzywnami do 60 000 zł mimo krytyki, 3.12.2026 — https://finwire.pl/artykuly/praca-platformowa-projekt-ustawy-uc160-grzywny-2000-60000-zl",
+        "Lewiatan — Pracodawcy apelują o wstrzymanie prac nad ustawą o pracy platformowej, 4.12.2026 — https://lewiatan.org/pracodawcy-apeluja-o-wstrzymanie-prac-nad-ustawa-o-pracy-platformowej/",
+        "Lewiatan — position on UC160, 10.09.2026 — https://lewiatan.org/praca-za-posrednictwem-cyfrowych-platform-stanowisko-lewiatana/",
+        "ZPP — position on UC160, 4.09.2026 — https://zpp.net.pl/stanowisko-zpp-do-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/",
+        "NSZZ Solidarność — Presidium decision 99/26 — https://www.solidarnosc.org.pl/dok/wp-content/uploads/2026/09/Decyzja_Prezydium_KK_nr_99-26.pdf",
+        "Agence Europe — Only four Member States transposed EU Platform Work Directive on time, says ETUC, 2.12.2026 — https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc",
+        "DLA Piper — Updated tracker for the European Platform Work Directive, 1.11.2026 — https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/updated-tracker-for-the-european-platform-work-directive",
+        "Wikimedia Commons — Škoda Bolt WAW.jpg, Raf24, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:%C5%A0koda_Bolt_WAW.jpg"
+      ],
+      "read": 5,
+      "translated": "9 December 2026"
+    },
+    {
       "id": "g1",
       "type": "guide",
       "slug": "polish-taxi-market-explained",
@@ -41,7 +108,7 @@ window.PRO_EN = {
       ],
       "date": "6 November 2026",
       "img": "pro/komiks-flota-miasto.jpg",
-      "featured": true,
+      "featured": false,
       "hot": true,
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "The Polish taxi market explained",
@@ -110,6 +177,84 @@ window.PRO_EN = {
       "read": 9
     },
     {
+      "id": "p72",
+      "plId": "p72",
+      "slug": "polish-taxi-market-november-2026-review",
+      "cat": "rynek-polski",
+      "cats": [
+        "rynek-polski",
+        "regulacje-ue"
+      ],
+      "date": "9 December 2026",
+      "img": "pro/n-przeglad-listopad-freenow.jpg",
+      "imgCaption": "Freenow taxi in Wrocław, 26 April 2024 (archive photo, illustrative). Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "November 2026 in the Polish taxi market: second version of the platform work bill, Lyft replaces Freenow, PZPA report",
+      "lead": "In November the government published the second version of the platform work bill, Lyft announced it would replace the Freenow brand in Poland and fleet partners presented their own regulatory proposals. The month's key events.",
+      "body": [
+        "November ended just before the Platform Work Directive deadline (2 December). For fleets, the key events were the second version of the UC160 bill, the announced replacement of the Freenow brand with Lyft and the report of the Polish Association of App Partners. We follow developments around the Directive in our [live tracker](/en/article/platform-work-directive-live-tracker).",
+        "## Regulation",
+        "- **4–6 November – UC160 and UD431.** We explained why Poland would miss the platform work deadline, and described bill UD431 from the Ministry of Infrastructure (nationwide driver ID, taxi insurance, intermediaries' duties). Details: [Platform Work Directive](/en/article/platform-work-directive-poland-will-miss-deadline), [bill UD431](/en/article/bill-ud431-driver-id-taxi-insurance-intermediaries).\n- **23–24 November – second version of UC160.** The bill went to the European Affairs Committee and the Council of Ministers' Committee for Digital Affairs; ministries could comment until 1 December ([Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html)).\n- **30 November – labour inspectorate interpretation.** The Chief Labour Inspector found that self-employed drivers in the case assessed should have had employment contracts. Details: [the ruling](/en/article/labour-inspectorate-b2b-driver-employee).",
+        "## Platforms and market",
+        "- **3–5 November – Lyft replaces Freenow.** Lyft, which owns Freenow, announced it would replace the brand in Poland in Q1 2027. Details: [Lyft enters Poland](/en/article/lyft-enters-poland-freenow-becomes-lyft).\n- **4 November – Bolt Drive.** The platform's first own fleet in Poland (car rental by the minute in Warsaw). Details: [Bolt Drive](/en/article/bolt-drive-warsaw-platform-own-fleet).\n- **10 November – consolidation.** About 1,200 taxi businesses were deregistered in H1 2026, while fleet intermediaries grow. Details: [consolidation](/en/article/taxi-companies-disappear-intermediaries-grow).\n- **16 November – Bolt in Bolesławiec.** A local news site reported that Bolt rides started in the town of Bolesławiec, Lower Silesia ([bolec.info](https://www.bolec.info/boleslawiec/informacje/kategoria/45895/przewozy-bolt-w-boleslawcu-od-16-listopada-czy-to-koniec-zwyklych-taksowek-bedzie-taniej-czy-drozej)).",
+        "## Industry and safety",
+        "- **9 November – inspections.** Fake driving licences and drivers without entitlements in checks of app-based rides. Details: [inspection results](/en/article/inspections-of-app-based-rides-fake-licences).\n- **16–19 November – PZPA.** The association of app partners doubled its membership and on 17 November published a report proposing a register of intermediaries and a financial guarantee. Details: [PZPA report](/en/article/polish-fleet-partners-want-register-of-intermediaries-pzpa-report).",
+        "## Abroad",
+        "- **12–13 November.** Robotaxis in Zagreb, Munich and Madrid, and a Munich court suspending minimum fares for Uber and Bolt – covered in our Polish edition ([robotaxi](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce), [Munich](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta))."
+      ],
+      "sources": [
+        "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "bolec.info — Przewozy Bolt w Bolesławcu od 16 listopada — https://www.bolec.info/boleslawiec/informacje/kategoria/45895/przewozy-bolt-w-boleslawcu-od-16-listopada-czy-to-koniec-zwyklych-taksowek-bedzie-taniej-czy-drozej",
+        "Wikimedia Commons — FreeNow, Wroclaw (P1180339).jpg, Matti Blume, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:FreeNow%2C_Wroclaw_(P1180339).jpg"
+      ],
+      "read": 2,
+      "translated": "9 December 2026"
+    },
+    {
+      "id": "p70",
+      "plId": "p70",
+      "slug": "labour-inspectorate-b2b-driver-employee",
+      "cat": "regulacje-ue",
+      "cats": [
+        "regulacje-ue",
+        "rynek-polski"
+      ],
+      "date": "30 November 2026",
+      "img": "pro/n-gip-kierowca-b2b.jpg",
+      "imgCaption": "AI-generated illustration",
+      "hot": true,
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "Labour inspectorate: a self-employed driver can be an employee. What decided the 12 October ruling",
+      "lead": "Poland's Chief Labour Inspector found that self-employed drivers transporting dangerous goods for one company should have had employment contracts. Fixed routes, contractual penalties, a vehicle and fuel provided by the client and a guaranteed number of shifts decided the case. The ruling does not concern passenger transport, but it shows how the inspectorate assesses B2B cooperation with drivers.",
+      "body": [
+        "The request was filed on 11 September 2026 by a company that transports dangerous goods around the clock, seven days a week. When it was short of its own drivers, it signed civil-law contracts with self-employed drivers (sole proprietorships) and considered this the correct basis for cooperation. In an [individual interpretation of 12 October 2026](https://sip.lex.pl/orzeczenia-i-pisma-urzedowe/pisma-urzedowe/gip-26-339830-gip-gpp-5180-24-2026-5-podporzadkowanie-185336607) (GIP-GPP.5180.24.2026.5), the Chief Labour Inspector (*Główny Inspektor Pracy*, GIP) found this position incorrect.",
+        "## What the inspectorate assessed",
+        "| Contract term or practice | GIP's assessment |\n| --- | --- |\n| Route set by the client, sometimes the unloading method imposed, duty to report deliveries | Subordination as to the manner and place of work |\n| Driver declares availability; a late pick-up triggers a contractual penalty | Subordination as to time |\n| Contractual penalty for refusing a job without justification | An order similar to an employer's instruction |\n| Tractor unit with trailer, fuel, tablet and workwear provided by the client | Driver integrated into the client's organisation |\n| 17–22 shifts a month and pay for standby | Continuity of work; part of the risk borne by the client |\n| Substitute allowed only with prior written consent and dangerous-goods qualifications | Limited substitution, not decisive in itself for a civil-law contract |",
+        "Table source: GIP interpretation of 12.10.2026, PortalTaxiPRO summary.",
+        "The contract listed penalties in 34 situations and shifted part of the risk of late or poor performance onto the driver. GIP found this insufficient, because the client provided the equipment, the fuel and pay for standby. The classification depends on all the terms taken together and on which features dominate, not on any single clause.",
+        "> \"The mere fact that the contractor runs a business, bears certain contractual liability, issues invoices or is formally allowed to use a third party does not therefore exclude classifying the legal relationship as employment, if the way it is performed corresponds to the essential features of employment\" – from the reasoning of the interpretation (our translation).",
+        "The company argued that some requirements stem from regulations and safety rules. GIP replied that the company passed them on to drivers as binding rules, checked compliance and backed them with penalties, so they were part of how it organised the work. According to GIP, the Supreme Court judgment of 25 February 2025 (I USKP 210/24) allows a driver to work under a civil-law contract, but does not mean that every such arrangement is outside employment.",
+        "## Who the interpretation binds",
+        "The interpretation concerns the applicant and the facts it described. It binds the bodies of the National Labour Inspectorate (*Państwowa Inspekcja Pracy*, PIP) and can be changed or revoked only if circumstances change (Art. 14b(17) of the National Labour Inspectorate Act). It does not prevent an inspection if the actual working conditions differ from those described in the request (Art. 14b(5)). An appeal lies to the regional court within one month of delivery.",
+        "Individual GIP interpretations have been available since 8 July 2026, when the reform of the labour inspectorate entered into force. According to [EY](https://www.ey.com/pl_pl/insights/workforce/b2b-umowy-cywilnoprawne-reforma-pip-7-lipca-2026), since that date a district labour inspector can also establish an employment relationship by administrative decision, which previously only a court could do.",
+        "## The presumption of employment is still only a draft",
+        "GIP assessed the contract under Art. 22 of the Labour Code and noted that these provisions do not create a presumption of employment. Such a presumption is to be introduced by the draft act on platform work (UC160), which implements [Directive (EU) 2024/2831](https://eur-lex.europa.eu/eli/dir/2024/2831/oj). According to [Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html), Art. 10 of the second version of the draft provides that:",
+        "- the presumption arises when the worker or their representatives show it is plausible that the platform or an intermediary exercises direction, including control;\n- it applies regardless of the type and name of the contract;\n- a platform or intermediary wishing to rebut it must prove that the relationship is not employment.",
+        "UC160 is not law. The second version went to the government's European Affairs Committee on 23 November; ministries could comment until 1 December, 10:00. The transposition deadline was 2 December 2026 ([why Poland missed it](/en/article/platform-work-directive-poland-will-miss-deadline)). For contracts concluded earlier and still running on that date, the Directive's presumption covers only the period from 2 December (Art. 5(6)).",
+        "> The interpretation does not decide the status of drivers in passenger transport. Some of the elements assessed – a vehicle provided by the client, availability requirements, contractual penalties – may, however, also appear in contracts between fleet partners and drivers. The assessment always depends on the specific contract and how it is performed.",
+        "*Disclaimer: this article is for information only and is not legal advice. Sources checked on 30.11.2026.*"
+      ],
+      "sources": [
+        "Główny Inspektor Pracy — interpretacja indywidualna GIP-GPP.5180.24.2026.5, 12.10.2026 (OpenLEX) — https://sip.lex.pl/orzeczenia-i-pisma-urzedowe/pisma-urzedowe/gip-26-339830-gip-gpp-5180-24-2026-5-podporzadkowanie-185336607",
+        "EUR-Lex — Dyrektywa Parlamentu Europejskiego i Rady (UE) 2024/2831 — https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831",
+        "Prawo.pl, G. J. Leśniak — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "Prawo.pl, M. Rotkiewicz — GIP wskazuje, kiedy kierowca jest zatrudniony jak pracownik, 30.11.2026 — https://www.prawo.pl/kadry/warunki-ktore-wedlug-pip-wskazuja-na-charakter-pracowniczy-zatrudnienia-kierowcy,1556474.html",
+        "EY — Reforma PIP wejdzie w życie 8 lipca 2026 r., 8.04.2026 — https://www.ey.com/pl_pl/insights/workforce/b2b-umowy-cywilnoprawne-reforma-pip-7-lipca-2026"
+      ],
+      "read": 4,
+      "translated": "9 December 2026"
+    },
+    {
       "id": "p69",
       "plId": "p69",
       "slug": "polish-fleet-partners-want-register-of-intermediaries-pzpa-report",
@@ -172,6 +317,108 @@ window.PRO_EN = {
       ],
       "read": 9,
       "translated": "20 November 2026"
+    },
+    {
+      "id": "p59",
+      "plId": "p59",
+      "slug": "taxi-companies-disappear-intermediaries-grow",
+      "cat": "rynek-polski",
+      "cats": [
+        "rynek-polski"
+      ],
+      "date": "10 November 2026",
+      "img": "pro/n-konsolidacja-rynku.jpg",
+      "imgCaption": "AI-generated illustration",
+      "hot": true,
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "Taxi companies disappear, intermediaries grow: market consolidation in 2026",
+      "lead": "About 1,200 taxi businesses were deregistered in Poland in the first half of 2026. Platforms and the fleet intermediaries that serve them are gaining. What this means for the market ahead of the platform work act.",
+      "body": [
+        "In the first half of 2026, about 1,200 taxi businesses, mostly sole proprietorships, were removed from Polish business registers, according to Dun & Bradstreet data quoted by *Rzeczpospolita*. In the same period 676 new businesses were registered, so the net loss was about 650, or roughly four a day. Since the start of 2019 about 7,000 businesses have disappeared – around 13% of the market. Their work is being taken over by platforms and the intermediaries that serve them.",
+        "## Who gains",
+        "*Rzeczpospolita* names the intermediaries that supply drivers to the platforms as the main beneficiaries: Natviol, Fobest, Avalon and Eternis. Platforms have neither their own drivers nor their own cars, so fleet partners grow together with the apps' share of the market. In March Eternis announced plans to enter Czechia and Germany.",
+        "The same companies are organising as an industry. All four attended the summer meeting of the Polish Association of App Partners (*Polski Związek Partnerów Aplikacyjnych*, PZPA), which now has 20 member companies ([more on PZPA's report](/en/article/polish-fleet-partners-want-register-of-intermediaries-pzpa-report)).",
+        "> Consolidation changes the risk structure. When more drivers work through a few large intermediaries, rules on the joint liability of platforms and intermediaries will cover a larger part of the market (see the platform work section of [our market guide](/en/guide/polish-taxi-market-explained)).",
+        "## The intermediary model beyond passenger transport",
+        "Food delivery uses the fleet partner model too. In July 2026 Pyszne.pl (Just Eat Takeaway's Polish brand) announced it would end the employment of about 5,000 couriers and switch to working through fleet partners. The labour minister asked the labour inspectorate and the social insurance institution (ZUS) to inspect the company. The case shows that the intermediary model will be one of the main issues in the work on the platform work act."
+      ],
+      "sources": [
+        "Rzeczpospolita — Wielka ucieczka taksówkarzy do aplikacji (dane Dun & Bradstreet), 24.07.2026 — https://pro.rp.pl/raporty-ekonomiczne/art44875511-wielka-ucieczka-taksowkarzy-do-aplikacji-rewolucja-w-przewozie-osob",
+        "Interia — Firmy taksówkarskie znikają z rejestrów. Najwięksi wygrani — https://biznes.interia.pl/gospodarka/news-firmy-taksowkarskie-znikaja-z-rejestrow-najwiekszymi-wygrany,nId,23518973",
+        "PZPA — Letni zlot przedstawicieli PZPA 2026 — https://pzpa.pl/letni-zlot-przedstawicieli-pzpa-2026/",
+        "Wiadomości Handlowe — Pyszne.pl zwalnia tysiące kurierów, 20.07.2026 — https://www.wiadomoscihandlowe.pl/rynek-pracy-w-handlu/pyszne-pl-zwalnia-tysiace-kurierow-politycy-i-zwiazki-alarmuja-2536632"
+      ],
+      "read": 2,
+      "translated": "9 December 2026"
+    },
+    {
+      "id": "p65",
+      "plId": "p65",
+      "slug": "inspections-of-app-based-rides-fake-licences",
+      "cat": "bezpieczenstwo",
+      "cats": [
+        "bezpieczenstwo",
+        "regulacje-ue"
+      ],
+      "date": "9 November 2026",
+      "img": "pro/n-kontrole-policja.jpg",
+      "imgCaption": "AI-generated illustration",
+      "hot": true,
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "Fake driving licences and drivers without entitlements: what inspections of app-based rides found",
+      "lead": "In July Warsaw police carried out 213 inspections of people providing or brokering passenger transport. 22 were driving without entitlements and four had fake driving licences. A summary of 2026 results.",
+      "body": [
+        "In July 2026 Warsaw police inspected 213 people providing or brokering passenger transport. 22 were driving without the required entitlements and four had fake driving licences. The checks, part of the \"Safe rides\" (*Bezpieczne przewozy*) operation, were run by the Road Traffic Department of the Warsaw Metropolitan Police with the Border Guard and a city hall representative.",
+        "## Inspection results in 2026",
+        "| Operation | Scale | Main results |\n| --- | --- | --- |\n| Warsaw, July | 213 inspections | 112 fines, 13 court motions, 59 vehicle registration certificates withheld, 19 cars towed, 10 driving licences withheld, 22 drivers without entitlements, 4 fake driving licences, 2 drunk drivers, 3 wanted persons, 5 motions to order a foreigner to leave Poland |\n| Siedlce, end of July | 18 vehicles (8 foreign drivers) | 2 registration certificates withheld, 4 fines |\n| Nationwide \"TAXI\" operation, night of 20/21 March | 9,111 drivers | 2,165 traffic offences, 84 violations of the Road Transport Act |",
+        "Data source: police, quoted by Infor.pl (5.08.2026). Figures from different operations should not be compared: their scope and methods differed.",
+        "> Inspections also cover intermediaries. A driver without entitlements in an app means that verification failed at the platform or fleet partner level.",
+        "## What is set to change in verification",
+        "Bill UD431 from the Ministry of Infrastructure provides for a nationwide taxi driver ID, a broader list of disqualifying offences and a duty for intermediaries to check the taxi roadworthiness test and insurance ([details of the bill](/en/article/bill-ud431-driver-id-taxi-insurance-intermediaries)). The Polish Association of App Partners proposes a Central Register of Taxi Licences and Drivers (CELT). It would show in real time whether licences and medical certificates are valid, so that an intermediary could immediately block a driver who has lost entitlements, according to GazetaPrawna.pl. CELT is an industry proposal, not part of the bill."
+      ],
+      "sources": [
+        "Infor.pl — Sprawdzili przewoźników na aplikację: niesprawne pojazdy, fałszywe prawa jazdy, 5.08.2026 — https://www.infor.pl/prawo/nowosci-prawne/7636105,sprawdzili-przewoznikow-na-aplikacje-niesprawne-pojazdy-falszywe-p.html",
+        "TVN Turbo — Kontrole przewozów na aplikację w Warszawie, 7.08.2026 — https://tvnturbo.pl/aktualnosci/kontrole-przewozow-na-aplikacje-w-warszawie-policja-ujawnila-skale-nieprawidlowosci-st9179392",
+        "GazetaPrawna.pl — Centralna Ewidencja Licencji Taksówkarskich (CELT) — https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11274829,koniec-latwego-dorabiania-taxi-nowe-przepisy-2027.html"
+      ],
+      "read": 2,
+      "translated": "9 December 2026"
+    },
+    {
+      "id": "p56",
+      "plId": "p56",
+      "slug": "bill-ud431-driver-id-taxi-insurance-intermediaries",
+      "cat": "regulacje-ue",
+      "cats": [
+        "regulacje-ue",
+        "bezpieczenstwo"
+      ],
+      "date": "6 November 2026",
+      "img": "pro/n-ud431-licencje.jpg",
+      "imgCaption": "AI-generated illustration",
+      "hot": true,
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "Bill UD431: nationwide taxi driver ID, taxi insurance and new duties for intermediaries",
+      "lead": "The Ministry of Infrastructure is preparing amendments to the Road Transport Act. Intermediaries are to check the taxi roadworthiness test and insurance, and drivers will get a nationwide ID. The bill is at the outline stage.",
+      "body": [
+        "Intermediaries in passenger transport will have to check that a vehicle has the additional roadworthiness test for taxis and taxi-specific third-party liability insurance. That is what the outline of bill UD431 provides; the Ministry of Infrastructure added it to the government's legislative plan on 7 July 2026. The bill is at the outline stage and there is no draft text yet (as of 4.11.2026).",
+        "## Where the bill comes from",
+        "The bill would amend the Road Transport Act, the Transport Law and the Road Traffic Act. The ministry mentioned it in its reply of 8 July 2026 to a petition on taxi transport. The changes were announced after the fatal crash in Ząbki near Warsaw in June 2026 ([our Polish coverage](/artykul/p49-wypadek-w-zabkach-otwiera-na-nowo-debate-o-bezpieczenstwie-przewozow-n)). The Parliamentary Group on Taxi and Passenger Transport Market Regulation had also sent proposals to the ministry.",
+        "## What the outline provides",
+        "| Who is affected | Change |\n| --- | --- |\n| Taxi drivers | Broader clean-record requirement: also fiscal offences and selected intentional offences, including against road safety, property, business transactions, the reliability of documents and under the Counteracting Drug Addiction Act |\n| Drivers from outside the EU/EFTA-EEA | Criminal record certificate from the country of origin, translated by a sworn translator or a consul |\n| Taxi drivers | Nationwide taxi driver ID confirming that requirements are met |\n| Licences | A vehicle may be registered to at most two licences in a given licence area |\n| Intermediaries | Verification of the additional taxi roadworthiness test and taxi-specific insurance; the app must meet the rules for software-based cash registers |\n| Intermediaries | Lower penalties, proportionate to violations |\n| Occasional transport (vehicles for 8–9 people including the driver) | Municipal councils may set prices; passengers must see and accept the price before the ride |",
+        "> For fleet partners and apps, the change means a new duty to verify vehicles. Today intermediaries mainly check the driver and the licence.",
+        "## Next steps",
+        "According to Interia and Gazoo.pl, the government is to adopt the bill in Q1 2027; the ministry's document gives no timetable. According to media reports, the ministry is also considering broader powers for municipalities to set maximum taxi fares, including for app-based rides. PZPA additionally proposes a central register of licences and drivers (CELT), described in our text on [inspections](/en/article/inspections-of-app-based-rides-fake-licences). The provisions may change during consultation and in parliament.",
+        "Earlier we covered [the planned change in requirements for foreign taxi drivers](/en/article/new-licence-rules-foreign-taxi-drivers) (11.06.2026)."
+      ],
+      "sources": [
+        "Ministerstwo Infrastruktury — zawiadomienie o sposobie załatwienia petycji, 8.07.2026 — https://www.gov.pl/attachment/223c5013-3192-45de-89a2-ba274eb86a4a",
+        "Interia Motoryzacja — Rząd bierze się za taksówkarzy — https://motoryzacja.interia.pl/wiadomosci/news-rzad-bierze-sie-za-taksowkarzy-maksymalne-ceny-i-dodatkowe-w,nId,23511172",
+        "Gazoo.pl — Rząd bierze się za Ubera i Bolta, 9.07.2026 — https://gazoo.pl/rzad-bierze-sie-za-ubera-i-bolta-pasazer-ma-wiedziec-kto-i-czym-go-wiezie.html",
+        "GazetaPrawna.pl — Centralna Ewidencja Licencji Taksówkarskich. Nowe przepisy w 2027 r. — https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11274829,koniec-latwego-dorabiania-taxi-nowe-przepisy-2027.html"
+      ],
+      "read": 2,
+      "translated": "9 December 2026"
     },
     {
       "id": "p68",
@@ -252,6 +499,7 @@ window.PRO_EN = {
       "title": "Platform Work Directive: Poland will miss the 2 December deadline",
       "lead": "The Polish bill implementing Directive (EU) 2024/2831 is still awaiting government approval. The transposition deadline expires on 2 December 2026. What the bill provides and what it means for platforms and fleet partners.",
       "body": [
+        "> **Update, 9 December 2026:** the deadline passed on 2 December and Poland still has no act. We track the next steps, the parties' positions and transposition across the EU in our [live tracker](/en/article/platform-work-directive-live-tracker).",
         "Poland will not transpose the Platform Work Directive on time. EU member states have until 2 December 2026, and the Polish bill (government list no. UC160) has not yet been adopted by the government. After that, it still has to pass the Sejm and the Senate (the lower and upper houses of parliament) and be signed by the President.",
         "## Where the bill stands",
         "The draft Act on Work Performed Through Digital Labour Platforms (*ustawa o wykonywaniu pracy za pośrednictwem cyfrowych platform pracy*) was prepared by the Ministry of Family, Labour and Social Policy. It was added to the government's legislative work programme on 4 August 2026, and its text was published on 6 August. According to the programme, the Council of Ministers is due to adopt it in Q4 2026. The act is to enter into force about one month after publication (status as of 4 November 2026).",
@@ -348,6 +596,73 @@ window.PRO_EN = {
   "scheduled": 0,
   "slider": [
     {
+      "id": "p71",
+      "plId": "p71",
+      "slug": "platform-work-directive-live-tracker",
+      "cat": "regulacje-ue",
+      "cats": [
+        "regulacje-ue",
+        "rynek-polski"
+      ],
+      "date": "9 December 2026",
+      "img": "pro/n-live-dyrektywa-bolt-warszawa.jpg",
+      "imgCaption": "Car with Bolt markings in Warsaw, 31 May 2024 (archive photo, illustrative). Photo: Raf24 / Wikimedia Commons, CC BY 4.0",
+      "hot": true,
+      "live": true,
+      "updated": "2026-12-09T13:44:00+01:00",
+      "featured": true,
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "Platform Work Directive in Poland, live: bill stage, who has transposed it, positions of the parties",
+      "lead": "The deadline for transposing Directive (EU) 2024/2831 passed on 2 December 2026. Poland has no act, and bill UC160 is under review in government committees. We track the stage of work, the bill's content, the parties' positions and transposition in other EU countries.",
+      "body": [
+        "> Last updated: 9 December 2026, 13:44 CET. Newest entries first. The bill is not law.",
+        "## At a glance",
+        "| | Status on 9.12.2026 |\n| --- | --- |\n| Transposition deadline | passed on 2.12.2026 (Art. 29 of the Directive) |\n| Poland – stage | bill UC160 (second version of 23.11) under inter-ministerial review in government committees; adoption by the government, the Sejm, the Senate and the President's signature still ahead |\n| Poland – government adoption date | no new date; the legislative plan indicated Q4 2026 |\n| Countries that met the deadline (according to ETUC) | Slovakia, Italy, Estonia, Lithuania |\n| Main disputes in Poland | definitions, presumption of employment, labour inspectorate powers, penalties |",
+        "## Updates",
+        "### 9 December 2026, 13:44 – one week after the deadline",
+        "The stage of work on UC160 has not changed. The government has not set a date for adopting the bill. We will record the next steps here: committee positions, government adoption and the Sejm print number.",
+        "### 4 December 2026 – seven employers' organisations call for a halt",
+        "Employers' organisations in the Social Dialogue Council (*Rada Dialogu Społecznego*) – BCC, the Federation of Polish Entrepreneurs, the Lewiatan Confederation, the Union of Entrepreneurs and Employers (ZPP), Employers of Poland, the Polish Crafts Association and the Polish Economic Society – called on the government to halt work on the bill and hold substantive consultations with social partners. According to Lewiatan, the second version ignores most comments submitted during consultation, and its provisions on definitions, the presumption of employment, labour inspectorate powers and data processing are unclear and disproportionate to the Directive's aims ([Lewiatan, 4.12.2026](https://lewiatan.org/pracodawcy-apeluja-o-wstrzymanie-prac-nad-ustawa-o-pracy-platformowej/)).",
+        "On the same day [Prawo.pl](https://www.prawo.pl/kadry/przedsiebiorcy-nie-wiedza-kto-bedzie-podlegal-pod-przepisy-o-pracy-platformowej,1559375.html) reported on ministries' comments. The Ministry of Justice maintained its objection that the bill does not justify choosing liability for petty offences instead of administrative fines (Art. 51), noting that the Directive does not require it.",
+        "### 2 December 2026 – deadline passed. Four countries made it, according to ETUC",
+        "The European Trade Union Confederation said only Slovakia, Italy, Estonia and Lithuania met the deadline, while 23 member states missed it ([Agence Europe, 2.12.2026](https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc)). Trackers use different methods: DLA Piper's tracker of 1 November listed only Slovakia as having final legislation.",
+        "### 1 December 2026 – ministries' comments closed",
+        "The deadline for comments on the second version in the European Affairs Committee passed on 1 December at 10:00.",
+        "### 23–24 November 2026 – second version of the bill",
+        "The Government Legislation Centre published the second version of UC160. It went to the European Affairs Committee and the Council of Ministers' Committee for Digital Affairs ([Prawo.pl, 24.11.2026](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html)).",
+        "### 17 November 2026 – PZPA report",
+        "The Polish Association of App Partners (PZPA) published a report on ride-hailing, proposing a register of intermediaries and a financial guarantee. See [our summary](/en/article/polish-fleet-partners-want-register-of-intermediaries-pzpa-report).",
+        "### September 2026 – consultation positions",
+        "ZPP (4.09) supported the Directive's aims but criticised details of the bill. Lewiatan submitted its position with a table of comments on 10 September. The Presidium of the NSZZ \"Solidarność\" trade union (decision 99/26) gave conditional support, stressing that the presumption must be a genuine rebuttable legal presumption, not merely a shift of the burden of proof.",
+        "### 4–6 August 2026 – UC160 enters the legislative plan",
+        "The Ministry of Family, Labour and Social Policy added the bill to the government's legislative plan; on 6 August it was sent to public consultation. Background: [Platform Work Directive: Poland will miss the 2 December deadline](/en/article/platform-work-directive-poland-will-miss-deadline).",
+        "## What the bill provides (second version, 23.11.2026)",
+        "Based on summaries by Prawo.pl and Finwire; article numbers may change in later versions.",
+        "- **Presumption of employment (Art. 10):** arises when the worker or their representatives show it is plausible that the platform or an intermediary exercises direction, including control; applies regardless of the contract's name; the platform or intermediary must rebut it.\n- **Intermediaries:** a driver paid through an intermediary (for example a fleet partner) is not excluded; the presumption may apply to the platform or the intermediary.\n- **Labour inspectorate procedure:** worker's request or inspection → 14 days to rebut the presumption → decision of the district labour inspector → appeal to the labour court within one month.\n- **Penalties (Art. 51):** fines from PLN 2,000 to PLN 60,000 (~EUR 455–13,650).\n- **Ongoing contracts (Art. 55):** the presumption applies \"only to the period of the contract counted from 2 December 2026\" (our translation).\n- **Entry into force (Art. 57):** one month after publication; the impact assessment assumes 2027.",
+        "## Positions",
+        "| Party | Position | Source |\n| --- | --- | --- |\n| 7 employers' organisations (Social Dialogue Council) | halt work, hold consultations | appeal, 4.12.2026 |\n| Lewiatan Confederation | unclear definitions and presumption; risk of reclassifying contracts in many sectors | position 10.09, appeal 4.12 |\n| ZPP | supports the Directive's aims, criticises the bill's details | position 4.09 |\n| NSZZ \"Solidarność\" | conditional support; presumption as a genuine legal presumption | Presidium decision 99/26 |\n| Ministry of Justice | no justification for petty-offence liability instead of administrative fines | Prawo.pl, 4.12 |\n| PZPA (app partners) | register of intermediaries and a financial guarantee | report, 17.11 |\n| Platforms (Uber, Bolt, Freenow) | we found no new public positions in December | – |",
+        "## Transposition across the EU",
+        "| Country | Status |\n| --- | --- |\n| Slovakia | act passed on 23.09.2026, in force since 2.12.2026 |\n| Italy | implementing decree, in force since 2.12.2026 |\n| Estonia, Lithuania | transposed on time according to ETUC |\n| Germany, Luxembourg, Poland | drafts, no act passed |\n| France | admitted it would miss the deadline |",
+        "Context for fleets: [Labour inspectorate: a self-employed driver can be an employee](/en/article/labour-inspectorate-b2b-driver-employee) and [market consolidation](/en/article/taxi-companies-disappear-intermediaries-grow).",
+        "*Disclaimer: this article is for information only and is not legal advice. EUR amounts are approximate (EUR 1 ≈ PLN 4.39). Sources checked on 9.12.2026.*"
+      ],
+      "sources": [
+        "EUR-Lex — Directive (EU) 2024/2831 — https://eur-lex.europa.eu/eli/dir/2024/2831/oj",
+        "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "Prawo.pl — Przedsiębiorcy nie wiedzą, kto będzie podlegał pod przepisy o pracy platformowej, 4.12.2026 — https://www.prawo.pl/kadry/przedsiebiorcy-nie-wiedza-kto-bedzie-podlegal-pod-przepisy-o-pracy-platformowej,1559375.html",
+        "Finwire — Ustawa o pracy platformowej z grzywnami do 60 000 zł mimo krytyki, 3.12.2026 — https://finwire.pl/artykuly/praca-platformowa-projekt-ustawy-uc160-grzywny-2000-60000-zl",
+        "Lewiatan — Pracodawcy apelują o wstrzymanie prac nad ustawą o pracy platformowej, 4.12.2026 — https://lewiatan.org/pracodawcy-apeluja-o-wstrzymanie-prac-nad-ustawa-o-pracy-platformowej/",
+        "Lewiatan — position on UC160, 10.09.2026 — https://lewiatan.org/praca-za-posrednictwem-cyfrowych-platform-stanowisko-lewiatana/",
+        "ZPP — position on UC160, 4.09.2026 — https://zpp.net.pl/stanowisko-zpp-do-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/",
+        "NSZZ Solidarność — Presidium decision 99/26 — https://www.solidarnosc.org.pl/dok/wp-content/uploads/2026/09/Decyzja_Prezydium_KK_nr_99-26.pdf",
+        "Agence Europe — Only four Member States transposed EU Platform Work Directive on time, says ETUC, 2.12.2026 — https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc",
+        "DLA Piper — Updated tracker for the European Platform Work Directive, 1.11.2026 — https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/updated-tracker-for-the-european-platform-work-directive",
+        "Wikimedia Commons — Škoda Bolt WAW.jpg, Raf24, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:%C5%A0koda_Bolt_WAW.jpg"
+      ],
+      "read": 5,
+      "translated": "9 December 2026"
+    },
+    {
       "id": "g1",
       "type": "guide",
       "slug": "polish-taxi-market-explained",
@@ -358,7 +673,7 @@ window.PRO_EN = {
       ],
       "date": "6 November 2026",
       "img": "pro/komiks-flota-miasto.jpg",
-      "featured": true,
+      "featured": false,
       "hot": true,
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "The Polish taxi market explained",
@@ -427,6 +742,84 @@ window.PRO_EN = {
       "read": 9
     },
     {
+      "id": "p72",
+      "plId": "p72",
+      "slug": "polish-taxi-market-november-2026-review",
+      "cat": "rynek-polski",
+      "cats": [
+        "rynek-polski",
+        "regulacje-ue"
+      ],
+      "date": "9 December 2026",
+      "img": "pro/n-przeglad-listopad-freenow.jpg",
+      "imgCaption": "Freenow taxi in Wrocław, 26 April 2024 (archive photo, illustrative). Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "November 2026 in the Polish taxi market: second version of the platform work bill, Lyft replaces Freenow, PZPA report",
+      "lead": "In November the government published the second version of the platform work bill, Lyft announced it would replace the Freenow brand in Poland and fleet partners presented their own regulatory proposals. The month's key events.",
+      "body": [
+        "November ended just before the Platform Work Directive deadline (2 December). For fleets, the key events were the second version of the UC160 bill, the announced replacement of the Freenow brand with Lyft and the report of the Polish Association of App Partners. We follow developments around the Directive in our [live tracker](/en/article/platform-work-directive-live-tracker).",
+        "## Regulation",
+        "- **4–6 November – UC160 and UD431.** We explained why Poland would miss the platform work deadline, and described bill UD431 from the Ministry of Infrastructure (nationwide driver ID, taxi insurance, intermediaries' duties). Details: [Platform Work Directive](/en/article/platform-work-directive-poland-will-miss-deadline), [bill UD431](/en/article/bill-ud431-driver-id-taxi-insurance-intermediaries).\n- **23–24 November – second version of UC160.** The bill went to the European Affairs Committee and the Council of Ministers' Committee for Digital Affairs; ministries could comment until 1 December ([Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html)).\n- **30 November – labour inspectorate interpretation.** The Chief Labour Inspector found that self-employed drivers in the case assessed should have had employment contracts. Details: [the ruling](/en/article/labour-inspectorate-b2b-driver-employee).",
+        "## Platforms and market",
+        "- **3–5 November – Lyft replaces Freenow.** Lyft, which owns Freenow, announced it would replace the brand in Poland in Q1 2027. Details: [Lyft enters Poland](/en/article/lyft-enters-poland-freenow-becomes-lyft).\n- **4 November – Bolt Drive.** The platform's first own fleet in Poland (car rental by the minute in Warsaw). Details: [Bolt Drive](/en/article/bolt-drive-warsaw-platform-own-fleet).\n- **10 November – consolidation.** About 1,200 taxi businesses were deregistered in H1 2026, while fleet intermediaries grow. Details: [consolidation](/en/article/taxi-companies-disappear-intermediaries-grow).\n- **16 November – Bolt in Bolesławiec.** A local news site reported that Bolt rides started in the town of Bolesławiec, Lower Silesia ([bolec.info](https://www.bolec.info/boleslawiec/informacje/kategoria/45895/przewozy-bolt-w-boleslawcu-od-16-listopada-czy-to-koniec-zwyklych-taksowek-bedzie-taniej-czy-drozej)).",
+        "## Industry and safety",
+        "- **9 November – inspections.** Fake driving licences and drivers without entitlements in checks of app-based rides. Details: [inspection results](/en/article/inspections-of-app-based-rides-fake-licences).\n- **16–19 November – PZPA.** The association of app partners doubled its membership and on 17 November published a report proposing a register of intermediaries and a financial guarantee. Details: [PZPA report](/en/article/polish-fleet-partners-want-register-of-intermediaries-pzpa-report).",
+        "## Abroad",
+        "- **12–13 November.** Robotaxis in Zagreb, Munich and Madrid, and a Munich court suspending minimum fares for Uber and Bolt – covered in our Polish edition ([robotaxi](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce), [Munich](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta))."
+      ],
+      "sources": [
+        "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "bolec.info — Przewozy Bolt w Bolesławcu od 16 listopada — https://www.bolec.info/boleslawiec/informacje/kategoria/45895/przewozy-bolt-w-boleslawcu-od-16-listopada-czy-to-koniec-zwyklych-taksowek-bedzie-taniej-czy-drozej",
+        "Wikimedia Commons — FreeNow, Wroclaw (P1180339).jpg, Matti Blume, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:FreeNow%2C_Wroclaw_(P1180339).jpg"
+      ],
+      "read": 2,
+      "translated": "9 December 2026"
+    },
+    {
+      "id": "p70",
+      "plId": "p70",
+      "slug": "labour-inspectorate-b2b-driver-employee",
+      "cat": "regulacje-ue",
+      "cats": [
+        "regulacje-ue",
+        "rynek-polski"
+      ],
+      "date": "30 November 2026",
+      "img": "pro/n-gip-kierowca-b2b.jpg",
+      "imgCaption": "AI-generated illustration",
+      "hot": true,
+      "author": "PRO.portaltaxi.pl editorial team",
+      "title": "Labour inspectorate: a self-employed driver can be an employee. What decided the 12 October ruling",
+      "lead": "Poland's Chief Labour Inspector found that self-employed drivers transporting dangerous goods for one company should have had employment contracts. Fixed routes, contractual penalties, a vehicle and fuel provided by the client and a guaranteed number of shifts decided the case. The ruling does not concern passenger transport, but it shows how the inspectorate assesses B2B cooperation with drivers.",
+      "body": [
+        "The request was filed on 11 September 2026 by a company that transports dangerous goods around the clock, seven days a week. When it was short of its own drivers, it signed civil-law contracts with self-employed drivers (sole proprietorships) and considered this the correct basis for cooperation. In an [individual interpretation of 12 October 2026](https://sip.lex.pl/orzeczenia-i-pisma-urzedowe/pisma-urzedowe/gip-26-339830-gip-gpp-5180-24-2026-5-podporzadkowanie-185336607) (GIP-GPP.5180.24.2026.5), the Chief Labour Inspector (*Główny Inspektor Pracy*, GIP) found this position incorrect.",
+        "## What the inspectorate assessed",
+        "| Contract term or practice | GIP's assessment |\n| --- | --- |\n| Route set by the client, sometimes the unloading method imposed, duty to report deliveries | Subordination as to the manner and place of work |\n| Driver declares availability; a late pick-up triggers a contractual penalty | Subordination as to time |\n| Contractual penalty for refusing a job without justification | An order similar to an employer's instruction |\n| Tractor unit with trailer, fuel, tablet and workwear provided by the client | Driver integrated into the client's organisation |\n| 17–22 shifts a month and pay for standby | Continuity of work; part of the risk borne by the client |\n| Substitute allowed only with prior written consent and dangerous-goods qualifications | Limited substitution, not decisive in itself for a civil-law contract |",
+        "Table source: GIP interpretation of 12.10.2026, PortalTaxiPRO summary.",
+        "The contract listed penalties in 34 situations and shifted part of the risk of late or poor performance onto the driver. GIP found this insufficient, because the client provided the equipment, the fuel and pay for standby. The classification depends on all the terms taken together and on which features dominate, not on any single clause.",
+        "> \"The mere fact that the contractor runs a business, bears certain contractual liability, issues invoices or is formally allowed to use a third party does not therefore exclude classifying the legal relationship as employment, if the way it is performed corresponds to the essential features of employment\" – from the reasoning of the interpretation (our translation).",
+        "The company argued that some requirements stem from regulations and safety rules. GIP replied that the company passed them on to drivers as binding rules, checked compliance and backed them with penalties, so they were part of how it organised the work. According to GIP, the Supreme Court judgment of 25 February 2025 (I USKP 210/24) allows a driver to work under a civil-law contract, but does not mean that every such arrangement is outside employment.",
+        "## Who the interpretation binds",
+        "The interpretation concerns the applicant and the facts it described. It binds the bodies of the National Labour Inspectorate (*Państwowa Inspekcja Pracy*, PIP) and can be changed or revoked only if circumstances change (Art. 14b(17) of the National Labour Inspectorate Act). It does not prevent an inspection if the actual working conditions differ from those described in the request (Art. 14b(5)). An appeal lies to the regional court within one month of delivery.",
+        "Individual GIP interpretations have been available since 8 July 2026, when the reform of the labour inspectorate entered into force. According to [EY](https://www.ey.com/pl_pl/insights/workforce/b2b-umowy-cywilnoprawne-reforma-pip-7-lipca-2026), since that date a district labour inspector can also establish an employment relationship by administrative decision, which previously only a court could do.",
+        "## The presumption of employment is still only a draft",
+        "GIP assessed the contract under Art. 22 of the Labour Code and noted that these provisions do not create a presumption of employment. Such a presumption is to be introduced by the draft act on platform work (UC160), which implements [Directive (EU) 2024/2831](https://eur-lex.europa.eu/eli/dir/2024/2831/oj). According to [Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html), Art. 10 of the second version of the draft provides that:",
+        "- the presumption arises when the worker or their representatives show it is plausible that the platform or an intermediary exercises direction, including control;\n- it applies regardless of the type and name of the contract;\n- a platform or intermediary wishing to rebut it must prove that the relationship is not employment.",
+        "UC160 is not law. The second version went to the government's European Affairs Committee on 23 November; ministries could comment until 1 December, 10:00. The transposition deadline was 2 December 2026 ([why Poland missed it](/en/article/platform-work-directive-poland-will-miss-deadline)). For contracts concluded earlier and still running on that date, the Directive's presumption covers only the period from 2 December (Art. 5(6)).",
+        "> The interpretation does not decide the status of drivers in passenger transport. Some of the elements assessed – a vehicle provided by the client, availability requirements, contractual penalties – may, however, also appear in contracts between fleet partners and drivers. The assessment always depends on the specific contract and how it is performed.",
+        "*Disclaimer: this article is for information only and is not legal advice. Sources checked on 30.11.2026.*"
+      ],
+      "sources": [
+        "Główny Inspektor Pracy — interpretacja indywidualna GIP-GPP.5180.24.2026.5, 12.10.2026 (OpenLEX) — https://sip.lex.pl/orzeczenia-i-pisma-urzedowe/pisma-urzedowe/gip-26-339830-gip-gpp-5180-24-2026-5-podporzadkowanie-185336607",
+        "EUR-Lex — Dyrektywa Parlamentu Europejskiego i Rady (UE) 2024/2831 — https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831",
+        "Prawo.pl, G. J. Leśniak — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+        "Prawo.pl, M. Rotkiewicz — GIP wskazuje, kiedy kierowca jest zatrudniony jak pracownik, 30.11.2026 — https://www.prawo.pl/kadry/warunki-ktore-wedlug-pip-wskazuja-na-charakter-pracowniczy-zatrudnienia-kierowcy,1556474.html",
+        "EY — Reforma PIP wejdzie w życie 8 lipca 2026 r., 8.04.2026 — https://www.ey.com/pl_pl/insights/workforce/b2b-umowy-cywilnoprawne-reforma-pip-7-lipca-2026"
+      ],
+      "read": 4,
+      "translated": "9 December 2026"
+    },
+    {
       "id": "p69",
       "plId": "p69",
       "slug": "polish-fleet-partners-want-register-of-intermediaries-pzpa-report",
@@ -489,138 +882,6 @@ window.PRO_EN = {
       ],
       "read": 9,
       "translated": "20 November 2026"
-    },
-    {
-      "id": "p68",
-      "plId": "p68",
-      "slug": "lyft-enters-poland-freenow-becomes-lyft",
-      "cat": "newsy-platform",
-      "cats": [
-        "newsy-platform",
-        "rynek-polski"
-      ],
-      "date": "5 November 2026",
-      "img": "pro/lyft-wejscie-polska.jpg",
-      "imgCaption": "Autonomous May Mobility vehicle ordered via the Lyft app in the USA. Photo: Lyft, press materials",
-      "imgHome": "pro/lyft-wejscie-polska-home.jpg",
-      "imgHomeCaption": "Photo: Filip Klimaszewski / Freenow by Lyft, press materials",
-      "hot": true,
-      "author": "PRO.portaltaxi.pl editorial team",
-      "title": "Lyft enters Poland: Freenow becomes Lyft – what it means for fleets and drivers",
-      "lead": "Lyft, which has owned Freenow since 2025, will start replacing the Freenow brand in Poland in Q1 2027. Both apps will run in parallel for a while. The company aims to at least double its rides in Poland in 2027 and enter 15–20 more smaller cities. The change affects passengers, over 10,000 active drivers working with Freenow and the partner companies they drive for.",
-      "body": [
-        "Lyft, the US company that has owned Freenow since 2025, will start replacing the Freenow brand with its own in Poland in Q1 2027. In this text we focus on what the change means for the Polish market; Lyft's global figures are given only for scale.",
-        "## Lyft in brief",
-        "Lyft is a US ride-hailing platform based in San Francisco and listed on Nasdaq. Until 2025 it operated only in North America (USA and Canada), where it is the number two after Uber. Its CEO is David Risher.",
-        "In Q2 2026 Lyft completed 262.4m rides (+12% y/y), had 30.5m active riders (+17%) and USD 5.5bn of gross bookings (+23%). Revenue was USD 1.84bn and net income USD 50.3m. The company says ride growth came partly from Freenow by Lyft in Europe but does not publish separate figures for that segment. Unlike Uber and Bolt, Lyft does not run food or grocery delivery.",
-        "## Scale: Lyft compared with Uber, Bolt and iTaxi",
-        "| Indicator | Lyft | Uber | Bolt | iTaxi |\n| --- | --- | --- | --- | --- |\n| Data period | Q2 2026 | Q2 2026 | 2025 | 2025 |\n| Gross bookings | USD 5.5bn (quarter, rides only) | USD 58.0bn (quarter, incl. Mobility USD 29.0bn) | ~USD 14bn (annual run-rate) | not published |\n| Revenue | USD 1.84bn (quarter) | USD 14.2bn (quarter) | EUR 2.27bn (year) | PLN 90.7m (~EUR 20.7m, year) |\n| Coverage | USA, Canada + 9 European countries (Freenow) | dozens of countries | over 50 countries | Poland only; since Nov 2025 also the Ele Taxi / Taxi Polska network (29 cities) |\n| Model | ride-hailing; taxi in Europe (Freenow) | ride-hailing, taxi, delivery | ride-hailing, taxi, delivery, micromobility | taxi only, B2B focus |\n| Net result | +USD 50.3m (quarter) | profit | +EUR 0.92m (year, first profit) | +PLN 2.5m (year) |",
-        "The comparison is indicative: the companies measure their indicators differently, and Uber's data include delivery. iTaxi is a Polish taxi platform that has made 16 acquisitions of regional taxi companies, including Ele Taxi in November 2025.",
-        "> None of the companies publish their share of the Polish market. Three large platforms operate in Poland: Bolt, Uber and Freenow by Lyft.",
-        "## The Freenow acquisition",
-        "Lyft announced the purchase of Freenow on 16 April 2025 for about EUR 175m (about USD 197m) in cash. The sellers were BMW and Mercedes-Benz Mobility, co-owners since the mytaxi days. The deal closed on 31 July 2025.",
-        "Freenow operates in over 200 cities in nine countries (Lyft data for 2026): Ireland, the UK, Germany, Greece, Spain, Italy, Poland, France and Austria. After the deal the Freenow team stayed in place and countries are still run by local managers. Lyft also said that in Europe it would stay with taxis – the model Freenow has always been built on.",
-        "Lyft is moving all nine Freenow countries to its own app. In June 2025, before the deal closed, Lyft's management had told *Handelsblatt* that the Freenow brand would stay; the single-app plan is a change of course. Lyft says it plans to make the common app widely available in 2027.",
-        "## How the change will look in Poland",
-        "The rebranding is spread over time and has no end date. Details for Poland were given by Krzysztof Urban, managing director of Freenow by Lyft in Poland, in an interview with *Rzeczpospolita* (3 November 2026):",
-        "- **Since the acquisition (2025):** the app runs as \"Freenow by Lyft\". Accounts, ride history and payment methods work as before.\n- **From November 2026:** roaming starts in Warsaw – Lyft users from North America order rides in Poland in their own app, without installing Freenow. The rides are carried out by drivers working with Freenow.\n- **Q1 2027:** start of the migration to the Lyft brand and Lyft's full platform in Europe. For some time both apps will run in parallel.\n- **During 2027:** passengers will be gradually encouraged to move to the Lyft app; the Freenow name and logo are to disappear from cars.",
-        "Urban said users will not be forced to delete Freenow and install Lyft overnight. The pace is to depend on customers' reactions, as the Lyft brand is little known in Poland.",
-        "> The company has not yet said how driver and fleet-partner accounts will be migrated, or whether settlement rules and commissions will change. Status as of 5 November 2026.",
-        "The service model in Poland does not change: Freenow works with drivers who hold a passenger transport licence, often through partner companies (fleet partners) acting as carriers.",
-        "## Plans for 2027",
-        "Lyft has not disclosed an investment amount for Poland. According to Urban, the declared goals are:",
-        "- at least doubling the number of rides in Poland in 2027; Urban says the app-based ride market grows by 5–10% a year, so doubling would require – this is our conclusion – taking customers from competitors;\n- entering 15–20 more smaller cities; Freenow currently operates in 25 cities, including about 17 smaller ones;\n- strengthening its position in large cities;\n- taking part in tenders for airports and railway stations, if they are announced;\n- possible acquisitions of local companies – Urban does not rule them out but names no targets.",
-        "According to Urban, Freenow has been profitable in Poland since 2024 and works with over 10,000 active drivers; about one third of them are foreigners, most often from Ukraine.",
-        "In the longer term Lyft mentions autonomous vehicles. There are no such tests in Poland; Urban says the barrier is regulation, not technology. This is a statement of direction, not a timetable.",
-        "## What it means for fleets and drivers",
-        "For now the terms of cooperation with Freenow do not change, and the company has not announced new terms for drivers or fleet partners. The points below are our conclusions from the company's statements, not Lyft announcements.",
-        "- **Demand in smaller cities.** Entering 15–20 new cities means demand for licensed drivers and fleet partners where the platform has not operated so far. Urban points out that licensing times differ: in Warsaw about four months for a taxi licence and over a year for a driver ID, in Kraków and the Tricity two to three working days.\n- **Stronger competition for drivers.** Aiming to double rides in a market growing 5–10% a year points to a fight with Uber and Bolt for passengers and drivers, including promotions.\n- **North American tourists as new customers.** Roaming in Warsaw may add orders from the airport and hotels; the company has not said how many customers it expects.\n- **App migration in 2027.** For fleets this may mean new tools (driver app, partner panel, settlement reports). No details yet.\n- **Regulation.** Freenow opposes including taxis in the future Polish rules implementing Directive (EU) 2024/2831 and points to risks in the proposed presumption of employment and joint liability of platform and fleet partner. This is the company's position on draft rules, not law in force ([see: Poland will miss the 2 December deadline](/en/article/platform-work-directive-poland-will-miss-deadline)). It supports stricter verification of non-EU drivers, including criminal-record certificates from the country of origin.",
-        "For background on licences, fleet partners and the main players, see [our guide to the Polish taxi market](/en/guide/polish-taxi-market-explained)."
-      ],
-      "sources": [
-        "Rzeczpospolita — Koniec z Freenow, nadchodzi Lyft. Krzysztof Urban: Chcemy podwoić liczbę przejazdów (3.11.2026, in Polish) — https://www.rp.pl/uslugi/art45406401-koniec-z-freenow-nadchodzi-lyft-krzysztof-urban-chcemy-podwoic-liczbe-przejazdow",
-        "Lyft — Lyft Reports Strong Q2 2026 Results (6.08.2026) — https://investor.lyft.com/news-events-presentations/press-releases/detail/202/lyft-reports-strong-q2-2026-results",
-        "Lyft — Q2 2026 Prepared Remarks (6.08.2026) — https://www.lyft.com/blog/posts/lyft-q2-2026-earnings-prepared-remarks",
-        "Lyft — Growing out, up, going global (8.06.2026) — https://www.lyft.com/blog/posts/growing-out-up-going-global-our-way",
-        "Lyft — Lyft Goes Global: FREENOW Acquisition Complete (31.07.2025) — https://www.lyft.com/blog/posts/lyft-goes-global-freenow-acquisition-complete",
-        "TechCrunch — Lyft to buy taxi app Freenow for $197M (16.04.2025) — https://techcrunch.com/2025/04/16/lyft-to-buy-taxi-app-freenow-for-197m-to-enter-europe",
-        "Uber — Uber Announces Results for Second Quarter 2026 (5.08.2026) — https://www.businesswire.com/news/home/20260805020613/en/Uber-Announces-Results-for-Second-Quarter-2026",
-        "Trade with Estonia — Bolt hits €2.27 billion in revenue (07.2026) — https://tradewithestonia.com/bolt-profit-2025/",
-        "BizRaport — ITAXI.PL S.A., financial data 2023–2025 — https://www.bizraport.pl/krs/0000922228/itaxipl-spolka-akcyjna",
-        "Taxi Times — Was plant Lyft mit Free Now? (2.06.2025, after Handelsblatt) — https://taxi-times.com/was-plant-lyft-mit-free-now/"
-      ],
-      "read": 6,
-      "translated": "6 November 2026"
-    },
-    {
-      "id": "p54",
-      "plId": "p54",
-      "slug": "platform-work-directive-poland-will-miss-deadline",
-      "cat": "regulacje-ue",
-      "cats": [
-        "regulacje-ue",
-        "rynek-polski"
-      ],
-      "date": "4 November 2026",
-      "img": "pro/n-dyrektywa-polska.jpg",
-      "imgCaption": "AI-generated illustration",
-      "hot": true,
-      "author": "PRO.portaltaxi.pl editorial team",
-      "title": "Platform Work Directive: Poland will miss the 2 December deadline",
-      "lead": "The Polish bill implementing Directive (EU) 2024/2831 is still awaiting government approval. The transposition deadline expires on 2 December 2026. What the bill provides and what it means for platforms and fleet partners.",
-      "body": [
-        "Poland will not transpose the Platform Work Directive on time. EU member states have until 2 December 2026, and the Polish bill (government list no. UC160) has not yet been adopted by the government. After that, it still has to pass the Sejm and the Senate (the lower and upper houses of parliament) and be signed by the President.",
-        "## Where the bill stands",
-        "The draft Act on Work Performed Through Digital Labour Platforms (*ustawa o wykonywaniu pracy za pośrednictwem cyfrowych platform pracy*) was prepared by the Ministry of Family, Labour and Social Policy. It was added to the government's legislative work programme on 4 August 2026, and its text was published on 6 August. According to the programme, the Council of Ministers is due to adopt it in Q4 2026. The act is to enter into force about one month after publication (status as of 4 November 2026).",
-        "Ministry sources told money.pl that the act will not be ready in time. The ministry has not officially given a new date. Poland is not an exception: according to a tracker by Teamed (as of 27 October 2026), no EU member state yet has a fully applicable transposition in force.",
-        "## What the bill provides",
-        "- **Presumption of employment.** A person working through a platform, including a passenger transport driver, does not have to prove they are an employee. It is the platform that must show there is no employment relationship.\n- **Existing contracts.** The presumption will also cover contracts in force on the day the act takes effect, for periods from 2 December 2026.\n- **Joint and several liability.** The platform is jointly and severally liable with the intermediary that settles the worker's pay. In passenger transport, this intermediary is usually the fleet partner – a company that handles licences, settlements and often vehicles for app drivers, a typical feature of the Polish market ([see our guide](/en/guide/polish-taxi-market-explained)).\n- **Algorithmic management.** Automated decisions, such as blocking an account, are to be subject to human oversight.",
-        "> For fleet partners, joint and several liability is the key point. It binds the platform and the intermediary when a worker makes a claim, so the contracts between them may need to change.",
-        "## Employers' objections",
-        "In the public consultation, employers' organisations argued that the definition of a platform is vague, the presumption arises too easily and the time to rebut it is too short. They also criticised applying the presumption to contracts already concluded. The Polish Association of App Partners (*Polski Związek Partnerów Aplikacyjnych*, PZPA) proposes industry self-regulation. The final shape of the rules will be known after work in the government and parliament.",
-        "## What happens after 2 December",
-        "Once the deadline passes, the European Commission may open infringement proceedings against a member state (Article 258 of the Treaty on the Functioning of the European Union). Whether, and to what extent, the directive's provisions have effect before the Polish act enters into force is disputed. Companies that want to assess their model of cooperation with drivers should consult an employment lawyer."
-      ],
-      "sources": [
-        "Directive (EU) 2024/2831 of the European Parliament and of the Council, EUR-Lex — https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202402831",
-        "Ministry of Family, Labour and Social Policy — bill added to the government legislative programme (in Polish) — https://www.gov.pl/web/rodzina/projekt-ustawy-platformowej-wpisany-do-wykazu-prac-legislacyjnych-rzadu-jeszcze-w-tym-tygodniu-trafi-do-konsultacji-publicznych",
-        "Firmove.pl — Platform work: the bill after consultation (in Polish) — https://firmove.pl/aktualnosci/biznes/prowadzenie-firmy/news-praca-platformowa-projekt-ustawy-po-konsultacjach",
-        "Money.pl — Key act stuck at the ministry (in Polish) — https://www.money.pl/praca/kurierzy-traca-prace-a-rzad-zwleka-kluczowa-ustawa-utknela-w-resorcie-7309798145808480a.html",
-        "Teamed — EU Platform Work Directive transposition tracker (as of 27.10.2026) — https://www.teamed.global/eu-platform-work/transposition-tracker"
-      ],
-      "read": 3,
-      "translated": "6 November 2026"
-    },
-    {
-      "id": "p57",
-      "plId": "p57",
-      "slug": "bolt-drive-warsaw-platform-own-fleet",
-      "cat": "newsy-platform",
-      "cats": [
-        "newsy-platform",
-        "rynek-polski"
-      ],
-      "date": "4 November 2026",
-      "img": "pro/n-bolt-drive.jpg",
-      "imgCaption": "AI-generated illustration",
-      "author": "PRO.portaltaxi.pl editorial team",
-      "title": "Bolt Drive in Warsaw: the first platform-owned fleet in Poland",
-      "lead": "At the end of July Bolt launched in-app car rental in Warsaw. It started with almost 400 hybrid Toyotas and announced over PLN 150m (~EUR 34m) of investment in Poland by the end of 2027. What this means for the fleet market.",
-      "body": [
-        "At the end of July 2026 Bolt launched Bolt Drive in Warsaw – car rental by the minute, hour or day, booked in the app. Almost 400 new hybrid Toyotas appeared in the app at launch. By the end of 2027 the company plans to invest over PLN 150m (~EUR 34m) in developing the fleet and the service in Poland.",
-        "## Fleet and rules",
-        "- **Cars:** Toyota Yaris and Yaris Cross hybrids with automatic gearboxes. According to Interia, Bolt ordered 300 Yaris cars (Carolina Toyota Wola) and 202 Yaris Cross (Toyota W&J Wiśniewski); more models are to follow.\n- **Monitoring:** all cars have third-party liability insurance and a system that scores driving style (Driving Score). The company may contact a driver who drives riskily.\n- **Requirements:** at least 23 years of age and a driving licence held for at least one year; document and selfie verification in the app.\n- **Pricing:** by time and kilometres, or hourly and daily packages; the system picks the cheaper option. Fees for Warsaw's paid parking zone are included. A 15-minute reservation is free.",
-        "Bolt Drive previously operated in Estonia, Latvia, Lithuania, Germany and the Czech Republic. In Poland it enters a market that Panek left in March 2025 and where Traficar has reduced its presence in many cities.",
-        "> Bolt Drive is a service for customers, not cars rented out for passenger transport. It is the first time in Poland that a platform itself buys, services and insures a fleet – in passenger transport these tasks are carried out by fleet partners.",
-        "Bolt has not said whether it plans to use its own cars for passenger transport as well (status as of 4 November 2026). For how fleet partners work in Poland, see [our guide to the Polish taxi market](/en/guide/polish-taxi-market-explained)."
-      ],
-      "sources": [
-        "Android.com.pl — Bolt Drive launches its fleet in Warsaw, 27.07.2026 (in Polish) — https://android.com.pl/moto/1068560-bolt-drive-polska-flota-carsharing/",
-        "Tabletowo — Bolt Drive: car rental, 28.07.2026 (in Polish) — https://www.tabletowo.pl/wynajem-samochodu-bolt-drive-400-aut/",
-        "Interia Motoryzacja — Bolt Drive starts in Poland, the company invests PLN 150m (in Polish) — https://motoryzacja.interia.pl/wiadomosci/news-bolt-drive-rusza-w-polsce-firma-inwestuje-150-mln-zl-i-stawi,nId,23521262"
-      ],
-      "read": 2,
-      "translated": "6 November 2026"
     }
   ]
 };

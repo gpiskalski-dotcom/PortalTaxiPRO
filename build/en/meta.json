@@ -46,7 +46,8 @@
   "catMap": {
     "Regulation & EU": "regulacje-ue",
     "Platforms": "newsy-platform",
-    "Safety & licensing": "bezpieczenstwo"
+    "Safety & licensing": "bezpieczenstwo",
+    "Polish market": "rynek-polski"
   },
   "cats": {
     "p54": [
@@ -68,6 +69,29 @@
     "p69": [
       "regulacje-ue",
       "rynek-polski"
+    ],
+    "p71": [
+      "regulacje-ue",
+      "rynek-polski"
+    ],
+    "p72": [
+      "rynek-polski",
+      "regulacje-ue"
+    ],
+    "p70": [
+      "regulacje-ue",
+      "rynek-polski"
+    ],
+    "p59": [
+      "rynek-polski"
+    ],
+    "p56": [
+      "regulacje-ue",
+      "bezpieczenstwo"
+    ],
+    "p65": [
+      "bezpieczenstwo",
+      "regulacje-ue"
     ]
   },
   "hot": [
@@ -77,8 +101,14 @@
     "p50": "11 June 2026"
   },
   "order": [
+    "p71",
     "g1",
+    "p72",
+    "p70",
     "p69",
+    "p59",
+    "p65",
+    "p56",
     "p68",
     "p54",
     "p57",
@@ -104,5 +134,134 @@
       "dlahandlu.pl (PAP) — Dziemianowicz-Bąk: nowe przepisy w sprawie pracy platformowej będą w przyszłym roku (9.11.2026, in Polish) — https://www.dlahandlu.pl/inne/dziemianowicz-bak-nowe-przepisy-w-sprawie-pracy-platformowej-beda-w-przyszlym-roku,177615.html",
       "EUR-Lex — Directive (EU) 2024/2831 on improving working conditions in platform work — https://eur-lex.europa.eu/eli/dir/2024/2831/oj/eng"
     ]
-  }
+  },
+  "p71": {
+    "id": "p71",
+    "slug": "platform-work-directive-live-tracker",
+    "cat": "Regulation & EU",
+    "date": "9 December 2026",
+    "img": "/pro/n-live-dyrektywa-bolt-warszawa.jpg",
+    "imgCaption": "Car with Bolt markings in Warsaw, 31 May 2024 (archive photo, illustrative). Photo: Raf24 / Wikimedia Commons, CC BY 4.0",
+    "title": "Platform Work Directive in Poland, live: bill stage, who has transposed it, positions of the parties",
+    "lead": "The deadline for transposing Directive (EU) 2024/2831 passed on 2 December 2026. Poland has no act, and bill UC160 is under review in government committees. We track the stage of work, the bill's content, the parties' positions and transposition in other EU countries.",
+    "bodyFile": "p71.md",
+    "live": true,
+    "updated": "2026-12-09T13:44:00+01:00",
+    "featured": true,
+    "translated": "9 December 2026",
+    "sources": [
+      "EUR-Lex — Directive (EU) 2024/2831 — https://eur-lex.europa.eu/eli/dir/2024/2831/oj",
+      "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+      "Prawo.pl — Przedsiębiorcy nie wiedzą, kto będzie podlegał pod przepisy o pracy platformowej, 4.12.2026 — https://www.prawo.pl/kadry/przedsiebiorcy-nie-wiedza-kto-bedzie-podlegal-pod-przepisy-o-pracy-platformowej,1559375.html",
+      "Finwire — Ustawa o pracy platformowej z grzywnami do 60 000 zł mimo krytyki, 3.12.2026 — https://finwire.pl/artykuly/praca-platformowa-projekt-ustawy-uc160-grzywny-2000-60000-zl",
+      "Lewiatan — Pracodawcy apelują o wstrzymanie prac nad ustawą o pracy platformowej, 4.12.2026 — https://lewiatan.org/pracodawcy-apeluja-o-wstrzymanie-prac-nad-ustawa-o-pracy-platformowej/",
+      "Lewiatan — position on UC160, 10.09.2026 — https://lewiatan.org/praca-za-posrednictwem-cyfrowych-platform-stanowisko-lewiatana/",
+      "ZPP — position on UC160, 4.09.2026 — https://zpp.net.pl/stanowisko-zpp-do-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/",
+      "NSZZ Solidarność — Presidium decision 99/26 — https://www.solidarnosc.org.pl/dok/wp-content/uploads/2026/09/Decyzja_Prezydium_KK_nr_99-26.pdf",
+      "Agence Europe — Only four Member States transposed EU Platform Work Directive on time, says ETUC, 2.12.2026 — https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc",
+      "DLA Piper — Updated tracker for the European Platform Work Directive, 1.11.2026 — https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/updated-tracker-for-the-european-platform-work-directive",
+      "Wikimedia Commons — Škoda Bolt WAW.jpg, Raf24, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:%C5%A0koda_Bolt_WAW.jpg"
+    ]
+  },
+  "p72": {
+    "id": "p72",
+    "slug": "polish-taxi-market-november-2026-review",
+    "cat": "Polish market",
+    "date": "9 December 2026",
+    "img": "/pro/n-przeglad-listopad-freenow.jpg",
+    "imgCaption": "Freenow taxi in Wrocław, 26 April 2024 (archive photo, illustrative). Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+    "title": "November 2026 in the Polish taxi market: second version of the platform work bill, Lyft replaces Freenow, PZPA report",
+    "lead": "In November the government published the second version of the platform work bill, Lyft announced it would replace the Freenow brand in Poland and fleet partners presented their own regulatory proposals. The month's key events.",
+    "bodyFile": "p72.md",
+    "hot": false,
+    "translated": "9 December 2026",
+    "sources": [
+      "Prawo.pl — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+      "bolec.info — Przewozy Bolt w Bolesławcu od 16 listopada — https://www.bolec.info/boleslawiec/informacje/kategoria/45895/przewozy-bolt-w-boleslawcu-od-16-listopada-czy-to-koniec-zwyklych-taksowek-bedzie-taniej-czy-drozej",
+      "Wikimedia Commons — FreeNow, Wroclaw (P1180339).jpg, Matti Blume, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:FreeNow%2C_Wroclaw_(P1180339).jpg"
+    ]
+  },
+  "p70": {
+    "id": "p70",
+    "slug": "labour-inspectorate-b2b-driver-employee",
+    "cat": "Regulation & EU",
+    "date": "30 November 2026",
+    "img": "/pro/n-gip-kierowca-b2b.jpg",
+    "imgCaption": "AI-generated illustration",
+    "title": "Labour inspectorate: a self-employed driver can be an employee. What decided the 12 October ruling",
+    "lead": "Poland's Chief Labour Inspector found that self-employed drivers transporting dangerous goods for one company should have had employment contracts. Fixed routes, contractual penalties, a vehicle and fuel provided by the client and a guaranteed number of shifts decided the case. The ruling does not concern passenger transport, but it shows how the inspectorate assesses B2B cooperation with drivers.",
+    "bodyFile": "p70.md",
+    "translated": "9 December 2026",
+    "sources": [
+      "Główny Inspektor Pracy — interpretacja indywidualna GIP-GPP.5180.24.2026.5, 12.10.2026 (OpenLEX) — https://sip.lex.pl/orzeczenia-i-pisma-urzedowe/pisma-urzedowe/gip-26-339830-gip-gpp-5180-24-2026-5-podporzadkowanie-185336607",
+      "EUR-Lex — Dyrektywa Parlamentu Europejskiego i Rady (UE) 2024/2831 — https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831",
+      "Prawo.pl, G. J. Leśniak — Praca platformowa. Będzie domniemanie istnienia stosunku pracy, 24.11.2026 — https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html",
+      "Prawo.pl, M. Rotkiewicz — GIP wskazuje, kiedy kierowca jest zatrudniony jak pracownik, 30.11.2026 — https://www.prawo.pl/kadry/warunki-ktore-wedlug-pip-wskazuja-na-charakter-pracowniczy-zatrudnienia-kierowcy,1556474.html",
+      "EY — Reforma PIP wejdzie w życie 8 lipca 2026 r., 8.04.2026 — https://www.ey.com/pl_pl/insights/workforce/b2b-umowy-cywilnoprawne-reforma-pip-7-lipca-2026"
+    ]
+  },
+  "p59": {
+    "id": "p59",
+    "slug": "taxi-companies-disappear-intermediaries-grow",
+    "cat": "Polish market",
+    "date": "10 November 2026",
+    "img": "/pro/n-konsolidacja-rynku.jpg",
+    "imgCaption": "AI-generated illustration",
+    "title": "Taxi companies disappear, intermediaries grow: market consolidation in 2026",
+    "lead": "About 1,200 taxi businesses were deregistered in Poland in the first half of 2026. Platforms and the fleet intermediaries that serve them are gaining. What this means for the market ahead of the platform work act.",
+    "bodyFile": "p59.md",
+    "translated": "9 December 2026",
+    "sources": [
+      "Rzeczpospolita — Wielka ucieczka taksówkarzy do aplikacji (dane Dun & Bradstreet), 24.07.2026 — https://pro.rp.pl/raporty-ekonomiczne/art44875511-wielka-ucieczka-taksowkarzy-do-aplikacji-rewolucja-w-przewozie-osob",
+      "Interia — Firmy taksówkarskie znikają z rejestrów. Najwięksi wygrani — https://biznes.interia.pl/gospodarka/news-firmy-taksowkarskie-znikaja-z-rejestrow-najwiekszymi-wygrany,nId,23518973",
+      "PZPA — Letni zlot przedstawicieli PZPA 2026 — https://pzpa.pl/letni-zlot-przedstawicieli-pzpa-2026/",
+      "Wiadomości Handlowe — Pyszne.pl zwalnia tysiące kurierów, 20.07.2026 — https://www.wiadomoscihandlowe.pl/rynek-pracy-w-handlu/pyszne-pl-zwalnia-tysiace-kurierow-politycy-i-zwiazki-alarmuja-2536632"
+    ]
+  },
+  "p56": {
+    "id": "p56",
+    "slug": "bill-ud431-driver-id-taxi-insurance-intermediaries",
+    "cat": "Regulation & EU",
+    "date": "6 November 2026",
+    "img": "/pro/n-ud431-licencje.jpg",
+    "imgCaption": "AI-generated illustration",
+    "title": "Bill UD431: nationwide taxi driver ID, taxi insurance and new duties for intermediaries",
+    "lead": "The Ministry of Infrastructure is preparing amendments to the Road Transport Act. Intermediaries are to check the taxi roadworthiness test and insurance, and drivers will get a nationwide ID. The bill is at the outline stage.",
+    "bodyFile": "p56.md",
+    "translated": "9 December 2026",
+    "sources": [
+      "Ministerstwo Infrastruktury — zawiadomienie o sposobie załatwienia petycji, 8.07.2026 — https://www.gov.pl/attachment/223c5013-3192-45de-89a2-ba274eb86a4a",
+      "Interia Motoryzacja — Rząd bierze się za taksówkarzy — https://motoryzacja.interia.pl/wiadomosci/news-rzad-bierze-sie-za-taksowkarzy-maksymalne-ceny-i-dodatkowe-w,nId,23511172",
+      "Gazoo.pl — Rząd bierze się za Ubera i Bolta, 9.07.2026 — https://gazoo.pl/rzad-bierze-sie-za-ubera-i-bolta-pasazer-ma-wiedziec-kto-i-czym-go-wiezie.html",
+      "GazetaPrawna.pl — Centralna Ewidencja Licencji Taksówkarskich. Nowe przepisy w 2027 r. — https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11274829,koniec-latwego-dorabiania-taxi-nowe-przepisy-2027.html"
+    ]
+  },
+  "p65": {
+    "id": "p65",
+    "slug": "inspections-of-app-based-rides-fake-licences",
+    "cat": "Safety & licensing",
+    "date": "9 November 2026",
+    "img": "/pro/n-kontrole-policja.jpg",
+    "imgCaption": "AI-generated illustration",
+    "title": "Fake driving licences and drivers without entitlements: what inspections of app-based rides found",
+    "lead": "In July Warsaw police carried out 213 inspections of people providing or brokering passenger transport. 22 were driving without entitlements and four had fake driving licences. A summary of 2026 results.",
+    "bodyFile": "p65.md",
+    "translated": "9 December 2026",
+    "sources": [
+      "Infor.pl — Sprawdzili przewoźników na aplikację: niesprawne pojazdy, fałszywe prawa jazdy, 5.08.2026 — https://www.infor.pl/prawo/nowosci-prawne/7636105,sprawdzili-przewoznikow-na-aplikacje-niesprawne-pojazdy-falszywe-p.html",
+      "TVN Turbo — Kontrole przewozów na aplikację w Warszawie, 7.08.2026 — https://tvnturbo.pl/aktualnosci/kontrole-przewozow-na-aplikacje-w-warszawie-policja-ujawnila-skale-nieprawidlowosci-st9179392",
+      "GazetaPrawna.pl — Centralna Ewidencja Licencji Taksówkarskich (CELT) — https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11274829,koniec-latwego-dorabiania-taxi-nowe-przepisy-2027.html"
+    ]
+  },
+  "mdArticles": [
+    "p68",
+    "p69",
+    "p70",
+    "p59",
+    "p71",
+    "p56",
+    "p65",
+    "p72"
+  ],
+  "leadOverride": true
 }
