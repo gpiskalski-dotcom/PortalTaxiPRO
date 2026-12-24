@@ -130,8 +130,8 @@ const PRO_NAV_EN = [
   { id: 'guide', label: 'Przewodnik', guide: true },
   { id: 'rynek-polski', label: 'Rynek PL' },
   { id: 'regulacje-ue', label: 'Regulacje' },
+  { id: 'rynki-zagraniczne', label: 'Rynki zagraniczne' },
   { id: 'newsy-platform', label: 'Platformy' },
-  { id: 'bezpieczenstwo', label: 'Bezpieczeństwo' },
 ];
 const proNavItems = () => window.PRO_LANG === 'en'
   ? PRO_NAV_EN.filter((c) => window.PRO.articles.some((a) => (a.cats || [a.cat]).includes(c.id)))
