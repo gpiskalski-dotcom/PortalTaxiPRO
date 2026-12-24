@@ -176,21 +176,7 @@ a7: {
     'Licencje metropolitalne oznaczałyby większą pewność prawną, mniejsze ryzyko kar i prostsze planowanie pracy floty. Projekt UD431 zmienia inną zasadę: pojazd będzie mógł być zgłoszony najwyżej do dwóch licencji z obszaru licencyjnego ([szczegóły projektu](@p56)).',
   ],
 },
-a8: {
-  title: 'Hiszpania: limity licencji VTC i obowiązek rezerwacji. Czego uczy model hiszpański',
-  lead: 'Hiszpania reguluje przewozy na aplikację ostrzej niż większość krajów UE: na jedną licencję VTC może przypadać 30 licencji taksówkowych, a w Katalonii obowiązuje rezerwacja z wyprzedzeniem. Po zmianie przepisów w 2019 r. Uber i Cabify wycofały się z Barcelony.',
-  body: [
-    'Usługi typu Uber czy Cabify działają w Hiszpanii na licencjach VTC (wynajem pojazdu z kierowcą). Są one limitowane ilościowo i obłożone dodatkowymi wymogami w porównaniu z taksówkami.',
-    '## Proporcja 1:30',
-    'Podstawowym narzędziem jest proporcja: jedna licencja VTC na 30 licencji taksówkowych. Według źródeł branżowych w Hiszpanii wydano ok. 6,7 tys. licencji VTC, z czego ok. 2,7 tys. w Madrycie. Celem jest ochrona równowagi w transporcie miejskim i dochodów taksówkarzy.',
-    '## Katalonia: rezerwacja z wyprzedzeniem',
-    'Katalońskie przepisy z 2019 r. wprowadziły obowiązek rezerwacji przejazdu VTC z wyprzedzeniem co najmniej 15 minut. Po ich wejściu Uber i Cabify wycofały się z Barcelony; według ówczesnych szacunków pracę straciło ponad 2 tys. osób. Uber wrócił później do Barcelony we współpracy z licencjonowanymi taksówkarzami.',
-    '## Spór o konkurencję',
-    'Platformy argumentują, że limity ograniczają konkurencję i dostępność usług. Taksówkarze odpowiadają, że stabilizują rynek i chronią ich dochody. Ten sam spór toczy się w całej Europie – zob. [sąd w Monachium o cenach minimalnych](@p67).',
-    '> Polska wybrała inną drogę (licencja taksówkowa dla kierowców aplikacji, lex Uber). Doświadczenia Madrytu i Barcelony pokazują skutki twardych limitów podaży.',
-    UPD,
-  ],
-},
+a8: require('./old_a8.js'),
 a9: {
   title: 'Niemcy: obowiązek powrotu do bazy. Jak prawo ogranicza Ubera i Bolta',
   lead: 'Niemiecka ustawa o przewozie osób nakłada na wynajem pojazdu z kierowcą, w którym działają Uber i Bolt, obowiązek powrotu do bazy po każdym kursie. W czerwcu 2026 r. Federalny Trybunał Sprawiedliwości potwierdził tę zasadę.',

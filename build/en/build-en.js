@@ -3,6 +3,7 @@
 // Źródła treści: articles.json (p54, p57, p50), pliki <id>.md z listy meta.mdArticles, content-guide.md, meta.json
 // oraz pliki <id>.md z nagłówkiem (--- slug, title, lead, opcjonalnie img, imgCaption, translated, hot ---).
 // Teksty z nagłówkiem dziedziczą datę, kategorie, ilustrację i źródła z wersji PL (pro-data.js),
+// chyba że podają własne (img w nagłówku, sekcja "## Sources" na końcu),
 // więc najpierw uruchom build/build.js. Link do tekstu EN: [opis](@p66).
 // Kolejność: meta.pinned, potem jak w wersji PL (od najnowszych).
 const fs = require('fs');
@@ -89,16 +90,20 @@ const img = (s) => (s || '').replace(/^\//, '');
 
 const out = [];
 
-// Przewodnik: sekcja "## Sources" -> pole sources
+// sekcja "## Sources" na końcu tekstu -> pole sources
+const splitSources = (all) => {
+  const si = all.findIndex((b) => /^##\s+Sources\s*$/.test(b));
+  if (si < 0) return { blocks: all, sources: [] };
+  return {
+    blocks: all.slice(0, si),
+    sources: all.slice(si + 1).join('\n').split('\n').filter((l) => l.startsWith('- ')).map((l) => l.slice(2).replace(/\*/g, '').trim()),
+  };
+};
+
+// Przewodnik
 {
   const g = meta.guide;
-  let blocks = toBlocks(fs.readFileSync(path.join(DIR, g.bodyFile), 'utf8'));
-  const si = blocks.findIndex((b) => /^##\s+Sources\s*$/.test(b));
-  let sources = [];
-  if (si >= 0) {
-    sources = blocks.slice(si + 1).join('\n').split('\n').filter((l) => l.startsWith('- ')).map((l) => l.slice(2).replace(/\*/g, '').trim());
-    blocks = blocks.slice(0, si);
-  }
+  const { blocks, sources } = splitSources(toBlocks(fs.readFileSync(path.join(DIR, g.bodyFile), 'utf8')));
   out.push({
     id: g.id, type: 'guide', slug: g.slug, cat: g.cat, cats: g.cats, date: g.date, img: img(g.img),
     featured: !meta.leadOverride, hot: true, author: 'PRO.portaltaxi.pl editorial team',
@@ -131,12 +136,12 @@ arts.forEach((a) => out.push(fromJson(a)));
 
 front.forEach((h) => {
   const p = plById[h.id];
-  const blocks = toBlocks(h.body);
+  const { blocks, sources } = splitSources(toBlocks(h.body));
   out.push({
     id: h.id, plId: h.id, slug: h.slug, cat: p.cat, cats: p.cats || [p.cat], date: enDate(p.date),
     img: img(h.img || p.img), imgCaption: h.img ? h.imgCaption : enCaption(h.id, p.imgCaption),
     hot: h.hot === 'true' || undefined, author: 'PRO.portaltaxi.pl editorial team', title: h.title, lead: h.lead, body: blocks,
-    sources: (p.sources || []).map(enSource), read: readMin(blocks), translated: h.translated || '24 December 2026',
+    sources: sources.length ? sources : (p.sources || []).map(enSource), read: readMin(blocks), translated: h.translated || '24 December 2026',
   });
 });
 

@@ -1,0 +1,48 @@
+// Publikacja 24.12.2026
+module.exports = {
+  id: 'p77',
+  pub: '2026-12-24T23:05:00+01:00',
+  date: '24 grudnia 2026',
+  cat: 'regulacje-ue',
+  cats: ['regulacje-ue'],
+  img: 'pro/n-dyrektywa-stan-ue.jpg',
+  imgCaption: 'Grafika: PRO.portaltaxi.pl',
+  author: 'Redakcja PRO.portaltaxi.pl',
+  title: 'Trzy tygodnie po terminie dyrektywy platformowej: nowe przepisy uchwaliło co najmniej pięć państw',
+  lead: 'Termin wdrożenia dyrektywy o pracy platformowej minął 2 grudnia 2026 r. Przepisy obowiązują na Słowacji, we Włoszech, w Estonii i w Grecji, a Litwa uchwaliła je z wejściem w życie w 2027 r. Czeska ustawa jest w Senacie, a polski projekt nie trafił jeszcze do Sejmu.',
+  body: [
+    '[Dyrektywa (UE) 2024/2831](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831) wprowadza wzruszalne domniemanie stosunku pracy, które obala platforma. Dla umów zawartych przed 2 grudnia 2026 r. działa ono tylko od tej daty (art. 5 ust. 6). Poszczególne państwa są na różnych etapach, a zestawienia firm doradczych i organizacji różnią się między sobą.',
+    '## Stan na 24 grudnia 2026 r.',
+    '| Etap | Państwa |\n| --- | --- |\n| Obowiązuje | Słowacja i Włochy (od 2.12), Grecja (od 4.12, art. 9 od 1.1.2027), Estonia (od 15.12) |\n| Uchwalone, jeszcze nie obowiązuje | Litwa (głosowanie 1.12) |\n| Wcześniejsze przepisy krajowe, wdrożenie częściowe według Teamed | Belgia, Bułgaria, Chorwacja, Hiszpania, Malta, Portugalia |\n| Projekt w parlamencie | Czechy (po głosowaniu w izbie niższej, w Senacie), Finlandia (od 5.11) |\n| Projekt przed parlamentem lub na innym etapie | Polska, Austria, Rumunia, Holandia, Łotwa, Cypr, Luksemburg |\n| Brak rządowego projektu lub tekstu | Niemcy, Francja, Dania (projekt planowany na luty 2027), Szwecja (propozycja komisji), Irlandia, Węgry, Słowenia |',
+    'Tabela opiera się na aktach prawnych oraz zestawieniach [Teamed z 16 grudnia](https://www.teamed.global/eu-platform-work/transposition-tracker), [Fisher Phillips z 18 grudnia](https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive) i [The Gig Economy Project z 4 grudnia](https://thegigeconomyproject.substack.com/p/5-laws-down-22-to-go-why-are-ministers). Częściowe przepisy obejmują czasem tylko dostawy, a nie przewóz osób (np. na Malcie). W Portugalii reforma została odrzucona 19 czerwca.',
+    '## Gdzie przepisy już są',
+    'Na Słowacji obowiązuje [ustawa 262/2026](https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf), a we Włoszech [dekret ustawodawczy 208/2026](https://pg-perugia.giustizia.it/cmsresources/cms/documents/DL%20208%202026%20lavoro%20piattaforme%20digitali.pdf). Estonia ogłosiła [ustawę 5 grudnia](https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html). Datę jej wejścia w życie, 15 grudnia, podaje [Teamed](https://www.teamed.global/eu-platform-work/transposition-tracker) za dziennikiem urzędowym Riigi Teataja; wcześniej [estońska izba handlowo-przemysłowa](https://www.koda.ee/et/uudised/riigikogu-vottis-vastu-platvormitoo-seaduse) wskazywała 2 grudnia. Grecka [ustawa 5364/2026](https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/) została ogłoszona 4 grudnia.',
+    'Litewski Seimas przyjął zmiany [1 grudnia](https://www.lrt.lt/naujienos/verslas/4/3131146/seimas-prieme-platformu-darbuotojams-palanku-pakeitima-gales-deretis-del-paslaugu-kainu). Według LRT i portalu 15min większość z nich wejdzie w życie [1 stycznia 2027 r.](https://www.15min.lt/verslas/naujiena/darbas/nuo-sausio-pokyciai-dirbantiems-per-skaitmenines-platformas-1740-2818788), a kryterium dotyczące ceny zmieni się od 1 września 2027 r. Teamed podaje natomiast, że większość przepisów zacznie działać we wrześniu 2027 r. Nie potwierdziliśmy podpisu prezydenta.',
+    '## Najbliższe kroki',
+    '- Czechy: Izba Poselska przyjęła ustawę [9 grudnia](https://www.psp.cz/sqw/historie.sqw?o=10&T=301), a termin dla Senatu mija 9 stycznia. [Ministerstwo](https://mpsv.gov.cz/snemovna-schvalila-zakon-o-platformove-praci-definice-zavisle-prace-zustava-v-zakoniku-prace-beze-zmeny) mówi o wejściu w życie 1 stycznia 2027 r., zależnie od przebiegu procesu.\n- Austria: projekt obejmujący także kierowców jest w konsultacjach [od 10 grudnia do 6 stycznia](https://www.derstandard.at/story/3000000353806/); [Kosmo](https://www.kosmo.at/app-sperrt-zugang-einkommen-weg-oesterreich-plant-neue-rechte-fuer-zusteller-und-fahrer/) podaje 7 stycznia.\n- Rumunia: ministerstwo pracy przedstawiło [projekt rozporządzenia nadzwyczajnego](https://informat.ro/en/current-affairs/labor-ministry-proposes-new-rules-for-uber-bolt-drivers-and-couriers-150803). Stosunek pracy miałby powstawać przy co najmniej trzech kryteriach podporządkowania.\n- Polska: ostatnie wpisy na [karcie projektu UC160](https://legislacja.rcl.gov.pl/projekt/12413254) pochodzą z 1 i 2 grudnia. Do 24 grudnia nie było tam wpisu o Stałym Komitecie Rady Ministrów, Radzie Ministrów ani Sejmie.',
+    '## Znaczenie dla flot',
+    'Dla floty działającej w kilku państwach liczy się krajowa data wejścia w życie, a nie sam termin z dyrektywy. W Polsce projekt nie jest obowiązującym prawem. Jego [druga wersja](https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf) zakłada wejście w życie miesiąc po ogłoszeniu (art. 62).',
+    'Fisher Phillips spodziewa się [formalnych kroków Komisji Europejskiej w 2027 r.](https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive) Informacji o wszczętym postępowaniu przeciwko któremukolwiek państwu nie znaleźliśmy. Słowacką ustawę opisaliśmy [w listopadzie](@p55).',
+    'Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026.'
+  ],
+  sources: [
+    'EUR-Lex — dyrektywa (UE) 2024/2831, tekst polski, 2024 — https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831',
+    'Teamed — zestawienie stanu wdrożenia dyrektywy (dostawca usług zatrudnienia), stan na 16.12.2026 — https://www.teamed.global/eu-platform-work/transposition-tracker',
+    'Fisher Phillips — przegląd państw, które nie dotrzymały terminu, 18.12.2026 — https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive',
+    'The Gig Economy Project — przegląd wdrożenia dyrektywy (perspektywa propracownicza), 4.12.2026 — https://thegigeconomyproject.substack.com/p/5-laws-down-22-to-go-why-are-ministers',
+    'Slov-Lex — ustawa 262/2026 Z.z., 2026 — https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf',
+    'Prokuratura Generalna w Perugii — tekst dekretu ustawodawczego 208/2026 z 2.11.2026 — https://pg-perugia.giustizia.it/cmsresources/cms/documents/DL%20208%202026%20lavoro%20piattaforme%20digitali.pdf',
+    'Riigi Teataja — estońska ustawa o pracy platformowej, ogłoszona 5.12.2026 — https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html',
+    'Estońska Izba Handlowo-Przemysłowa (koda.ee) — przyjęcie ustawy przez Riigikogu, 19.11.2026 — https://www.koda.ee/et/uudised/riigikogu-vottis-vastu-platvormitoo-seaduse',
+    'esd.gr — omówienie greckiej ustawy 5364/2026, grudzień 2026 — https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/',
+    'LRT — przyjęcie przepisów o pracy platformowej przez Seimas, grudzień 2026 — https://www.lrt.lt/naujienos/verslas/4/3131146/seimas-prieme-platformu-darbuotojams-palanku-pakeitima-gales-deretis-del-paslaugu-kainu',
+    '15min.lt — zmiany od stycznia dla pracujących przez platformy, grudzień 2026 — https://www.15min.lt/verslas/naujiena/darbas/nuo-sausio-pokyciai-dirbantiems-per-skaitmenines-platformas-1740-2818788',
+    'Izba Poselska Czech — przebieg prac nad drukiem 301, dostęp 24.12.2026 — https://www.psp.cz/sqw/historie.sqw?o=10&T=301',
+    'Ministerstwo Pracy i Spraw Socjalnych Czech — komunikat o przyjęciu ustawy przez Izbę Poselską, grudzień 2026 — https://mpsv.gov.cz/snemovna-schvalila-zakon-o-platformove-praci-definice-zavisle-prace-zustava-v-zakoniku-prace-beze-zmeny',
+    'Der Standard — austriacki projekt Plattformarbeitsgesetz, grudzień 2026 — https://www.derstandard.at/story/3000000353806/',
+    'Kosmo — austriacki projekt a dostawcy i kierowcy, grudzień 2026 — https://www.kosmo.at/app-sperrt-zugang-einkommen-weg-oesterreich-plant-neue-rechte-fuer-zusteller-und-fahrer/',
+    'Informat.ro — projekt rumuńskiego ministerstwa pracy dla kierowców i kurierów, grudzień 2026 — https://informat.ro/en/current-affairs/labor-ministry-proposes-new-rules-for-uber-bolt-drivers-and-couriers-150803',
+    'Rządowe Centrum Legislacji — karta projektu UC160, stan na 24.12.2026 — https://legislacja.rcl.gov.pl/projekt/12413254',
+    'Rządowe Centrum Legislacji — projekt ustawy UC160, wersja 2, 23–24.11.2026 — https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf'
+  ]
+};
