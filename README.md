@@ -21,6 +21,13 @@ Branżowy serwis informacyjny B2B rynku taxi w Polsce (Portal Taxi). Serwis dla 
 | `cookie-consent.js`, `polityka-*.html`, `regulamin.html` | zgody (PostHog EU) i strony prawne |
 | `pro/`, `thumbs/pro/`, `uploads/` | obrazy: każdy obraz artykułu w 2 wersjach — `pro/<nazwa>` (~1100 px) i `thumbs/pro/<nazwa>` (540 px), nazwy ASCII bez spacji |
 
+## Ilustracje
+- `build/images.js` przypisuje ilustrację i podpis PL/EN do id artykułu i nadpisuje `img` z plików treści. Po zmianie zbudować PL, potem EN.
+- Obraz pokazuje temat tekstu, a nie samo taxi: instytucja przy regulacjach, miejsce przy wydarzeniu, marka tylko przy tekście o tej marce.
+- Marka nigdy przy tekście o przestępstwie lub upadłości, którego nie dotyczy.
+- To samo zdjęcie najwyżej w dwóch tekstach.
+- Zdjęcia z Wikimedia Commons (`pro/c-*`): autor i licencja w podpisie. Grafiki AI: podpis „Ilustracja wygenerowana przez AI”.
+
 ## Backend
 - Supabase `mysvdwfdthhbppdnicuz` (Lovable Cloud): newsletter (`newsletter_subscribers`, tylko INSERT dla anon), logowanie i panel partnera. Klucz w kodzie to publiczny klucz anon.
 

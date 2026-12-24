@@ -1358,7 +1358,8 @@ window.PRO_EN = {
         "przeglad-prasy"
       ],
       "date": "9 June 2026",
-      "img": "uploads/jazda-deszcz-warszawa.png",
+      "img": "pro/c-zabki-ulica.jpg",
+      "imgCaption": "Powstańców Street in Ząbki, 2009 (illustrative). Photo: geo573 / Wikimedia Commons, CC BY 3.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Fatal crash in Ząbki reopens the debate on the safety of app-based rides",
       "lead": "A driver on an app-based ride made a U-turn just before a junction in Ząbki near Warsaw; two people died. Lawyers quoted by the daily Rzeczpospolita say that swift suspension of licences for breaches would be more effective than tests.",
@@ -1384,7 +1385,8 @@ window.PRO_EN = {
         "przeglad-prasy"
       ],
       "date": "9 June 2026",
-      "img": "pro/real-byd-taxi.png",
+      "img": "pro/c-byd-seal-u.jpg",
+      "imgCaption": "BYD Seal U DM-i, May 2025 (illustrative). Photo: Alexander Migl / Wikimedia Commons, CC BY-SA 4.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "BYD Seal U DM-i after 40,000 km as a taxi: a driver's experience",
       "lead": "A driver working with Freenow covered 40,000 km in half a year in a Chinese plug-in hybrid. Speaking to the magazine Auto Świat, the driver praises its durability and comfort. For fleets, it is one of the first documented cases of a BYD in Polish passenger transport.",
@@ -1415,7 +1417,8 @@ window.PRO_EN = {
         "przeglad-prasy"
       ],
       "date": "2 June 2026",
-      "img": "uploads/rynek-skrzyzowanie-warszawa.png",
+      "img": "pro/c-kurier-warszawa.jpg",
+      "imgCaption": "Bicycle courier in Warsaw, 2011 (illustrative). Photo: Artur Kuczmarski / Wikimedia Commons, CC BY-SA 3.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Natviol: driving and courier work are resistant to AI. What the fleet partner's material says",
       "lead": "In sponsored material published on Infor.pl, the fleet company Natviol argues that drivers and couriers are the largest group of independent platform workers and that their work cannot be automated in the coming years.",
@@ -1440,7 +1443,8 @@ window.PRO_EN = {
         "analizy"
       ],
       "date": "31 May 2026",
-      "img": "pro/komiks-flota-miasto.jpg",
+      "img": "pro/c-mechanik-warsztat.jpg",
+      "imgCaption": "Suspension repair in a car workshop (illustrative). Photo: Shixart1985 (cropped) / Wikimedia Commons, CC BY 2.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Fleet operating costs are rising faster than fares. Operators are cutting margins",
       "lead": "Insurance for passenger transport vehicles, servicing and depreciation are rising faster than fares. We estimate the cost of running a hybrid in intensive use at about PLN 0.72 per km. This is an estimate, not registry data.",
@@ -1549,8 +1553,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "28 May 2026",
-      "img": "pro/komiks-urzad.jpg",
-      "imgCaption": "AI-generated illustration",
+      "img": "pro/c-katowice-metropolia.jpg",
+      "imgCaption": "Aerial view of central Katowice, April 2026 (illustrative). Photo: Adrian Tync / Wikimedia Commons, CC BY-SA 4.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Metropolitan taxi licences are back under discussion in Poland. An end to the licence-area trap?",
       "lead": "A Polish taxi licence is valid in the area of one municipality, so in metropolitan areas a driver can easily risk a fine. The idea of licences covering whole metropolitan areas is back in the debate. The law already allows agreements between municipalities.",
@@ -1618,7 +1622,8 @@ window.PRO_EN = {
         "rynki-zagraniczne"
       ],
       "date": "5 June 2026",
-      "img": "pro/cover-zagranica-3.png",
+      "img": "pro/n-monachium-ceny.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Germany: the return-to-base obligation. How the law constrains Uber and Bolt",
       "lead": "Germany's Passenger Transport Act requires vehicles hired with a driver, the category in which Uber and Bolt operate, to return to base after every trip. In June 2026 the Federal Court of Justice confirmed this rule.",
@@ -1649,7 +1654,8 @@ window.PRO_EN = {
         "rynki-zagraniczne"
       ],
       "date": "25 May 2026",
-      "img": "pro/cover-zagranica-4.png",
+      "img": "pro/c-hanower-protest.jpg",
+      "imgCaption": "Taxi drivers’ protest in Hanover, 28 March 2019 (illustrative). Photo: C.Suthorn / Wikimedia Commons, CC BY-SA 4.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Transport protests in Western Europe: two fronts, taxi drivers and app drivers",
       "lead": "In Germany and Spain, both taxi drivers demanding equal rules for all and app drivers protesting against commissions and low payouts are taking to the streets. Similar tensions can be seen in Poland.",
@@ -1715,7 +1721,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "1 June 2026",
-      "img": "pro/komiks-flota.jpg",
+      "img": "pro/c-taksometr.jpg",
+      "imgCaption": "Taximeter in a Polish taxi, 2013 (illustrative). Photo: MOs810 / Wikimedia Commons, CC BY-SA 3.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Taxi fleet profitability in 2026: an estimate of the break-even point per vehicle",
       "lead": "With an estimated cost of about PLN 0.72 per km and commissions of 28–31 per cent of turnover, a vehicle breaks even at around PLN 3,500 of weekly turnover. This is our model, not registry data.",

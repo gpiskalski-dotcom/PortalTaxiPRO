@@ -1,4 +1,4 @@
-// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-24T22:24:16.748Z (build/build.js).
+// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-24T23:23:51.186Z (build/build.js).
 // Artykuł z polem pub (ISO) pojawia się w serwisie dopiero od tej chwili (harmonogram publikacji).
 
 const PRO = {
@@ -1241,7 +1241,7 @@ const PRO = {
         "bezpieczenstwo",
         "przeglad-prasy"
       ],
-      "img": "uploads/jazda-deszcz-warszawa.png",
+      "img": "pro/c-zabki-ulica.jpg",
       "title": "Wypadek w Ząbkach otwiera na nowo debatę o bezpieczeństwie przewozów na aplikację",
       "lead": "Kierowca wykonujący kurs z aplikacji zawrócił tuż przed skrzyżowaniem w Ząbkach; zginęły dwie osoby. Prawnicy cytowani przez „Rzeczpospolitą” wskazują, że skuteczniejsze od egzaminów byłoby szybkie zawieszanie licencji za naruszenia.",
       "source": "Rzeczpospolita",
@@ -1260,7 +1260,8 @@ const PRO = {
       "author": "Redakcja PRO.portaltaxi.pl",
       "sources": [
         "Rzeczpospolita — Po wypadku w Ząbkach eksperci o tym, jak zwiększyć bezpieczeństwo przewozów na aplikację — https://www.rp.pl/prawo-drogowe/art44586391-po-wypadku-w-zabkach-eksperci-o-tym-jak-zwiekszyc-bezpieczenstwo-przewozow-na-aplikacje"
-      ]
+      ],
+      "imgCaption": "Ulica Powstańców w Ząbkach, 2009 r. (zdjęcie ilustracyjne). Fot. geo573 / Wikimedia Commons, CC BY 3.0"
     },
     {
       "id": "p48",
@@ -1269,7 +1270,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-byd-taxi.png",
+      "img": "pro/c-byd-seal-u.jpg",
       "title": "BYD Seal U DM-i po 40 000 km jako taksówka. Doświadczenia kierowcy",
       "lead": "Kierowca współpracujący z FreeNow przejechał chińską hybrydą plug-in 40 000 km w pół roku. W rozmowie z „Auto Światem” chwali trwałość i komfort. Dla flot to jeden z pierwszych opisanych przypadków BYD w polskich przewozach.",
       "source": "Auto Świat",
@@ -1290,7 +1291,8 @@ const PRO = {
         "Auto Świat — Czy chiński SUV to dobre auto na taksówkę? Tak BYD Seal U DM-i wypadł na 40 000 km — https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-chinski-suv-to-dobre-auto-na-taksowke-tak-byd-seal-u-dm-i-wypadl-na-40000-km/72nd362",
         "Motoryzacja Interia — BYD Seal U DM-i: hybryda z Chin za ok. 170 tys. zł — https://motoryzacja.interia.pl/testy/pierwsza-jazda/news-byd-seal-u-dm-i-to-hybryda-za-170-tys-zl-cena-to-hit-a-jak-j,nId,7831327"
       ],
-      "author": "Redakcja PRO.portaltaxi.pl"
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "imgCaption": "BYD Seal U DM-i, maj 2025 r. (zdjęcie ilustracyjne). Fot. Alexander Migl / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p47",
@@ -1300,7 +1302,7 @@ const PRO = {
         "autonomiczne",
         "przeglad-prasy"
       ],
-      "img": "uploads/rynek-skrzyzowanie-warszawa.png",
+      "img": "pro/c-kurier-warszawa.jpg",
       "title": "Natviol: zawód kierowcy i kuriera jest odporny na AI. Co mówi materiał partnera flotowego",
       "lead": "W materiale partnerskim opublikowanym w Infor.pl firma flotowa Natviol przekonuje, że kierowcy i kurierzy są największą grupą niezależnych pracowników platform, a ich pracy nie da się w najbliższych latach zautomatyzować.",
       "source": "Infor (Kadry)",
@@ -1319,7 +1321,8 @@ const PRO = {
       "author": "Redakcja PRO.portaltaxi.pl",
       "sources": [
         "Infor.pl (materiał partnera: Natviol) — Taksówkarz i kurier: bezpieczny zawód w dobie sztucznej inteligencji — https://kadry.infor.pl/wiadomosci/7595683,taksowkarz-i-kurier-bezpieczny-zawod-w-dobie-sztucznej-inteligencji-to-najliczniejsza-grupa-niezaleznych-pracownikow.html"
-      ]
+      ],
+      "imgCaption": "Kurier rowerowy w Warszawie, 2011 r. (zdjęcie ilustracyjne). Fot. Artur Kuczmarski / Wikimedia Commons, CC BY-SA 3.0"
     },
     {
       "id": "a2",
@@ -1328,7 +1331,7 @@ const PRO = {
         "rynek-polski",
         "analizy"
       ],
-      "img": "pro/komiks-flota-miasto.jpg",
+      "img": "pro/c-mechanik-warsztat.jpg",
       "title": "Koszty działalności flot rosną szybciej niż stawki. Operatorzy tną marże",
       "lead": "Ubezpieczenia aut w przewozie osób, serwis i amortyzacja rosną szybciej niż stawki. Redakcja szacuje koszt utrzymania hybrydy w intensywnej eksploatacji na ok. 0,72 zł/km. To szacunek, nie dane rejestrowe.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1349,7 +1352,8 @@ const PRO = {
       "sources": [
         "Instytut Jagielloński — raport ride-hailing (kontekst rynku i prowizji) — https://www.jagiellonski.pl/ride-hailing-posrednictwo-w-przewozach-osobowych-polska-reforma/",
         "Analiza własna PRO.portaltaxi.pl na podstawie danych operatorów (szacunki, nie dane rejestrowe)."
-      ]
+      ],
+      "imgCaption": "Naprawa zawieszenia w warsztacie samochodowym (zdjęcie ilustracyjne). Fot. Shixart1985 (kadr) / Wikimedia Commons, CC BY 2.0"
     },
     {
       "id": "a5",
@@ -1427,7 +1431,7 @@ const PRO = {
         "regulacje-ue",
         "rynek-polski"
       ],
-      "img": "pro/komiks-urzad.jpg",
+      "img": "pro/c-katowice-metropolia.jpg",
       "title": "Postulat licencji metropolitalnych wraca do dyskusji. Koniec pułapki obszarowej?",
       "lead": "Licencja taksówkowa obowiązuje na obszarze jednej gminy, więc w aglomeracjach kierowca łatwo naraża się na mandat. W debacie wraca postulat licencji obejmujących całe aglomeracje. Prawo już dziś dopuszcza porozumienia międzygminne.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1447,7 +1451,7 @@ const PRO = {
         "Biznes.gov.pl — Licencja na taksówkę (obszar gminy, zasady przewozu) — https://www.biznes.gov.pl/pl/portal/ou475",
         "Poradnik Przedsiębiorcy — Licencja na taksówkę: co warto wiedzieć — https://poradnikprzedsiebiorcy.pl/-licencja-na-taksowke-co-warto-wiedziec"
       ],
-      "imgCaption": "Ilustracja wygenerowana przez AI"
+      "imgCaption": "Centrum Katowic z lotu ptaka, kwiecień 2026 r. (zdjęcie ilustracyjne). Fot. Adrian Tync / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "a8",
@@ -1490,7 +1494,7 @@ const PRO = {
       "cats": [
         "rynki-zagraniczne"
       ],
-      "img": "pro/cover-zagranica-3.png",
+      "img": "pro/n-monachium-ceny.jpg",
       "title": "Niemcy: obowiązek powrotu do bazy. Jak prawo ogranicza Ubera i Bolta",
       "lead": "Niemiecka ustawa o przewozie osób nakłada na wynajem pojazdu z kierowcą, w którym działają Uber i Bolt, obowiązek powrotu do bazy po każdym kursie. W czerwcu 2026 r. Federalny Trybunał Sprawiedliwości potwierdził tę zasadę.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1510,7 +1514,8 @@ const PRO = {
         "LTO — BGH: Uber muss nach Fahrt zurück zum Betriebsgelände (sygn. I ZR 123/25) — https://www.lto.de/recht/nachrichten/n/bgh-izr12325-rueckkehr-mietwagen-uber-taxis-betriebsgelaende",
         "taxi heute — Verstöße gegen die Rückkehrpflicht wiegen immer schwer (PBefG) — https://www.taxi-heute.de/de/news/personenbefoerderungsrecht-auch-pbefg_verstoesse-gegen-die-rueckkehrpflicht-wiegen-immer-schwer-22781.html",
         "Juraarchiv — Rückkehrpflicht für Mietwagenanbieter: BGH-Entscheidung, EU-Kontext und Folgen — https://www.juraarchiv.de/rueckkehrpflicht-fuer-mietwagenanbieter-bgh-entscheidung-eu-kontext-und-folgen-fuer-die-branche/"
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "a10",
@@ -1518,7 +1523,7 @@ const PRO = {
       "cats": [
         "rynki-zagraniczne"
       ],
-      "img": "pro/cover-zagranica-4.png",
+      "img": "pro/c-hanower-protest.jpg",
       "title": "Protesty przewoźników w Europie Zachodniej. Dwa fronty: taksówkarze i kierowcy aplikacji",
       "lead": "W Niemczech i Hiszpanii protestują zarówno taksówkarze, domagający się równych zasad dla wszystkich, jak i kierowcy aplikacji, protestujący przeciw prowizjom i niskim wypłatom. Podobne napięcia widać w Polsce.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1539,7 +1544,8 @@ const PRO = {
         "Rabbit Trans Poland — Dlaczego niemieckie taksówki wypowiedziały wojnę Uberowi (protesty: Frankfurt, Moguncja, Wiesbaden, Monachium) — https://www.rabbittranspoland.com/pl/post/dlaczego-niemieckie-taks%C3%B3wki-wypowiedzia%C5%82y-wojn%C4%99-uberowi",
         "EURACTIV.pl — Hiszpania: Uber i wielki strajk taksówkarzy — https://euractiv.pl/section/polityka-wewnetrzna-ue/news/hiszpania-uber-i-wielki-strajk-taksowkarzy/",
         "GoWork.pl — Strajk kierowców Uber i Bolt 2025 — https://www.gowork.pl/poradnik/17/wiadomosci/strajk-kierowcow-uber-i-bolt-trwa-mlody-ukrainiec-z-tiktoka-rzuca-wyzwanie-gigantom/"
-      ]
+      ],
+      "imgCaption": "Protest taksówkarzy w Hanowerze, 28 marca 2019 r. (zdjęcie ilustracyjne). Fot. C.Suthorn / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "a14",
@@ -1578,7 +1584,7 @@ const PRO = {
         "analizy",
         "rynek-polski"
       ],
-      "img": "pro/komiks-flota.jpg",
+      "img": "pro/c-taksometr.jpg",
       "title": "Rentowność floty taxi w 2026. Szacunek progu opłacalności pojazdu",
       "lead": "Przy szacowanym koszcie ok. 0,72 zł/km i prowizjach rzędu 28–31 proc. obrotu próg opłacalności pojazdu wypada w okolicach 3500 zł obrotu tygodniowo. To model redakcji, nie dane rejestrowe.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1596,7 +1602,8 @@ const PRO = {
       "sources": [
         "Instytut Jagielloński — raport ride-hailing (wartość rynku, prowizje) — https://www.jagiellonski.pl/ride-hailing-posrednictwo-w-przewozach-osobowych-polska-reforma/",
         "Analiza własna PRO.portaltaxi.pl na podstawie danych operatorów (model i szacunki)."
-      ]
+      ],
+      "imgCaption": "Taksometr w polskiej taksówce, 2013 r. (zdjęcie ilustracyjne). Fot. MOs810 / Wikimedia Commons, CC BY-SA 3.0"
     },
     {
       "id": "a17",
@@ -1676,7 +1683,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/i-kolejka-urzad.jpg",
       "title": "Trzęsienie ziemi na rynku taxi. Wszystko przez zmianę przepisów",
       "lead": "Po wejściu wymogu polskiego prawa jazdy rynek przewozu osób przeszedł głębokie przetasowanie podaży. Firmy, które dostosowały się do przepisów, nie były w stanie odpowiedzieć na popyt ani konkurować ceną z Uberem. Artykuł analizuje skalę odpływu kierowców i napięcia konkurencyjne między platformami.",
       "source": "Rzeczpospolita (PRO)",
@@ -1686,7 +1693,8 @@ const PRO = {
       "link": "https://pro.rp.pl/raporty-ekonomiczne/art40631921-trzesienie-ziemi-na-rynku-taxi-wszystko-przez-zmiane-przepisow",
       "date": "21 sierpnia 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p4",
@@ -1816,7 +1824,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-ue-3.png",
+      "img": "pro/c-zus-warszawa.jpg",
       "title": "Dyrektywa platformowa – co się zmieni i jakie będą skutki finansowe?",
       "lead": "EY analizuje skutki finansowe dyrektywy 2024/2831 – wzrost składek ZUS, PIT i obowiązki dot. algorytmów. Wskazuje przykład Hiszpanii z obowiązkiem zatrudniania kurierów na etat. Platformy powinny już teraz audytować modele współpracy.",
       "source": "EY Polska",
@@ -1826,7 +1834,8 @@ const PRO = {
       "link": "https://www.ey.com/pl_pl/insights/workforce/dyrektywa-platformowa-skutki-finansowe",
       "date": "22 grudnia 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Budynek oddziału ZUS przy ul. Senatorskiej w Warszawie, maj 2020 r. (zdjęcie ilustracyjne). Fot. Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
     },
     {
       "id": "p11",
@@ -1835,7 +1844,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/c-lyft-uber-auto.jpg",
       "title": "Lyft wchodzi do Polski. Rywal Ubera przejmuje FreeNow",
       "lead": "Amerykański Lyft kupił FreeNow od BMW i Mercedes-Benz Mobility za 175 mln euro, wchodząc na rynek w 9 krajach, w tym w Polsce. Transakcja niemal podwaja rynek docelowy Lyft i dodaje ok. 1 mld euro rezerwacji rocznie. FreeNow zachowuje markę, zespół i model współpracy z licencjonowanymi taksówkarzami.",
       "source": "Rzeczpospolita",
@@ -1846,7 +1855,8 @@ const PRO = {
       "date": "16 kwietnia 2025",
       "read": 2,
       "body": [],
-      "hot": true
+      "hot": true,
+      "imgCaption": "Oznaczenia Lyfta i Ubera na szybie auta, 2020 r. (zdjęcie ilustracyjne). Fot. Raysonho / Wikimedia Commons, CC0"
     },
     {
       "id": "p12",
@@ -1855,7 +1865,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/n-konsolidacja-rynku.jpg",
+      "img": "pro/c-taxi-centralny.jpg",
       "title": "Wielkie przejęcie na rynku taksówek. iTaxi łączy siły z Ele Taxi",
       "lead": "iTaxi przejęło Ele Taxi wraz z siecią Taxi Polska (29 miast) – największa konsolidacja w historii polskiego rynku taxi. iTaxi zyskuje m.in. obsługę dolnego poziomu terminala Lotniska Chopina. Na liście kolejnych przejęć: Komfort Taxi, AS Taxi, Flash Taxi, City Drivers.",
       "source": "Rzeczpospolita",
@@ -1866,7 +1876,7 @@ const PRO = {
       "date": "5 listopada 2025",
       "read": 2,
       "body": [],
-      "imgCaption": "Ilustracja wygenerowana przez AI"
+      "imgCaption": "Taksówki przed Dworcem Centralnym w Warszawie, 2016 r. (zdjęcie ilustracyjne). Fot. Gdaniec / Wikimedia Commons, CC BY-SA 3.0"
     },
     {
       "id": "p13",
@@ -1895,7 +1905,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/c-taxi-francuska.jpg",
       "title": "Rekord upadłości w branży taksówek. Tak źle jeszcze nigdy nie było",
       "lead": "Dane Dun & Bradstreet: w Polsce działa już tylko 49 tys. firm taksówkarskich – najmniej od 15 lat. W 2025 r. zniknęło ponad 1 600 firm, głównie jednoosobowych. 43% podmiotów jest w słabej kondycji, kolejne 24% w bardzo złej.",
       "source": "money.pl / Rzeczpospolita",
@@ -1906,7 +1916,8 @@ const PRO = {
       "date": "22 stycznia 2026",
       "read": 2,
       "body": [],
-      "hot": true
+      "hot": true,
+      "imgCaption": "Taksówki na ul. Francuskiej w Warszawie, lipiec 2023 r. (zdjęcie ilustracyjne). Fot. Raf24 / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p15",
@@ -1915,7 +1926,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-3.jpg",
+      "img": "pro/c-taxi-centralny.jpg",
       "title": "Firmy taksówkarskie masowo upadają",
       "lead": "W 2025 r. zniknęło ponad 1,6 tys. firm taxi; działa ich ok. 49 tys. Eksperci wskazują wysokie koszty, podatki, paliwo i dumping platform. Trend uderza głównie w jednoosobowe działalności.",
       "source": "RMF24",
@@ -1925,7 +1936,8 @@ const PRO = {
       "link": "https://www.rmf24.pl/ekonomia/news-firmy-taksowkarskie-masowo-upadaja,nId,8059466",
       "date": "22 stycznia 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Taksówki przed Dworcem Centralnym w Warszawie, 2016 r. (zdjęcie ilustracyjne). Fot. Gdaniec / Wikimedia Commons, CC BY-SA 3.0"
     },
     {
       "id": "p16",
@@ -1955,7 +1967,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/i-aplikacja-telefon.jpg",
+      "img": "pro/c-zabka-warszawa.jpg",
       "title": "Aplikacje generują ponad 70% kursów taksówek (FreeNow i Żabka)",
       "lead": "Szef FreeNow w Polsce Krzysztof Urban: aplikacje generują już ponad 70% kursów taxi – więcej niż średnia europejska. Biznes FreeNow w Polsce jest rentowny od 2024 r.; ceny o min. 20% wyższe niż przed regulacjami. FreeNow nawiązał współpracę z Żabką, poszerzając kanały dystrybucji.",
       "source": "Rzeczpospolita",
@@ -1966,7 +1978,7 @@ const PRO = {
       "date": "14 kwietnia 2025",
       "read": 2,
       "body": [],
-      "imgCaption": "Ilustracja wygenerowana przez AI"
+      "imgCaption": "Sklep Żabka w Warszawie, luty 2024 r. (zdjęcie ilustracyjne). Fot. DMCGN / Wikimedia Commons, CC BY 4.0"
     },
     {
       "id": "p18",
@@ -1976,7 +1988,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-lotnisko-chopina.jpg",
       "title": "Uber wjeżdża na Okęcie. Idą zmiany na rynku taxi",
       "lead": "Uber został oficjalnym partnerem Lotniska Chopina, uzyskując prawo podjeżdżania pod terminal przylotów i korzystania ze stanowisk postojowych. To pierwszy taki przypadek w Europie Środkowo-Wschodniej. Umowa długoterminowa daje platformie dostęp do najbardziej pożądanej lokalizacji w kraju.",
       "source": "Rzeczpospolita",
@@ -1986,7 +1998,8 @@ const PRO = {
       "link": "https://www.rp.pl/transport/art36368301-uber-wjezdza-na-okecie-ida-zmiany-na-rynku-taxi",
       "date": "25 maja 2022",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Terminal A Lotniska Chopina w Warszawie, lipiec 2024 r. (zdjęcie ilustracyjne). Fot. PerpetualTraveler / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p19",
@@ -2038,7 +2051,7 @@ const PRO = {
         "newsy-platform",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-praga-taxi.jpg",
       "title": "Polska firma kryje się za sukcesem Ubera i Bolta. Rusza do Czech i Niemiec",
       "lead": "Eternis, lider partnerów rozliczeniowych, planuje ekspansję do Czech, Niemiec, Chorwacji i Litwy, docelowo na Bliski Wschód i do Ameryki Płd. Współpracuje z 12 tys. kierowców i kurierów; flota rośnie z 1,5 do 3,5 tys. pojazdów, przychody w 2025 r. ok. 700 mln zł. Plan 2026: wzrost do 850 mln zł przy EBITDA 20 mln zł.",
       "source": "Rzeczpospolita (Cyfrowa)",
@@ -2048,7 +2061,8 @@ const PRO = {
       "link": "https://cyfrowa.rp.pl/biznes-ludzie-startupy/art44000991-polska-firma-kryje-sie-za-sukcesem-ubera-i-bolta-teraz-rusza-z-ekspansja-do-czech-i-niemiec",
       "date": "23 marca 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Postój taksówek na placu Wacława w Pradze (zdjęcie ilustracyjne). Fot. ŠJů / Wikimedia Commons, CC BY 4.0"
     },
     {
       "id": "p22",
@@ -2121,7 +2135,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/c-glovo-kurierzy.jpg",
+      "img": "pro/c-kurier-warszawa.jpg",
       "title": "Kurierów i taksówkarzy portret własny. Wiemy, kim są",
       "lead": "RP publikuje jedno z pierwszych kompleksowych badań pracowników platformowych – 48% to obcokrajowcy (z niemal 70 krajów), 52% Polacy. W 49% przypadków pracują krócej niż rok, ceniąc elastyczność. 60% korzysta z kilku platform jednocześnie, co uniemożliwia proste sumowanie danych Uber, Bolt i FreeNow.",
       "source": "Rzeczpospolita",
@@ -2132,7 +2146,7 @@ const PRO = {
       "date": "26 marca 2025",
       "read": 2,
       "body": [],
-      "imgCaption": "Kurierzy Glovo w Walencji, sierpień 2019 r. (zdjęcie ilustracyjne). Fot. FaceMePLS / Wikimedia Commons, CC BY 2.0"
+      "imgCaption": "Kurier rowerowy w Warszawie, 2011 r. (zdjęcie ilustracyjne). Fot. Artur Kuczmarski / Wikimedia Commons, CC BY-SA 3.0"
     },
     {
       "id": "p26",
@@ -2206,7 +2220,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-fiat-125p-taxi.jpg",
       "title": "Katarzyna Kucharczyk: Znikające taksówki. Quo vadis, gospodarko?",
       "lead": "Felieton o rekordowym spadku liczby firm taksówkarskich i rosnącej dominacji Ubera i Bolta. Autorka pyta, czy zanik tradycyjnych taksówek to dla gospodarki dobra czy zła wiadomość. Wskazuje ambiwalencję: niższe ceny i wygoda aplikacji kosztem stabilności i lokalnego charakteru branży.",
       "source": "Rzeczpospolita (opinie)",
@@ -2216,7 +2230,8 @@ const PRO = {
       "link": "https://www.rp.pl/opinie-ekonomiczne/art43672581-katarzyna-kucharczyk-znikajace-taksowki-quo-vadis-gospodarko",
       "date": "22 stycznia 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Polski Fiat 125p, dawna taksówka, Warszawa, czerwiec 2019 r. (zdjęcie ilustracyjne). Fot. CZmarlin (Christopher Ziemnowicz) / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p30",
@@ -2226,7 +2241,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/c-taksometr-zabytkowy.jpg",
+      "img": "pro/c-fiat-125p-taxi.jpg",
       "title": "Taksówkarz – zawód na wymarciu. Uber i Bolt przejmują polski rynek",
       "lead": "Bizblog podsumowuje dane RP/D&B o spadku liczby działalności poniżej 50 tys. Średnio znika pięciu taksówkarzy dziennie; rynek skurczył się o 30% od 2009 r. Liczba zawieszanych działalności spadła o 85% r/r – kierowcy zamykają firmy na stałe i przechodzą pod sieci pośredników.",
       "source": "Spider's Web Bizblog",
@@ -2237,7 +2252,7 @@ const PRO = {
       "date": "20 sierpnia 2025",
       "read": 2,
       "body": [],
-      "imgCaption": "Zabytkowy taksometr, 2015 r. (zdjęcie ilustracyjne). Fot. Sargoth / Wikimedia Commons, CC0"
+      "imgCaption": "Polski Fiat 125p, dawna taksówka, Warszawa, czerwiec 2019 r. (zdjęcie ilustracyjne). Fot. CZmarlin (Christopher Ziemnowicz) / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p31",
@@ -2246,7 +2261,7 @@ const PRO = {
         "bezpieczenstwo",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-nowy-swiat-wieczor.jpg",
       "title": "Przybywa kobiet zgwałconych w taksówkach zamawianych przez aplikacje",
       "lead": "RP ujawnia rosnącą liczbę napaści seksualnych w taksówkach na aplikację – warszawskie prokuratury prowadziły 28 śledztw, średnio jedno tygodniowo. Opisany przypadek: gruziński kierowca Ubera zatrzymany w Gdańsku tuż przed odlotem. Materiał (akt. do 04.2026) był jednym z impulsów do zaostrzenia Lex Uber 2.0.",
       "source": "Rzeczpospolita",
@@ -2256,7 +2271,8 @@ const PRO = {
       "link": "https://www.rp.pl/przestepczosc/art36779511-przybywa-kobiet-zgwalconych-w-taksowkach-zamawianych-przez-aplikacje",
       "date": "28 lipca 2022",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ulica Nowy Świat w Warszawie wieczorem, 2013 r. (zdjęcie ilustracyjne). Fot. Aktron / Wikimedia Commons, CC BY 3.0"
     },
     {
       "id": "p32",
@@ -2265,7 +2281,7 @@ const PRO = {
         "bezpieczenstwo",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-sad-warszawa.jpg",
       "title": "Na ile gwiazdek ocenić przewóz z próbą gwałtu? Fala przestępstw w taksówkach na aplikację",
       "lead": "Reportaż Spider's Web Plus o skali napaści seksualnych w pojazdach Ubera i Bolta – w Warszawie 2020–2021 odnotowano 21 zgłoszeń. Opisuje historię ofiary i krytykuje niewystarczającą weryfikację kierowców. Materiał (akt. do 2026 r.) pozostaje punktem odniesienia w debacie o bezpieczeństwie przewozów.",
       "source": "Spider's Web Plus",
@@ -2275,7 +2291,8 @@ const PRO = {
       "link": "https://spidersweb.pl/plus/2022/04/gwalt-aplikacja-taksowka-uber-bolt-przestepstwa-airbnb",
       "date": "19 kwietnia 2022",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Budynek sądowy w Warszawie, marzec 2016 r. (zdjęcie ilustracyjne). Fot. Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
     },
     {
       "id": "p33",
@@ -2463,7 +2480,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/c-gdansk-panorama.jpg",
+      "img": "pro/c-gdansk-glowny.jpg",
       "title": "Postój taxi przed dworcem tylko dla Ubera",
       "lead": "Uber wygrał dostęp do postoju przed dworcem Gdańsk Główny, gdzie powstały dedykowane miejsca odbioru pasażerów aplikacji. Tradycyjni taksówkarze stracili tam miejsca postojowe. To przykład rosnącej dominacji platform w strategicznych lokalizacjach transportowych.",
       "source": "trojmiasto.pl",
@@ -2474,7 +2491,7 @@ const PRO = {
       "date": "5 grudnia 2024",
       "read": 2,
       "body": [],
-      "imgCaption": "Gdańsk, widok z bazyliki Mariackiej w stronę dworca, luty 2024 r. (zdjęcie ilustracyjne). Fot. Adrian Tync / Wikimedia Commons, CC BY-SA 4.0"
+      "imgCaption": "Dworzec Gdańsk Główny, czerwiec 2019 r. (zdjęcie ilustracyjne). Fot. Shev.vl.vas / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p42",
@@ -2503,7 +2520,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-krakow-szczepanski.jpg",
       "title": "Tak się opłaca jeździć po Krakowie. Taksówka, Uber czy wynajem? [LISTA]",
       "lead": "Gazeta Krakowska porównuje koszty przejazdów po Krakowie: taksówki, Bolt, Uber, wynajem auta. Zestawia taryfy lokalnych korporacji ze stawkami Bolta (Comfort, XL, Pets). Praktyczny przewodnik cenowy pokazuje przewagę aplikacji poza godzinami szczytu na rynku turystycznym.",
       "source": "Gazeta Krakowska",
@@ -2513,7 +2530,8 @@ const PRO = {
       "link": "https://gazetakrakowska.pl/tak-sie-oplaca-jezdzic-po-krakowie-taksowka-uber-czy-wypozyczenie-samochodu-sprawdz-dostepne-opcje-lista/gh/c1-15568183",
       "date": "2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Plac Szczepański w Krakowie, sierpień 2024 r. (zdjęcie ilustracyjne). Fot. Bahnfrend / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p44",
@@ -2522,7 +2540,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-1.jpg",
+      "img": "pro/c-krakow-lotnisko.jpg",
       "title": "Kontrole przewozu osób w Krakowie – akcja Taxi i walka z szarą strefą",
       "lead": "Krakowska policja i magistrat prowadzą cykliczne kontrole kierowców przewozu osób (kryptonim Taxi), m.in. przy Balicach i w centrum. Komisja Zrównoważonej Gospodarki Nocy badała nieprawidłowości w przewozach nocnych. Materiały dokumentują skalę szarej strefy i nadużyć na krakowskim rynku.",
       "source": "Kraków Nasze Miasto",
@@ -2532,7 +2550,8 @@ const PRO = {
       "link": "https://krakow.naszemiasto.pl/tag/uber-w-krakowie",
       "date": "2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Terminal lotniska Kraków-Balice, sierpień 2024 r. (zdjęcie ilustracyjne). Fot. Bahnfrend / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p45",
@@ -2541,7 +2560,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-wroclaw-urzad.jpg",
       "title": "Protest taksówkarzy we Wrocławiu. W taksówce język polski jest obowiązkowy",
       "lead": "Wrocławscy taksówkarze protestowali przeciw nieuczciwej konkurencji i kierowcom nieznającym polskiego, blokując miejsca pod urzędem. Domagali się m.in. obowiązku języka polskiego i zaświadczeń o niekaralności z kraju pochodzenia. Uber opisał własny proces weryfikacji i kontrolę CEPiK.",
       "source": "Gazeta Wrocławska",
@@ -2551,7 +2570,8 @@ const PRO = {
       "link": "https://gazetawroclawska.pl/protest-taksowkarzy-we-wroclawiu-blokuja-miejsca-parkingowe-pod-urzedem-w-taksowce-jezyk-polski-jest-obowiazkowy/ar/c1p2-28083049",
       "date": "16 października 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Urząd Miejski Wrocławia (zdjęcie ilustracyjne). Fot. Slawek Ilski / Wikimedia Commons, CC BY 3.0"
     },
     {
       "id": "p46",
@@ -2560,7 +2580,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-3.jpg",
+      "img": "pro/c-wroclaw-taxi.jpg",
       "title": "Wielka kontrola taksówkarzy we Wrocławiu. Jak sprawdzić, czy taksówka jest legalna?",
       "lead": "Wrocław wprowadził projekt Legalna Taksówka z naklejkami QR pozwalającymi pasażerom zweryfikować pojazd w miejskiej bazie. Mieszkańcy skorzystali ponad 45 tys. razy. Służby sprawdzają polskie prawo jazdy, licencje, trzeźwość i oznakowanie.",
       "source": "Gazeta Wrocławska",
@@ -2570,7 +2590,8 @@ const PRO = {
       "link": "https://gazetawroclawska.pl/wielka-kontrola-taksowkarzy-we-wroclawiu-jak-sprawdzic-czy-taksowka-jest-legalna/ar/c4-18767357",
       "date": "28 sierpnia 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Taksówka na placu Solnym we Wrocławiu, listopad 2019 r. (zdjęcie ilustracyjne). Fot. Raf24 / Wikimedia Commons, CC BY-SA 4.0"
     }
   ],
   "about": {
