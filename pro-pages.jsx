@@ -123,7 +123,7 @@ const ProBlock = ({ p }) => {
   if (lines.every((l) => l.startsWith('- '))) {
     return <ul style={{ margin: '0 0 22px', paddingLeft: 22 }}>{lines.map((l, k) => <li key={k} style={{ fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ink, marginBottom: 8 }}>{proInline(l.slice(2))}</li>)}</ul>;
   }
-  const isDisclaimer = txt.startsWith('Zastrzeżenie');
+  const isDisclaimer = /^(Zastrzeżenie|Disclaimer)/.test(txt);
   return <p style={{ fontFamily: T.serif, fontSize: isDisclaimer ? 14 : 18, lineHeight: 1.7, color: isDisclaimer ? T.inkSoft : T.ink, margin: '0 0 22px', fontStyle: isDisclaimer ? 'italic' : 'normal' }}>{proInline(txt)}</p>;
 };
 window.ProBlock = ProBlock;

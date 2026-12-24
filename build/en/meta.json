@@ -100,20 +100,6 @@
   "dates": {
     "p50": "11 June 2026"
   },
-  "order": [
-    "p71",
-    "g1",
-    "p72",
-    "p70",
-    "p69",
-    "p59",
-    "p65",
-    "p56",
-    "p68",
-    "p54",
-    "p57",
-    "p50"
-  ],
   "p69": {
     "id": "p69",
     "slug": "polish-fleet-partners-want-register-of-intermediaries-pzpa-report",
@@ -263,5 +249,9 @@
     "p65",
     "p72"
   ],
-  "leadOverride": true
+  "leadOverride": true,
+  "pinned": [
+    "p71",
+    "g1"
+  ]
 }

@@ -11,7 +11,7 @@
     window.PRO = window.PRO_EN;
     document.documentElement.lang = 'en';
     var md = document.querySelector('meta[name="description"]');
-    if (md) md.setAttribute('content', 'English edition of PRO.portaltaxi.pl: a guide to the Polish taxi and ride-hailing market and selected articles on regulation, platforms and fleets.');
+    if (md) md.setAttribute('content', 'English edition of PRO.portaltaxi.pl: a guide to the Polish taxi and ride-hailing market and articles on regulation, platforms, fleets and foreign markets.');
   }
 
   var EN = {
@@ -72,7 +72,7 @@
     'Więcej:': 'More:',
     'Kategoria': 'Category',
     'Wszystkie artykuły': 'All articles',
-    'Wybrane artykuły o polskim rynku taxi w języku angielskim.': 'Selected articles on the Polish taxi market in English.',
+    'Wybrane artykuły o polskim rynku taxi w języku angielskim.': 'Our articles on the taxi market in English.',
     // stopka
     'Branżowy serwis rynku taxi. Część ekosystemu taxiportal.pl.': 'B2B news service on the Polish taxi market. Part of the portaltaxi.pl ecosystem.',
     'Serwis': 'Sections',
