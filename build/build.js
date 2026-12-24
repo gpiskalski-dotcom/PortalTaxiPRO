@@ -9,6 +9,7 @@ const PRO = sandbox.PRO;
 
 const NEW = require('./new.js');
 const OLD = require('./old.js');
+const IMAGES = require('./images.js');
 
 const proSlug = (s) => (s || '').toLowerCase()
   .replace(/ą/g, 'a').replace(/ć/g, 'c').replace(/ę/g, 'e').replace(/ł/g, 'l')
@@ -28,6 +29,14 @@ const fresh = NEW.slice().sort((x, y) => Date.parse(y.pub) - Date.parse(x.pub));
 const ids = new Set(PRO.articles.map((a) => a.id));
 fresh.forEach((n) => { if (ids.has(n.id)) throw new Error('duplikat id ' + n.id); });
 PRO.articles = fresh.concat(PRO.articles);
+
+// 2b) ilustracje z build/images.js
+Object.keys(IMAGES).filter((id) => id !== 'g1' && !PRO.articles.some((a) => a.id === id)).forEach((id) => { throw new Error('images.js: nieznane id ' + id); });
+PRO.articles.forEach((a) => {
+  const i = IMAGES[a.id]; if (!i) return;
+  a.img = i.img; a.imgCaption = i.pl;
+  delete a.imgHome; delete a.imgHomeCaption;
+});
 
 // 3) linki wewnętrzne (@id) + czas czytania
 const byId = Object.fromEntries(PRO.articles.map((a) => [a.id, a]));

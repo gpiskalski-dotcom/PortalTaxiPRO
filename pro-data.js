@@ -1,4 +1,4 @@
-// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-24T22:07:56.063Z (build/build.js).
+// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-24T22:24:16.748Z (build/build.js).
 // Artykuł z polem pub (ISO) pojawia się w serwisie dopiero od tej chwili (harmonogram publikacji).
 
 const PRO = {
@@ -441,8 +441,8 @@ const PRO = {
         "regulacje-ue",
         "rynek-polski"
       ],
-      "img": "pro/n-live-dyrektywa-bolt-warszawa.jpg",
-      "imgCaption": "Samochód z oznaczeniem Bolt w Warszawie, 31 maja 2024 r. (zdjęcie archiwalne, ilustracyjne). Fot. Raf24 / Wikimedia Commons, CC BY 4.0",
+      "img": "pro/c-bruksela-komisja.jpg",
+      "imgCaption": "Berlaymont, siedziba Komisji Europejskiej w Brukseli, sierpień 2024 r. (zdjęcie ilustracyjne). Fot. Cbliu / Wikimedia Commons, CC BY-SA 4.0",
       "author": "Redakcja PRO.portaltaxi.pl",
       "title": "Wdrażanie dyrektywy platformowej na żywo: etap prac w Polsce, kto już wdrożył, stanowiska stron",
       "lead": "Termin wdrożenia dyrektywy (UE) 2024/2831 minął 2 grudnia 2026 r. Polska nie ma ustawy, a projekt UC160 jest w uzgodnieniach w komitetach Rady Ministrów. W tym artykule zapisujemy na bieżąco kolejne kroki: etap prac, treść projektu, stanowiska stron i stan wdrożenia w innych państwach UE.",
@@ -594,8 +594,8 @@ const PRO = {
         "rynek-polski",
         "regulacje-ue"
       ],
-      "img": "pro/n-pzpa-raport-taxi-warszawa.jpg",
-      "imgCaption": "",
+      "img": "pro/c-sejm-wiejska.jpg",
+      "imgCaption": "Gmach Sejmu przy ul. Wiejskiej w Warszawie, kwiecień 2026 r. (zdjęcie ilustracyjne). Fot. Januszk57 / Wikimedia Commons, CC BY-SA 4.0",
       "hot": true,
       "author": "Redakcja PRO.portaltaxi.pl",
       "title": "Partnerzy flotowi chcą rejestru pośredników i 600 tys. zł zabezpieczenia. Co proponuje raport PZPA",
@@ -1145,7 +1145,7 @@ const PRO = {
         "bezpieczenstwo",
         "przeglad-prasy"
       ],
-      "img": "uploads/sondaz-ibris-wiek.png",
+      "img": "pro/i-kolejka-urzad.jpg",
       "title": "Sondaż IBRiS dla „Rz”: 84 proc. badanych chce polskiego egzaminu na prawo jazdy dla taksówkarzy z zagranicy",
       "lead": "83,9 proc. respondentów IBRiS uważa, że każdy taksówkarz powinien zdać egzamin na prawo jazdy w Polsce. Sondaż „Rzeczpospolitej” pojawił się po wypadku w Ząbkach, w debacie o zaostrzeniu wymogów dla kierowców z zagranicy.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1167,7 +1167,8 @@ const PRO = {
         "Od czerwca 2024 r. kierowca przewozu osób musi mieć prawo jazdy wydane w Polsce. Przy wymianie dokumentu zagranicznego urząd sprawdza jego autentyczność, ale nie bada wiedzy o przepisach ani umiejętności prowadzenia pojazdu. Wprowadzenie egzaminu dla wszystkich komplikuje konwencja wiedeńska o ruchu drogowym, która zobowiązuje Polskę do uznawania praw jazdy z państw-stron, także spoza UE.",
         "> Ani policja, ani Ministerstwo Infrastruktury nie zbierają danych o liczbie cudzoziemców wykonujących przewóz osób – zwraca uwagę „Rzeczpospolita”. Utrudnia to ocenę skali problemu.",
         "Środowisko taksówkarzy postuluje obowiązkowy egzamin w Polsce i test znajomości języka polskiego. Ministerstwo Infrastruktury zapowiedziało przepisy wykluczające z zawodu osoby skazane w państwach spoza UE i EFTA ([projekt UD431](/artykul/p56-projekt-ud431-identyfikator-kierowcy-oc-taksowki-i-nowe-obowiazki-posr))."
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p52",
@@ -1176,7 +1177,7 @@ const PRO = {
         "autonomiczne",
         "regulacje-ue"
       ],
-      "img": "uploads/av-robotaxi-pe.png",
+      "img": "pro/komiks-regulacje-ue.jpg",
       "title": "17 państw UE za wspólnymi testami robotaxi. Polska wśród sygnatariuszy",
       "lead": "8 czerwca 2026 r. w Luksemburgu ministrowie transportu 17 państw UE, w tym Polski, podpisali deklarację popierającą transgraniczne testy pojazdów autonomicznych. Na infrastrukturę testów Komisja Europejska przeznaczyła 20 mln euro.",
       "author": "Redakcja PortalTaxiPRO",
@@ -1201,7 +1202,8 @@ const PRO = {
         "W tym samym tygodniu w Londynie zapowiedziano start usług robotaxi m.in. Waymo, Wayve z Uberem i Apollo Go (Baidu). Uber i Bolt zawierają partnerstwa z firmami AV, m.in. Pony.ai, WeRide i Momentą, z myślą o Madrycie, Monachium i Zagrzebiu. Aktualny stan wdrożeń opisujemy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce).",
         "## Dla polskiego rynku",
         "Warto śledzić nabór CEF (szansa dla polskich miast i firm na finansowanie miejsc testów), stanowisko Ministerstwa Infrastruktury wobec wspólnych ram UE i ewentualne polskie pilotaże. Firmy przewozowe muszą też określić swoją rolę w nowym modelu: operator floty, pośrednik czy dostawca infrastruktury."
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p50",
@@ -1210,7 +1212,7 @@ const PRO = {
         "bezpieczenstwo",
         "przeglad-prasy"
       ],
-      "img": "uploads/przeglad-nowe-zasady.png",
+      "img": "pro/c-ministerstwo-infrastruktury.jpg",
       "title": "Licencja z weryfikacją. Ministerstwo zmieni wymogi dla zagranicznych taksówkarzy",
       "lead": "Ministerstwo Infrastruktury zapowiedziało, że kierowcy taksówek spoza UE i EFTA będą musieli przedstawić zaświadczenie o niekaralności także z kraju pochodzenia. Dziś wystarcza zaświadczenie z polskiego rejestru.",
       "source": "RMF24",
@@ -1229,7 +1231,8 @@ const PRO = {
       "author": "Redakcja PRO.portaltaxi.pl",
       "sources": [
         "RMF24 — Praca nie dla przestępców. Będą zmiany dla kierowców taxi — https://www.rmf24.pl/fakty/polska/news-praca-nie-dla-przestepcow-beda-zmiany-dla-kierowcow-taxi,nId,8089932"
-      ]
+      ],
+      "imgCaption": "Siedziba Ministerstwa Infrastruktury w Warszawie, 2007 r. (zdjęcie ilustracyjne). Fot. Marcin Białek / Wikimedia Commons, CC BY-SA 3.0"
     },
     {
       "id": "p49",
@@ -1355,7 +1358,7 @@ const PRO = {
         "regulacje-ue",
         "rynek-polski"
       ],
-      "img": "pro/komiks-regulacje-ue.jpg",
+      "img": "pro/i-flaga-ue-parlament.jpg",
       "title": "Domniemanie stosunku pracy. Co zmieni dyrektywa platformowa dla operatorów",
       "lead": "Dyrektywa 2024/2831 przenosi ciężar dowodu na platformę: jeśli fakty wskazują na kontrolę i kierownictwo, relację domniemywa się jako stosunek pracy. Dla polskiego modelu współpracy przez partnerów flotowych to test całej konstrukcji. Termin wdrożenia: 2 grudnia 2026 r.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1380,7 +1383,8 @@ const PRO = {
         "EY Polska — Dyrektywa platformowa: co się zmieni i jakie będą skutki finansowe — https://www.ey.com/pl_pl/insights/workforce/dyrektywa-platformowa-skutki-finansowe",
         "Domański Zakrzewski Palinka (DZP), blog Labour — Dyrektywa platformowa coraz bliżej — https://www.dzp.pl/blog/labour/dyrektywa-platformowa-coraz-blizej-co-zmieni-sie-w-prawie-pracy",
         "Staniek&Partners — Dyrektywa platformowa wprowadza domniemanie stosunku pracy — https://staniekandpartners.pl/blog/dyrektywa-platformowa-wprowadza-domniemania-stosunku-pracy/"
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "a6",
@@ -1413,7 +1417,8 @@ const PRO = {
         "Rzeczpospolita — Nowe lex Uber wchodzi w życie: co się zmienia w taxi na aplikacje — https://www.rp.pl/prawo-drogowe/art39136931-nowe-lex-uber-wchodzi-w-zycie-oto-co-sie-zmienia-w-taxi-na-aplikacje",
         "Fintek.pl — Weryfikacja kierowców w CEPiK i nagrania głosowe — https://fintek.pl/weryfikacja-kierowcow-w-cepik-i-nagrania-glosowe-uber-wprowadza-nowe-zabezpieczenia/",
         "Infor.pl — Lex Uber: od 17 czerwca polskie prawo jazdy dla kierowców z aplikacji — https://kadry.infor.pl/kadry/inne_formy_zatrudnienia/cudzoziemcy/6630565,wazne-lex-uber-od-17-czerwca-polskie-prawo-jazdy-dla-kierowcow-z-aplikacji.html"
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "a7",
@@ -1441,7 +1446,8 @@ const PRO = {
       "sources": [
         "Biznes.gov.pl — Licencja na taksówkę (obszar gminy, zasady przewozu) — https://www.biznes.gov.pl/pl/portal/ou475",
         "Poradnik Przedsiębiorcy — Licencja na taksówkę: co warto wiedzieć — https://poradnikprzedsiebiorcy.pl/-licencja-na-taksowke-co-warto-wiedziec"
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "a8",
@@ -1542,7 +1548,7 @@ const PRO = {
         "przeglad-prasy",
         "analizy"
       ],
-      "img": "pro/komiks-przeglad-rynek.jpg",
+      "img": "pro/i-aplikacja-telefon.jpg",
       "title": "Przegląd prasy: rynek przewozów na aplikację w raporcie Instytutu Jagiellońskiego",
       "lead": "Instytut Jagielloński wyceniał polski rynek przewozów na aplikację na 2,5 mld zł w 2022 r. i prognozował ok. 4,7 mld zł w 2025 r. Według „Rzeczpospolitej” ponad 70 proc. kursów taksówkowych zamawianych jest przez aplikacje.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1562,7 +1568,8 @@ const PRO = {
         "Instytut Jagielloński — Ride-hailing: pośrednictwo w przewozach osobowych – polska reforma (raport) — https://www.jagiellonski.pl/ride-hailing-posrednictwo-w-przewozach-osobowych-polska-reforma/",
         "Rzeczpospolita — Aplikacje generują ponad 70 proc. kursów taksówek — https://www.rp.pl/transport/art42095371-aplikacje-generuja-ponad-70-proc-kursow-taksowek",
         "Bankier.pl — Rynek przewozu osób na aplikacje wart w Polsce 2,5 mld zł — https://www.bankier.pl/wiadomosc/Rynek-przewozu-osob-na-aplikacje-jest-wart-w-Polsce-2-5-mld-zl-ale-konieczne-jest-zwiekszenia-bezpieczenstwa-8504589.html"
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "a16",
@@ -1598,7 +1605,7 @@ const PRO = {
         "analizy",
         "rynek-polski"
       ],
-      "img": "pro/komiks-elektryczne.jpg",
+      "img": "pro/i-elektryk-ladowanie.jpg",
       "title": "Elektromobilność we flotach taxi. Kiedy auto elektryczne zaczyna się opłacać",
       "lead": "Energia z domowej ładowarki w taryfie nocnej to ok. 7–10 zł na 100 km. Wysoka cena zakupu i czas ładowania, który w taxi oznacza utracone godziny pracy, przesuwają jednak próg opłacalności.",
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1619,7 +1626,8 @@ const PRO = {
         "Automarket.pl — Samochód elektryczny: koszt ładowania 2025 — https://automarket.pl/blog/serwis-i-uzytkowanie-samochodu/ile-kosztuje-ladowanie-samochodu-elektrycznego-2025",
         "Superauto.pl — TCO samochodu elektrycznego: koszty eksploatacji — https://www.superauto.pl/artykuly/tco-samochodu-elektrycznego-koszty-eksploatacji-serwis-finansowanie",
         "Greenkick — Ile kosztuje ładowanie samochodu elektrycznego w 2026 — https://greenkick.com.pl/blog/ile-kosztuje-ladowanie-samochodu-elektrycznego-w-2026-roku-porownanie-kosztow-z-autem-spalinowym/"
-      ]
+      ],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p1",
@@ -1628,7 +1636,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-ue-2.png",
+      "img": "pro/i-kierowca-wieczor.jpg",
       "title": "Obcokrajowcy uratowali rynek taxi. Nie na długo",
       "lead": "ZDG TOR ostrzega, że wymóg polskiego prawa jazdy od czerwca 2024 r. może wypchnąć z rynku co dziesiątego kierowcę w skali kraju, a w dużych miastach nawet 30%. Branża przewozu osób opierała się na kierowcach zza granicy, którzy mogą stracić pracę. Skutkiem mają być wyższe ceny (nawet o 50%) i dłuższy czas oczekiwania.",
       "source": "Rzeczpospolita",
@@ -1638,7 +1646,8 @@ const PRO = {
       "link": "https://www.rp.pl/transport/art39984101-obcokrajowcy-uratowali-rynek-taxi-nie-na-dlugo",
       "date": "13 marca 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p2",
@@ -1647,7 +1656,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/i-kontrola-dokumentow.jpg",
       "title": "Odżyła szara strefa taxi. Kierowcy bez polskiego prawa jazdy ignorują przepisy",
       "lead": "Tydzień po wejściu nowych przepisów ponad co czwarty kierowca aplikacyjny nadal woził pasażerów bez polskich uprawnień. Bolt odciął 26% kierowców, FreeNow 15%, Eternis przyznał odpływ kilkunastu procent obcokrajowców. Uber zablokował dostęp tylko nowym kierowcom, co rozwścieczyło konkurencję zarzucającą mu przejęcie rynku.",
       "source": "Rzeczpospolita",
@@ -1657,7 +1666,8 @@ const PRO = {
       "link": "https://www.rp.pl/transport/art40715431-odzyla-szara-strefa-taxi-kierowcy-bez-polskiego-prawa-jazdy-ignoruja-przepisy",
       "date": "27 czerwca 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p3",
@@ -1685,7 +1695,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/n-ud431-licencje.jpg",
       "title": "Bez polskiego prawa jazdy obcokrajowiec nie zostanie taksówkarzem",
       "lead": "Od 17 czerwca 2024 r. wszyscy kierowcy przewozu osób muszą mieć polskie prawo jazdy, co może obniżyć liczbę kierowców-obcokrajowców. W Warszawie w 2023 r. przeprowadzono 1 835 kontroli pojazdów, wykazując 523 nieprawidłowości i 159 zatrzymań dowodów rejestracyjnych. Materiał wyjaśnia podstawę prawną (ustawa z 26 maja 2023 r.) i jej cel: poprawę bezpieczeństwa pasażerów.",
       "source": "Prawo.pl",
@@ -1695,7 +1705,8 @@ const PRO = {
       "link": "https://www.prawo.pl/prawo/bez-polskiego-prawa-jazdy-obcokrajowiec-nie-zostanie-taksowkarzem,527426.html",
       "date": "18 czerwca 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p5",
@@ -1704,7 +1715,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-glovo-kurierzy.jpg",
       "title": "Kurier i dostawca na etacie? Pizza może podrożeć przez dyrektywę UE",
       "lead": "Dyrektywa o pracy platformowej (PWD), obowiązująca od grudnia 2024 r., może objąć w UE ponad 40 mln osób, w tym kierowców Ubera i kurierów Glovo. Domniemanie stosunku pracy może zmusić platformy do zmiany modelu zatrudnienia i podnieść koszty. Branża ostrzega przed wzrostem cen, w tym dostaw jedzenia o kilkanaście złotych.",
       "source": "Rzeczpospolita (PRO)",
@@ -1714,7 +1725,8 @@ const PRO = {
       "link": "https://pro.rp.pl/raporty-ekonomiczne/art41634571-kurier-i-dostawca-na-etacie-pizza-moze-podrozec-nawet-o-kilkanascie-zlotych-przez-dyrektywe-ue",
       "date": "9 stycznia 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Kurierzy Glovo w Walencji, sierpień 2019 r. (zdjęcie ilustracyjne). Fot. FaceMePLS / Wikimedia Commons, CC BY 2.0"
     },
     {
       "id": "p6",
@@ -1723,7 +1735,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-parlament-europejski-pusta.jpg",
       "title": "Upadek dyrektywy o pracy platformowej. Lobbyści Uber, Bolt i Glovo mogą otwierać szampana",
       "lead": "Szymaniak analizuje fiasko negocjacji nad dyrektywą platformową na poziomie UE i silne lobby platform. Wskazuje, że w 2025 r. przez platformy ma pracować 43 mln osób w UE, a dochody sektora wzrosły o ok. 500% w pięć lat. Tekst pokazuje napięcie między ochroną pracowników a interesem platform i pracodawców.",
       "source": "Spider's Web Plus",
@@ -1733,7 +1745,8 @@ const PRO = {
       "link": "https://spidersweb.pl/plus/2024/02/upadek-dyrektywy-o-pracy-platformowej",
       "date": "28 lutego 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Pusta sala plenarna Parlamentu Europejskiego w Strasburgu, sierpień 2023 r. (zdjęcie ilustracyjne). Fot. Sebastian Wallroth / Wikimedia Commons, CC BY 4.0"
     },
     {
       "id": "p7",
@@ -1742,7 +1755,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-ue-4.png",
+      "img": "pro/c-parlament-europejski-sala.jpg",
       "title": "Dyrektywa UE ma poprawić warunki pracy milionów osób. Kiedy wprowadzi ją Polska?",
       "lead": "MRPiPS pracuje nad odrębną ustawą wdrażającą dyrektywę 2024/2831 i planuje konsultacje do końca marca 2026 r. Dyrektywa wprowadza domniemanie stosunku pracy dla kierowców i kurierów platform sprawujących kontrolę algorytmiczną. Polska ma czas na transpozycję do 2 grudnia 2026 r., a brak zgody partnerów społecznych opóźnia prace.",
       "source": "Rzeczpospolita / PulsHR",
@@ -1752,7 +1765,8 @@ const PRO = {
       "link": "https://www.rp.pl/praca/art43792681-dyrektywa-ue-ma-poprawic-warunki-pracy-milionow-osob-kiedy-wprowadzi-ja-polska",
       "date": "12 lutego 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Sala plenarna Parlamentu Europejskiego w Strasburgu, 2014 r. (zdjęcie ilustracyjne). Fot. Diliff / Wikimedia Commons, CC BY-SA 3.0"
     },
     {
       "id": "p8",
@@ -1761,7 +1775,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/n-dyrektywa-polska.jpg",
       "title": "Dyrektywa platformowa 2026. Firmy boją się odpływu pracowników",
       "lead": "Raport PZPA na próbie 3,8 tys. kierowców i kurierów: 72% zapowiada odejście w razie obowiązkowego etatu. Związki kwestionują wyniki, twierdząc, że pracownicy więcej zyskają niż stracą. Branża domaga się szerszych konsultacji i implementacji bez rozszerzania zakresu ponad minimum UE.",
       "source": "Gazeta Prawna",
@@ -1772,7 +1786,8 @@ const PRO = {
       "date": "7 listopada 2025",
       "read": 2,
       "body": [],
-      "hot": true
+      "hot": true,
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p9",
@@ -1781,7 +1796,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-ue-2.png",
+      "img": "pro/i-flaga-ue-parlament.jpg",
       "title": "Stanowisko ZPP ws. wdrożenia dyrektywy platformowej",
       "lead": "ZPP popiera cel dyrektywy, ale ostrzega przed goldplatingiem. Apeluje o zachowanie swobody zawierania umów i nierozszerzanie domniemania stosunku pracy na kolejne branże. Zbyt sztywna implementacja może podnieść koszty i ceny dla konsumentów.",
       "source": "ZPP",
@@ -1791,7 +1806,8 @@ const PRO = {
       "link": "https://zpp.net.pl/stanowisko-zpp-ws-wdrozenia-dyrektywy-platformowej-do-polskiego-porzadku-prawnego/",
       "date": "10 lutego 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p10",
@@ -1839,7 +1855,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-rynek-5.png",
+      "img": "pro/n-konsolidacja-rynku.jpg",
       "title": "Wielkie przejęcie na rynku taksówek. iTaxi łączy siły z Ele Taxi",
       "lead": "iTaxi przejęło Ele Taxi wraz z siecią Taxi Polska (29 miast) – największa konsolidacja w historii polskiego rynku taxi. iTaxi zyskuje m.in. obsługę dolnego poziomu terminala Lotniska Chopina. Na liście kolejnych przejęć: Komfort Taxi, AS Taxi, Flash Taxi, City Drivers.",
       "source": "Rzeczpospolita",
@@ -1849,7 +1865,8 @@ const PRO = {
       "link": "https://www.rp.pl/transport/art43291911-wielkie-przejecie-na-rynku-taksowek-w-polsce-lacza-sie-dwie-popularne-sieci",
       "date": "5 listopada 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p13",
@@ -1858,7 +1875,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/n-konsolidacja-rynku.jpg",
       "title": "Wielkie przejęcie na rynku taksówek. Polska firma ogłasza",
       "lead": "iTaxi przejęło Ele Taxi i markę Taxi Polska, kolejny krok po wchłonięciu 16 regionalnych korporacji. Obie marki tymczasowo zachowają osobne szyldy. Konsolidacja wzmacnia iTaxi jako polską alternatywę wobec Bolt, Uber i Lyft/FreeNow.",
       "source": "money.pl",
@@ -1868,7 +1885,8 @@ const PRO = {
       "link": "https://www.money.pl/gospodarka/wielkie-przejecie-na-rynku-taksowek-polska-firma-oglasza-7218629999094592a.html",
       "date": "5 listopada 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p14",
@@ -1916,7 +1934,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/n-przeglad-listopad-freenow.jpg",
       "title": "Lyft rozwija się w Europie poprzez przejęcie FreeNow (komunikat)",
       "lead": "Oficjalny komunikat potwierdza przejęcie FreeNow przez Lyft za 175 mln euro. FreeNow działa w 9 krajach i ponad 150 miastach, zachowując markę i model oparty na licencjonowanych taksówkarzach. Połączone spółki mają obsługiwać ponad 50 mln pasażerów rocznie.",
       "source": "PAP MediaRoom",
@@ -1926,7 +1944,8 @@ const PRO = {
       "link": "https://pap-mediaroom.pl/biznes-i-finanse/lyft-rozwija-sie-w-europie-i-dywersyfikuje-dzialalnosc-poprzez-przejecie-freenow",
       "date": "16 kwietnia 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Taksówka Freenow we Wrocławiu, 26 kwietnia 2024 r. (zdjęcie ilustracyjne). Fot. Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p17",
@@ -1936,7 +1955,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/i-aplikacja-telefon.jpg",
       "title": "Aplikacje generują ponad 70% kursów taksówek (FreeNow i Żabka)",
       "lead": "Szef FreeNow w Polsce Krzysztof Urban: aplikacje generują już ponad 70% kursów taxi – więcej niż średnia europejska. Biznes FreeNow w Polsce jest rentowny od 2024 r.; ceny o min. 20% wyższe niż przed regulacjami. FreeNow nawiązał współpracę z Żabką, poszerzając kanały dystrybucji.",
       "source": "Rzeczpospolita",
@@ -1946,7 +1965,8 @@ const PRO = {
       "link": "https://www.rp.pl/transport/art42095371-aplikacje-generuja-ponad-70-proc-kursow-taksowek",
       "date": "14 kwietnia 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p18",
@@ -1976,7 +1996,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-taksometr-zabytkowy.jpg",
       "title": "Koniec tanich taksówek? Sprawdzamy, jak nowe prawo zmieniło ceny",
       "lead": "Pierwszego dnia obowiązywania wymogu polskiego prawa jazdy ceny w Uberze i Bolcie wbrew zapowiedziom nie wzrosły. Branża prognozowała wzrost stawek nawet o 50% i odpływ 1/3 kierowców z dużych miast. Materiał wskazuje, że realna ocena skutków nadejdzie jesienią, po wyczerpaniu rezerwy kierowców i okresie karencji nowych.",
       "source": "WP Finanse / money.pl",
@@ -1986,7 +2006,8 @@ const PRO = {
       "link": "https://finanse.wp.pl/cena-ubera-miala-pojsc-w-gore-co-sie-stalo-klienci-zdezorientowani-7039520416955136a",
       "date": "17 czerwca 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Zabytkowy taksometr, 2015 r. (zdjęcie ilustracyjne). Fot. Sargoth / Wikimedia Commons, CC0"
     },
     {
       "id": "p20",
@@ -1996,7 +2017,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/i-warszawa-ruch.jpg",
       "title": "Rok po Lex Uber – co się zmieniło",
       "lead": "Rok po wejściu wymogu polskiego prawa jazdy Uber odnotował trwały spadek o ok. 30%, FreeNow i Bolt po ok. 15%. Ceny kursów o 20–25% wyższe, w szczytach nawet o 50%. Platformy zainwestowały w weryfikację kierowców, punkty obsługi i szkolenia dla służb.",
       "source": "Interia",
@@ -2006,7 +2027,8 @@ const PRO = {
       "link": "https://motoryzacja.interia.pl/wiadomosci/",
       "date": "czerwca 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Fot. materiały własne"
     },
     {
       "id": "p21",
@@ -2036,7 +2058,7 @@ const PRO = {
         "newsy-platform",
         "przeglad-prasy"
       ],
-      "img": "pro/real-zagranica-1.jpg",
+      "img": "pro/c-dubaj-taxi.jpg",
       "title": "Polska firma podbija świat. Chce być jak InPost (Eternis)",
       "lead": "Eternis, jeden z największych partnerów rozliczeniowych w Europie Środkowo-Wschodniej, ogłasza ekspansję m.in. na Bliski Wschód i do Afryki. Współpracuje z 12 tys. kierowców i kurierów; flotę (500 aut) potraja w ramach projektu Beter z Boltem. Stał się kluczowym klientem flotowym Toyota Motor Poland.",
       "source": "Rzeczpospolita",
@@ -2046,7 +2068,8 @@ const PRO = {
       "link": "https://www.rp.pl/uslugi/art42266741-polska-firma-podbija-swiat-chce-byc-jak-inpost",
       "date": "13 maja 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Taksówki na lotnisku w Dubaju, lipiec 2022 r. (zdjęcie ilustracyjne). Fot. Ahmed / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p23",
@@ -2056,7 +2079,7 @@ const PRO = {
         "newsy-platform",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-3.jpg",
+      "img": "pro/real-zagranica-1.jpg",
       "title": "Eternis rozszerza współpracę z Bolt – spółka Beter i flota 1000 aut",
       "lead": "Eternis i Bolt powołały spółkę celową Beter, która zbuduje flotę co najmniej 1 000 nowoczesnych, hybrydowych pojazdów taxi. To największy projekt flotowy tego typu w Polsce. Kierowcy uzyskają dostęp do nowych aut bez własnego pojazdu i działalności.",
       "source": "ISBtech / Rynek Infrastruktury",
@@ -2066,7 +2089,8 @@ const PRO = {
       "link": "https://www.isbtech.pl/2025/05/eternis-rozszerza-wspolprace-z-bolt/",
       "date": "9 maja 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Fot. materiały własne"
     },
     {
       "id": "p24",
@@ -2076,7 +2100,7 @@ const PRO = {
         "newsy-platform",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/i-postoj-warszawa.jpg",
       "title": "Taksówkarze idą na współpracę z Uberem. To będzie koniec wojny",
       "lead": "Tradycyjne korporacje taxi zaczynają same pozyskiwać kierowców platformowych (umowa Sawa Taxi z Eternis). To sygnał zacierania się podziału między klasycznym taxi a aplikacjami. Korporacje wchodzą do ekosystemu platformowego, by utrzymać podaż.",
       "source": "Rzeczpospolita",
@@ -2086,7 +2110,8 @@ const PRO = {
       "link": "https://www.rp.pl/transport/art39199031-taksowkarze-ida-na-wspolprace-z-uberem-to-bedzie-koniec-wojny",
       "date": "2 października 2023",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Fot. materiały własne"
     },
     {
       "id": "p25",
@@ -2096,7 +2121,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-2.jpg",
+      "img": "pro/c-glovo-kurierzy.jpg",
       "title": "Kurierów i taksówkarzy portret własny. Wiemy, kim są",
       "lead": "RP publikuje jedno z pierwszych kompleksowych badań pracowników platformowych – 48% to obcokrajowcy (z niemal 70 krajów), 52% Polacy. W 49% przypadków pracują krócej niż rok, ceniąc elastyczność. 60% korzysta z kilku platform jednocześnie, co uniemożliwia proste sumowanie danych Uber, Bolt i FreeNow.",
       "source": "Rzeczpospolita",
@@ -2106,7 +2131,8 @@ const PRO = {
       "link": "https://www.rp.pl/uslugi/art42006631-kurierow-i-taksowkarzy-portret-wlasny-wiemy-kim-sa",
       "date": "26 marca 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Kurierzy Glovo w Walencji, sierpień 2019 r. (zdjęcie ilustracyjne). Fot. FaceMePLS / Wikimedia Commons, CC BY 2.0"
     },
     {
       "id": "p26",
@@ -2116,7 +2142,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-rynek-4.jpg",
+      "img": "pro/i-kierowca-wieczor.jpg",
       "title": "Klatki z tombaku. W pułapce pracy platformowej (reportaż nagrodzony)",
       "lead": "Nagrodzony reportaż Szymaniaka o pracy platformowej kierowców i kurierów, w dużej części migrantów kuszonych mitem dostatniego Zachodu. Pokazuje, jak obietnica wysokich zarobków i niezależności zamienia się w machinę wyzysku, niepewność i izolację społeczną. Tekst zdobył nagrodę w konkursie Twarze ubóstwa (2024).",
       "source": "Spider's Web Plus",
@@ -2126,7 +2152,8 @@ const PRO = {
       "link": "https://spidersweb.pl/2024/10/marek-szymaniak-spiders-web-nagroda.html",
       "date": "2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p27",
@@ -2136,7 +2163,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-rynek-1.png",
+      "img": "pro/i-wnetrze-autonomiczne.jpg",
       "title": "Z polskich ulic masowo znikają kierowcy. Branżę taxi czeka robotyzacja?",
       "lead": "Dane Dun & Bradstreet: liczba działalności taksówkarskich spadła po raz pierwszy poniżej 50 tys. Z rynku znika średnio pięciu taksówkarzy dziennie, a rodzimych kierowców zastępują obcokrajowcy z nawigacją. Eksperci wskazują pojazdy autonomiczne jako możliwe remedium.",
       "source": "Rzeczpospolita",
@@ -2146,7 +2173,8 @@ const PRO = {
       "link": "https://www.rp.pl/transport/art42872521-tak-malo-taksowek-jeszcze-nie-bylo",
       "date": "19 sierpnia 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p28",
@@ -2156,7 +2184,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-rynek-5.png",
+      "img": "pro/c-taksometr-zabytkowy.jpg",
       "title": "Taksówkowa zapaść. Rynek kurczy się najszybciej od 15 lat",
       "lead": "Raport Dun & Bradstreet dla RP: zniknięcie ponad 1,6 tys. firm taxi w 2025 r. i spadek rynku do 49 tys. podmiotów. Rodzimych kierowców zastępują obcokrajowcy, a korporacje ustępują platformom. Analiza przyczyn: koszty, regulacje, dumping i szara strefa.",
       "source": "Rzeczpospolita (PRO)",
@@ -2167,7 +2195,8 @@ const PRO = {
       "date": "22 stycznia 2026",
       "read": 2,
       "body": [],
-      "hot": true
+      "hot": true,
+      "imgCaption": "Zabytkowy taksometr, 2015 r. (zdjęcie ilustracyjne). Fot. Sargoth / Wikimedia Commons, CC0"
     },
     {
       "id": "p29",
@@ -2197,7 +2226,7 @@ const PRO = {
         "regulacje-ue",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-taksometr-zabytkowy.jpg",
       "title": "Taksówkarz – zawód na wymarciu. Uber i Bolt przejmują polski rynek",
       "lead": "Bizblog podsumowuje dane RP/D&B o spadku liczby działalności poniżej 50 tys. Średnio znika pięciu taksówkarzy dziennie; rynek skurczył się o 30% od 2009 r. Liczba zawieszanych działalności spadła o 85% r/r – kierowcy zamykają firmy na stałe i przechodzą pod sieci pośredników.",
       "source": "Spider's Web Bizblog",
@@ -2207,7 +2236,8 @@ const PRO = {
       "link": "https://bizblog.spidersweb.pl/taskowka-kierowca-uber",
       "date": "20 sierpnia 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Zabytkowy taksometr, 2015 r. (zdjęcie ilustracyjne). Fot. Sargoth / Wikimedia Commons, CC0"
     },
     {
       "id": "p31",
@@ -2254,7 +2284,7 @@ const PRO = {
         "bezpieczenstwo",
         "przeglad-prasy"
       ],
-      "img": "pro/real-zagranica-1.jpg",
+      "img": "pro/i-aplikacja-telefon.jpg",
       "title": "Bolt i Uber weryfikują kierowców w Polsce. Co ze zmianami w prawie?",
       "lead": "Po nagłośnieniu molestowania przez kierowcę Bolta platformy zapowiedziały weryfikację tożsamości i niekaralności w czasie rzeczywistym. W 2022 r. w Warszawie zgłoszono 35 przypadków przemocy seksualnej – więcej niż łącznie w latach 2016–2021. Bolt współpracuje z Feminoteką, Uber z Centrum Praw Kobiet.",
       "source": "money.pl",
@@ -2264,7 +2294,8 @@ const PRO = {
       "link": "https://www.money.pl/gospodarka/bolt-i-uber-weryfikuja-kierowcow-w-polsce-co-ze-zmianami-w-prawie-6864982693993056a.html",
       "date": "2023",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p34",
@@ -2273,7 +2304,7 @@ const PRO = {
         "bezpieczenstwo",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/i-kontrola-dokumentow.jpg",
       "title": "Uber i Bolt pod lupą policjantów w Poznaniu. 105 wykroczeń w 12 godzin",
       "lead": "Policja w Poznaniu skontrolowała 279 pojazdów (148 cudzoziemców), ujawniając 105 wykroczeń w 12 godzin. 15 kierowców jeździło bez licencji, zatrzymano 9 dowodów; jeden poszukiwany kierowca trafił do więzienia. W akcji uczestniczyły ITD i KAS.",
       "source": "Głos Wielkopolski",
@@ -2283,7 +2314,8 @@ const PRO = {
       "link": "https://gloswielkopolski.pl/uber-i-bolt-pod-lupa-policjantow-105-wykroczen-w-12-godzin-kierowca-trafil-do-wiezienia/ar/c1p2-28838705",
       "date": "21 marca 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p35",
@@ -2391,7 +2423,7 @@ const PRO = {
         "newsy-platform",
         "przeglad-prasy"
       ],
-      "img": "pro/cover-analizy-1.png",
+      "img": "pro/i-wnetrze-autonomiczne.jpg",
       "title": "Autonomiczne samochody w Polsce. Pojawią się już w czerwcu",
       "lead": "Od 24 czerwca 2026 r. obowiązują przepisy umożliwiające testowanie pojazdów zautomatyzowanych i w pełni zautomatyzowanych w rzeczywistym ruchu. Nowelizacja wprowadza pojęcia pojazdu zautomatyzowanego, w pełni zautomatyzowanego i organizatora prac badawczych. To zmiana dla firm technologicznych, producentów i uczelni, ale nie oznacza masowego wyjazdu robotaxi.",
       "source": "Skarbiec.biz",
@@ -2401,7 +2433,8 @@ const PRO = {
       "link": "https://skarbiec.biz/wiadomosci/technologia/autonomiczne-samochody-w-polsce-nowe-przepisy-2026.html",
       "date": "27 maja 2026",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
       "id": "p40",
@@ -2410,7 +2443,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-gdynia-swietojanska.jpg",
       "title": "Kierowcy Ubera i Bolta chcą wyższych stawek. W poniedziałek strajk",
       "lead": "Kierowcy Ubera i Bolta zaplanowali na 7 kwietnia 2025 r. strajk w Trójmieście, domagając się obniżenia prowizji i wyższych stawek minimalnych. Apel zapowiadał utrudnienia w zamawianiu przejazdów. Protest ilustruje napięcia między kierowcami a platformami wokół rozliczeń.",
       "source": "trojmiasto.pl",
@@ -2420,7 +2453,8 @@ const PRO = {
       "link": "https://www.trojmiasto.pl/moto/Kierowcy-Ubera-i-Bolta-chca-wyzszych-stawek-W-poniedzialek-strajk-n201347.html",
       "date": "6 kwietnia 2025",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Ulica Świętojańska w Gdyni, 2008 r. (zdjęcie ilustracyjne). Fot. Pomeranian / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p41",
@@ -2429,7 +2463,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-gdansk-panorama.jpg",
       "title": "Postój taxi przed dworcem tylko dla Ubera",
       "lead": "Uber wygrał dostęp do postoju przed dworcem Gdańsk Główny, gdzie powstały dedykowane miejsca odbioru pasażerów aplikacji. Tradycyjni taksówkarze stracili tam miejsca postojowe. To przykład rosnącej dominacji platform w strategicznych lokalizacjach transportowych.",
       "source": "trojmiasto.pl",
@@ -2439,7 +2473,8 @@ const PRO = {
       "link": "https://www.trojmiasto.pl/wiadomosci/Postoj-taxi-przed-dworcem-tylko-dla-Ubera-n196509.html",
       "date": "5 grudnia 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Gdańsk, widok z bazyliki Mariackiej w stronę dworca, luty 2024 r. (zdjęcie ilustracyjne). Fot. Adrian Tync / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p42",
@@ -2448,7 +2483,7 @@ const PRO = {
         "rynek-polski",
         "przeglad-prasy"
       ],
-      "img": "pro/real-ue-1.jpg",
+      "img": "pro/c-gdansk-panorama.jpg",
       "title": "Taksówki na aplikacje – kierowców mniej, dłuższy czas oczekiwania",
       "lead": "Po wejściu wymogu polskiego prawa jazdy z Ubera w Trójmieście odpłynęło blisko 20% kierowców, wydłużając czas oczekiwania. Pomorska policja, ITD i SG w dobę skontrolowały 219 kierowców – tylko jeden bez polskiego prawa jazdy. Obrazuje lokalny wpływ regulacji na podaż.",
       "source": "trojmiasto.pl",
@@ -2458,7 +2493,8 @@ const PRO = {
       "link": "https://www.trojmiasto.pl/moto/Taksowki-na-aplikacje-kierowcow-mniej-to-i-dluzszy-czas-oczekiwania-na-transport-n190891.html",
       "date": "2 lipca 2024",
       "read": 2,
-      "body": []
+      "body": [],
+      "imgCaption": "Gdańsk, widok z bazyliki Mariackiej w stronę dworca, luty 2024 r. (zdjęcie ilustracyjne). Fot. Adrian Tync / Wikimedia Commons, CC BY-SA 4.0"
     },
     {
       "id": "p43",
