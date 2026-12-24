@@ -1,4 +1,4 @@
-// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-24T21:45:40.176Z (build/build.js).
+// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-24T22:07:56.063Z (build/build.js).
 // Artykuł z polem pub (ISO) pojawia się w serwisie dopiero od tej chwili (harmonogram publikacji).
 
 const PRO = {
@@ -50,6 +50,271 @@ const PRO = {
     }
   ],
   "articles": [
+    {
+      "id": "p77",
+      "pub": "2026-12-24T23:05:00+01:00",
+      "date": "24 grudnia 2026",
+      "cat": "regulacje-ue",
+      "cats": [
+        "regulacje-ue"
+      ],
+      "img": "pro/n-dyrektywa-stan-ue.jpg",
+      "imgCaption": "Grafika: PRO.portaltaxi.pl",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Trzy tygodnie po terminie dyrektywy platformowej: nowe przepisy uchwaliło co najmniej pięć państw",
+      "lead": "Termin wdrożenia dyrektywy o pracy platformowej minął 2 grudnia 2026 r. Przepisy obowiązują na Słowacji, we Włoszech, w Estonii i w Grecji, a Litwa uchwaliła je z wejściem w życie w 2027 r. Czeska ustawa jest w Senacie, a polski projekt nie trafił jeszcze do Sejmu.",
+      "body": [
+        "[Dyrektywa (UE) 2024/2831](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831) wprowadza wzruszalne domniemanie stosunku pracy, które obala platforma. Dla umów zawartych przed 2 grudnia 2026 r. działa ono tylko od tej daty (art. 5 ust. 6). Poszczególne państwa są na różnych etapach, a zestawienia firm doradczych i organizacji różnią się między sobą.",
+        "## Stan na 24 grudnia 2026 r.",
+        "| Etap | Państwa |\n| --- | --- |\n| Obowiązuje | Słowacja i Włochy (od 2.12), Grecja (od 4.12, art. 9 od 1.1.2027), Estonia (od 15.12) |\n| Uchwalone, jeszcze nie obowiązuje | Litwa (głosowanie 1.12) |\n| Wcześniejsze przepisy krajowe, wdrożenie częściowe według Teamed | Belgia, Bułgaria, Chorwacja, Hiszpania, Malta, Portugalia |\n| Projekt w parlamencie | Czechy (po głosowaniu w izbie niższej, w Senacie), Finlandia (od 5.11) |\n| Projekt przed parlamentem lub na innym etapie | Polska, Austria, Rumunia, Holandia, Łotwa, Cypr, Luksemburg |\n| Brak rządowego projektu lub tekstu | Niemcy, Francja, Dania (projekt planowany na luty 2027), Szwecja (propozycja komisji), Irlandia, Węgry, Słowenia |",
+        "Tabela opiera się na aktach prawnych oraz zestawieniach [Teamed z 16 grudnia](https://www.teamed.global/eu-platform-work/transposition-tracker), [Fisher Phillips z 18 grudnia](https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive) i [The Gig Economy Project z 4 grudnia](https://thegigeconomyproject.substack.com/p/5-laws-down-22-to-go-why-are-ministers). Częściowe przepisy obejmują czasem tylko dostawy, a nie przewóz osób (np. na Malcie). W Portugalii reforma została odrzucona 19 czerwca.",
+        "## Gdzie przepisy już są",
+        "Na Słowacji obowiązuje [ustawa 262/2026](https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf), a we Włoszech [dekret ustawodawczy 208/2026](https://pg-perugia.giustizia.it/cmsresources/cms/documents/DL%20208%202026%20lavoro%20piattaforme%20digitali.pdf). Estonia ogłosiła [ustawę 5 grudnia](https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html). Datę jej wejścia w życie, 15 grudnia, podaje [Teamed](https://www.teamed.global/eu-platform-work/transposition-tracker) za dziennikiem urzędowym Riigi Teataja; wcześniej [estońska izba handlowo-przemysłowa](https://www.koda.ee/et/uudised/riigikogu-vottis-vastu-platvormitoo-seaduse) wskazywała 2 grudnia. Grecka [ustawa 5364/2026](https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/) została ogłoszona 4 grudnia.",
+        "Litewski Seimas przyjął zmiany [1 grudnia](https://www.lrt.lt/naujienos/verslas/4/3131146/seimas-prieme-platformu-darbuotojams-palanku-pakeitima-gales-deretis-del-paslaugu-kainu). Według LRT i portalu 15min większość z nich wejdzie w życie [1 stycznia 2027 r.](https://www.15min.lt/verslas/naujiena/darbas/nuo-sausio-pokyciai-dirbantiems-per-skaitmenines-platformas-1740-2818788), a kryterium dotyczące ceny zmieni się od 1 września 2027 r. Teamed podaje natomiast, że większość przepisów zacznie działać we wrześniu 2027 r. Nie potwierdziliśmy podpisu prezydenta.",
+        "## Najbliższe kroki",
+        "- Czechy: Izba Poselska przyjęła ustawę [9 grudnia](https://www.psp.cz/sqw/historie.sqw?o=10&T=301), a termin dla Senatu mija 9 stycznia. [Ministerstwo](https://mpsv.gov.cz/snemovna-schvalila-zakon-o-platformove-praci-definice-zavisle-prace-zustava-v-zakoniku-prace-beze-zmeny) mówi o wejściu w życie 1 stycznia 2027 r., zależnie od przebiegu procesu.\n- Austria: projekt obejmujący także kierowców jest w konsultacjach [od 10 grudnia do 6 stycznia](https://www.derstandard.at/story/3000000353806/); [Kosmo](https://www.kosmo.at/app-sperrt-zugang-einkommen-weg-oesterreich-plant-neue-rechte-fuer-zusteller-und-fahrer/) podaje 7 stycznia.\n- Rumunia: ministerstwo pracy przedstawiło [projekt rozporządzenia nadzwyczajnego](https://informat.ro/en/current-affairs/labor-ministry-proposes-new-rules-for-uber-bolt-drivers-and-couriers-150803). Stosunek pracy miałby powstawać przy co najmniej trzech kryteriach podporządkowania.\n- Polska: ostatnie wpisy na [karcie projektu UC160](https://legislacja.rcl.gov.pl/projekt/12413254) pochodzą z 1 i 2 grudnia. Do 24 grudnia nie było tam wpisu o Stałym Komitecie Rady Ministrów, Radzie Ministrów ani Sejmie.",
+        "## Znaczenie dla flot",
+        "Dla floty działającej w kilku państwach liczy się krajowa data wejścia w życie, a nie sam termin z dyrektywy. W Polsce projekt nie jest obowiązującym prawem. Jego [druga wersja](https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf) zakłada wejście w życie miesiąc po ogłoszeniu (art. 62).",
+        "Fisher Phillips spodziewa się [formalnych kroków Komisji Europejskiej w 2027 r.](https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive) Informacji o wszczętym postępowaniu przeciwko któremukolwiek państwu nie znaleźliśmy. Słowacką ustawę opisaliśmy [w listopadzie](/artykul/p55-slowacja-pierwsza-z-ustawa-platformowa-gdzie-jest-reszta-ue).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
+      ],
+      "sources": [
+        "EUR-Lex — dyrektywa (UE) 2024/2831, tekst polski, 2024 — https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831",
+        "Teamed — zestawienie stanu wdrożenia dyrektywy (dostawca usług zatrudnienia), stan na 16.12.2026 — https://www.teamed.global/eu-platform-work/transposition-tracker",
+        "Fisher Phillips — przegląd państw, które nie dotrzymały terminu, 18.12.2026 — https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive",
+        "The Gig Economy Project — przegląd wdrożenia dyrektywy (perspektywa propracownicza), 4.12.2026 — https://thegigeconomyproject.substack.com/p/5-laws-down-22-to-go-why-are-ministers",
+        "Slov-Lex — ustawa 262/2026 Z.z., 2026 — https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf",
+        "Prokuratura Generalna w Perugii — tekst dekretu ustawodawczego 208/2026 z 2.11.2026 — https://pg-perugia.giustizia.it/cmsresources/cms/documents/DL%20208%202026%20lavoro%20piattaforme%20digitali.pdf",
+        "Riigi Teataja — estońska ustawa o pracy platformowej, ogłoszona 5.12.2026 — https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html",
+        "Estońska Izba Handlowo-Przemysłowa (koda.ee) — przyjęcie ustawy przez Riigikogu, 19.11.2026 — https://www.koda.ee/et/uudised/riigikogu-vottis-vastu-platvormitoo-seaduse",
+        "esd.gr — omówienie greckiej ustawy 5364/2026, grudzień 2026 — https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/",
+        "LRT — przyjęcie przepisów o pracy platformowej przez Seimas, grudzień 2026 — https://www.lrt.lt/naujienos/verslas/4/3131146/seimas-prieme-platformu-darbuotojams-palanku-pakeitima-gales-deretis-del-paslaugu-kainu",
+        "15min.lt — zmiany od stycznia dla pracujących przez platformy, grudzień 2026 — https://www.15min.lt/verslas/naujiena/darbas/nuo-sausio-pokyciai-dirbantiems-per-skaitmenines-platformas-1740-2818788",
+        "Izba Poselska Czech — przebieg prac nad drukiem 301, dostęp 24.12.2026 — https://www.psp.cz/sqw/historie.sqw?o=10&T=301",
+        "Ministerstwo Pracy i Spraw Socjalnych Czech — komunikat o przyjęciu ustawy przez Izbę Poselską, grudzień 2026 — https://mpsv.gov.cz/snemovna-schvalila-zakon-o-platformove-praci-definice-zavisle-prace-zustava-v-zakoniku-prace-beze-zmeny",
+        "Der Standard — austriacki projekt Plattformarbeitsgesetz, grudzień 2026 — https://www.derstandard.at/story/3000000353806/",
+        "Kosmo — austriacki projekt a dostawcy i kierowcy, grudzień 2026 — https://www.kosmo.at/app-sperrt-zugang-einkommen-weg-oesterreich-plant-neue-rechte-fuer-zusteller-und-fahrer/",
+        "Informat.ro — projekt rumuńskiego ministerstwa pracy dla kierowców i kurierów, grudzień 2026 — https://informat.ro/en/current-affairs/labor-ministry-proposes-new-rules-for-uber-bolt-drivers-and-couriers-150803",
+        "Rządowe Centrum Legislacji — karta projektu UC160, stan na 24.12.2026 — https://legislacja.rcl.gov.pl/projekt/12413254",
+        "Rządowe Centrum Legislacji — projekt ustawy UC160, wersja 2, 23–24.11.2026 — https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf"
+      ],
+      "read": 3
+    },
+    {
+      "id": "p76",
+      "pub": "2026-12-24T23:04:00+01:00",
+      "date": "24 grudnia 2026",
+      "cat": "analizy",
+      "cats": [
+        "analizy",
+        "regulacje-ue"
+      ],
+      "img": "pro/n-platforma-flota-schemat.jpg",
+      "imgCaption": "Grafika: PRO.portaltaxi.pl",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Platforma czy flota: kto odpowiada wobec kierowcy w sześciu państwach UE",
+      "lead": "Nowe przepisy o pracy platformowej obejmują także kierowców rozliczanych przez partnerów flotowych. Na Słowacji i w Estonii platforma i pośrednik odpowiadają solidarnie tylko za wymienione obowiązki, głównie dotyczące danych i algorytmów. Podobnie zbudowany jest polski projekt UC160.",
+      "body": [
+        "Dyrektywa (UE) 2024/2831 nie przesądza, czy pracodawcą kierowcy jest platforma, czy partner flotowy. Wymaga natomiast, żeby osoby zatrudniane przez pośredników korzystały z [„takiego samego poziomu ochrony”](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831) jak osoby związane z platformą bezpośrednio (art. 3). Państwa mają ustanowić odpowiednie mechanizmy, w tym „w stosownych przypadkach systemy odpowiedzialności solidarnej”. Sposób podziału odpowiedzialności należy więc do ustawodawcy krajowego.",
+        "Z porównania pięciu państw i polskiego projektu wynika, że trzeba rozdzielić dwa pytania. Pierwsze dotyczy tego, wobec kogo działa domniemanie stosunku pracy. Drugie dotyczy tego, za co platforma i flota odpowiadają wspólnie. Na Słowacji, w Estonii i w polskim projekcie pośrednik może być stroną sporu o domniemanie, a odpowiedzialność solidarna obejmuje tylko wymienione obowiązki.",
+        "## Sześć modeli w skrócie",
+        "| Państwo i stan na 24.12.2026 | Domniemanie a pośrednik | Odpowiedzialność platformy i pośrednika |\n| --- | --- | --- |\n| Słowacja: [ustawa 262/2026](https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf), obowiązuje od 2.12.2026 | można je podnieść w sądzie wobec platformy lub pośrednika (§ 17 ust. 5) | solidarna za naruszenie §§ 6–10 (dane, algorytmy); nie obejmuje wynagrodzenia |\n| Estonia: [ustawa ogłoszona 5.12.2026](https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html), od 15.12 [według Teamed](https://www.teamed.global/eu-platform-work/transposition-tracker) | obala je platforma lub pośrednik (§ 8) | solidarna za §§ 9–15, 18 i 19 (dane, algorytmy, BHP, konsultacje, kanał komunikacji, ochrona przed odwetem) |\n| Grecja: [ustawa 5364/2026](https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/), od ogłoszenia 4.12.2026, art. 9 od 1.1.2027 | powstaje przy 4 z 7 kryteriów | solidarna; ograniczona do własnego zakresu kontroli, jeżeli podmiot wykaże spełnienie dwóch warunków |\n| Włochy: [dekret 208/2026](https://pg-perugia.giustizia.it/cmsresources/cms/documents/DL%20208%202026%20lavoro%20piattaforme%20digitali.pdf), obowiązuje od 2.12.2026 | przepis mówi o stosunku pracy między platformą a pracującym (art. 5) | ta sama ochrona przy pracy przez pośrednika (art. 4); dekret nie używa słowa „solidale” |\n| Czechy: [druk 301](https://www.psp.cz/sqw/historie.sqw?o=10&T=301), projekt w Senacie od 10.12.2026 | obala je platforma lub pośrednik | Izba Poselska [odrzuciła zapisaną wprost solidarność](https://www.mesec.cz/aktuality/kuryri-a-taxikari-teoreticky-ziskaji-nova-prava-platformy-na-oplatku-nizsi-odpovednost/) |\n| Polska: [projekt UC160](https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf), wersja 2 z 23–24.11.2026 | obala je platforma lub pośrednik (art. 10) | solidarna za obowiązki dotyczące danych, algorytmów i BHP oraz część odszkodowań (art. 50 ust. 7) |",
+        "Opis Grecji i Czech opiera się na źródłach wtórnych. Słowacki, estoński i włoski akt oraz polski projekt sprawdziliśmy w tekstach pierwotnych.",
+        "## Słowacja i Estonia: wspólnie za dane i algorytmy",
+        "[Słowacka ustawa](https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf) daje kierowcy pracującemu przez pośrednika równą ochronę (§ 20 ust. 1). Odpowiedzialność solidarna z § 20 ust. 3 dotyczy jednak naruszeń §§ 6–10, czyli przepisów o danych i systemach algorytmicznych. Przepis nie wymienia roszczeń o wynagrodzenie.",
+        "Pośrednik ma też własny obowiązek zgłoszenia się do Narodowego Inspektoratu Pracy (§ 13 ust. 2). Firmy działające przed 2 grudnia mają na to [czas do 31 grudnia 2026 r.](https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf) (§ 24 ust. 3). Kara do 50 tys. euro z § 22 odnosi się wyłącznie do obowiązków z §§ 13–14 wobec inspektoratu.",
+        "[Estońska ustawa](https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html) obejmuje solidarnością szerszą listę obowiązków, w tym BHP, kanał komunikacji dla pracujących i ochronę przed odwetem (§ 6). Platforma musi wykazać organom pośredników, z którymi współpracuje. Spółka, przez którą pracuje wyłącznie jej założyciel lub osoba ją kontrolująca, nie jest pośrednikiem (§ 4 ust. 5). Kary dla firm za naruszenia dotyczące danych sięgają 20 mln euro lub 4 proc. rocznego światowego obrotu (§ 22), a za inne wskazane naruszenia 400 tys. euro (§§ 23–25).",
+        "## Grecja i Włochy: szersza formuła, mniej pewności",
+        "Według [omówienia greckiej ustawy](https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/) platforma i pośrednik odpowiadają wobec kierowcy solidarnie. Odpowiedzialność ogranicza się do zakresu kontroli danego podmiotu, jeżeli udowodni on dwie rzeczy: że wykonał własne obowiązki oraz że przekazał drugiej stronie potrzebne środki lub informacje. Tekstu ustawy w dzienniku urzędowym nie sprawdziliśmy.",
+        "[Włoski dekret](https://pg-perugia.giustizia.it/cmsresources/cms/documents/DL%20208%202026%20lavoro%20piattaforme%20digitali.pdf) przyznaje pracującym przez pośrednika tę samą ochronę i odsyła do rozdziału IV dekretu 81/2015 albo do art. 29 dekretu 276/2003. O odpowiedzialności solidarnej nie mówi wprost. Skutki tych odesłań dla konkretnej umowy między platformą a flotą wymagają oceny włoskiego prawnika.",
+        "Dla otoczenia flot istotny jest art. 3 ust. 3 dekretu. Dostawcy pojazdów i usług księgowych, którzy nie są bezpośrednio związani z pracą platformową, nie są pośrednikami.",
+        "## Czechy: izba niższa odrzuciła zapis o solidarności",
+        "Izba Poselska przyjęła ustawę [9 grudnia głosami 131 ze 160 posłów](https://www.psp.cz/sqw/historie.sqw?o=10&T=301). Wcześniej odrzuciła propozycję, która wprost zapisywała odpowiedzialność solidarną platformy i floty. Przyjęła natomiast [poprawkę łagodzącą odpowiedzialność platformy](https://www.mesec.cz/aktuality/kuryri-a-taxikari-teoreticky-ziskaji-nova-prava-platformy-na-oplatku-nizsi-odpovednost/), jeżeli wykaże ona należytą staranność.",
+        "Czeska centrala związkowa ČMKOS [skrytykowała 8 grudnia](https://www.cmkos.cz/25604/pracovniky-si-nechaji-odpovednost-prehodi-na-flotily-novy-prilepek-opet-nahrava-platformam/) ten kierunek jako przerzucanie odpowiedzialności na floty. Senat ma czas na rozpatrzenie ustawy do 9 stycznia 2027 r., więc przepisy nie są jeszcze obowiązującym prawem.",
+        "## Polska: projekt z zamkniętą listą obowiązków",
+        "[Druga wersja projektu UC160](https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf) przyznaje kierowcom pracującym przez pośrednika te same prawa (art. 50 ust. 1). Odpowiedzialność solidarna platformy dotyczy pośrednika, który ma z nią umowę i przekazał jej informacje wymagane w art. 50 ust. 2. Obejmuje ona:",
+        "- obowiązki dotyczące danych (art. 25–28),\n- obowiązki dotyczące algorytmów i nadzoru człowieka nad decyzjami (art. 31–37),\n- BHP i ochronę przed przemocą (art. 42–45),\n- odszkodowania i zadośćuczynienia z art. 37 ust. 5 i art. 49.",
+        "> Lista w art. 50 ust. 7 projektu nie wymienia ogólnych roszczeń płacowych. To wniosek redakcji z brzmienia wersji z 23–24 listopada, a nie stanowisko projektodawcy.",
+        "Zakres solidarności projekt wiąże z umową, w której platforma i pośrednik ustalają sposób korzystania z tych praw przez kierowcę (art. 50 ust. 4 i 7). Odsyła też do Kodeksu cywilnego (art. 50 ust. 8). Związek Przedsiębiorców i Pracodawców chce [ograniczyć solidarność do minimum](https://zpp.net.pl/stanowisko-zpp-do-drugiej-wersji-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/) i dodać „bezpieczną przystań”. Rządowy projekt nie trafił jeszcze do Sejmu, a [ostatnie wpisy w RCL](https://legislacja.rcl.gov.pl/projekt/12413254) pochodzą z 1 i 2 grudnia, dlatego zakres odpowiedzialności może się zmienić.",
+        "## Co z tego wynika dla partnerów flotowych",
+        "Brak solidarności za wynagrodzenie nie chroni floty przed domniemaniem. Na Słowacji, w Estonii, w Czechach i w polskim projekcie domniemanie dotyczy również relacji z pośrednikiem albo pośrednik może je obalać. O tym, jakie cechy współpracy oceniają w Polsce inspektorzy, pisaliśmy w tekście [o stanowisku GIP](/artykul/p70-gip-kierowca-na-dzialalnosci-moze-byc-pracownikiem-co-przesadzilo-w-in).",
+        "[Projekt UC160](https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf) przewiduje, że pośrednik przekaże platformie m.in. liczbę kierowców w podziale na rodzaj umowy i poziom aktywności na koncie (art. 50 ust. 2 w związku z art. 6 ust. 2). Liczby te ma aktualizować co najmniej raz na 6 miesięcy, a mikro-, małe i średnie firmy co najmniej raz w roku (art. 50 ust. 3 i art. 6 ust. 6). Nowy pośrednik miałby na przekazanie informacji 7 dni od spełnienia ustawowej definicji (art. 50 ust. 6). Firmy działające w dniu wejścia ustawy w życie miałyby 6 miesięcy na przekazanie informacji i zawarcie umowy z platformą (art. 59–60).",
+        "Umowa z platformą ma określić podział zadań. Przy odpowiedzialności solidarnej ważne są zapisy o tym, kto wyjaśnia blokadę konta, kto odpowiada na wniosek kierowcy o dane i jak strony rozliczają wypłacone odszkodowanie. Projekt nie rozstrzyga wszystkich tych kwestii za strony, a skutki konkretnych klauzul powinien ocenić prawnik.",
+        "Włoski dekret oddziela pośrednika od dostawcy pojazdów i księgowości, a estońska ustawa wyłącza spółkę samego kierowcy. Tych rozwiązań nie można przenosić na Polskę, gdzie decydować będzie definicja z ostatecznej ustawy. Propozycję branży dotyczącą rejestru pośredników opisaliśmy w tekście [o raporcie PZPA](/artykul/p69-partnerzy-flotowi-chca-rejestru-posrednikow-i-600-tys-zl-zabezpieczeni).",
+        "Dla flot działających na Słowacji najbliższą datą jest 31 grudnia 2026 r., czyli koniec terminu na zgłoszenie do inspektoratu.",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
+      ],
+      "sources": [
+        "EUR-Lex — dyrektywa (UE) 2024/2831, tekst polski, 2024 — https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=OJ:L_202402831",
+        "Slov-Lex — ustawa 262/2026 Z.z., 2026 — https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf",
+        "Riigi Teataja — estońska ustawa o pracy platformowej, ogłoszona 5.12.2026 — https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html",
+        "Teamed — zestawienie stanu wdrożenia dyrektywy (dostawca usług zatrudnienia), stan na 16.12.2026 — https://www.teamed.global/eu-platform-work/transposition-tracker",
+        "esd.gr — omówienie greckiej ustawy 5364/2026, grudzień 2026 — https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/",
+        "Prokuratura Generalna w Perugii — tekst dekretu ustawodawczego 208/2026 z 2.11.2026 — https://pg-perugia.giustizia.it/cmsresources/cms/documents/DL%20208%202026%20lavoro%20piattaforme%20digitali.pdf",
+        "Izba Poselska Czech — przebieg prac nad drukiem 301, dostęp 24.12.2026 — https://www.psp.cz/sqw/historie.sqw?o=10&T=301",
+        "Měšec.cz — czeska ustawa o pracy platformowej i odpowiedzialność platform, grudzień 2026 — https://www.mesec.cz/aktuality/kuryri-a-taxikari-teoreticky-ziskaji-nova-prava-platformy-na-oplatku-nizsi-odpovednost/",
+        "Rządowe Centrum Legislacji — projekt ustawy UC160, wersja 2, 23–24.11.2026 — https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf",
+        "ČMKOS — stanowisko czeskiej centrali związkowej, 8.12.2026 — https://www.cmkos.cz/25604/pracovniky-si-nechaji-odpovednost-prehodi-na-flotily-novy-prilepek-opet-nahrava-platformam/",
+        "Związek Przedsiębiorców i Pracodawców — stanowisko do drugiej wersji projektu UC160, 2.12.2026 — https://zpp.net.pl/stanowisko-zpp-do-drugiej-wersji-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/",
+        "Rządowe Centrum Legislacji — karta projektu UC160, stan na 24.12.2026 — https://legislacja.rcl.gov.pl/projekt/12413254"
+      ],
+      "read": 6
+    },
+    {
+      "id": "p81",
+      "pub": "2026-12-24T23:03:00+01:00",
+      "date": "24 grudnia 2026",
+      "cat": "autonomiczne",
+      "cats": [
+        "autonomiczne",
+        "rynki-zagraniczne"
+      ],
+      "img": "pro/n-robotaxi-miasto.jpg",
+      "imgCaption": "Ilustracja wygenerowana przez AI",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Robotaxi: Uber z Pony.ai i Verne wybiera Berlin, a z WeRide Londyn",
+      "lead": "Uber ogłosił w ciągu dwóch dni dwa projekty robotaxi w Europie. W Berlinie niekomercyjne testy z Pony.ai i Verne mają ruszyć na początku 2027 r., a w Londynie WeRide zacznie mapowanie i testy w najbliższych tygodniach.",
+      "body": [
+        "Berlin ma być [trzecim miastem](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-verne-enter-germany-plans-offer-autonomous-rides) wspólnego projektu Ubera, Pony.ai i Verne, po Zagrzebiu i Manchesterze. Firmy podały to 23 grudnia. Dzień wcześniej Uber i WeRide poinformowały o [rozszerzeniu współpracy na Londyn](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/). W obu przypadkach chodzi o testy, a nie o otwarcie płatnej usługi.",
+        "## Berlin: trzy dzielnice i podział ról",
+        "Niekomercyjne testy mają zacząć się w centrum miasta i objąć początkowo [części trzech okręgów](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-verne-enter-germany-plans-offer-autonomous-rides): Charlottenburg-Wilmersdorf, Friedrichshain-Kreuzberg i Tempelhof-Schöneberg. Pony.ai dostarcza technologię i pojazdy, a Verne jest operatorem. Przejazdy mają być dostępne w aplikacjach Verne i Ubera. Verne ma ogólnokrajowe zezwolenie federalnego urzędu KBA na testy pojazdów poziomu 4.",
+        "Berlin chce, żeby przejazdy bez kierowcy były możliwe [do końca 2027 r.](https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027) Według niemieckiego raportu z 17 grudnia od lipca 2022 r. do 5 października 2026 r. wydano w kraju 104 zezwolenia testowe. Nie wydano żadnego na regularną eksploatację.",
+        "## Kto jeszcze testuje",
+        "| Projekt | Miasto | Stan według źródeł z listopada i grudnia 2026 r. |\n| --- | --- | --- |\n| Uber, Pony.ai, Verne | Berlin | [testy niekomercyjne na początku 2027 r.](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-verne-enter-germany-plans-offer-autonomous-rides) |\n| Uber, WeRide | Londyn | [mapowanie i testy w najbliższych tygodniach](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/) |\n| Uber, Wayve | Londyn | [od września, z nadzorem w aucie](https://finance.yahoo.com/technology/ai/articles/pony-ai-uber-expand-robotaxi-114147657.html) |\n| Uber, Momenta | Monachium | [od 18 listopada, wybrani pasażerowie, na razie bez opłat, z operatorem bezpieczeństwa w aucie](https://www.ariva.de/news/roundup-robotaxis-uber-und-momenta-starten-testbetrieb-mit-12211877) |\n| Uber, Autobrains, Nvidia | Monachium | [osobny projekt testowy](https://www.ariva.de/news/roundup-robotaxis-uber-und-momenta-starten-testbetrieb-mit-12211877) |\n| Lyft, Baidu | Londyn | [testy, start planowany na 2027 r.](https://finance.yahoo.com/technology/ai/articles/pony-ai-uber-expand-robotaxi-114147657.html) |\n| Waymo | Monachium | [plan na koniec 2027 r.](https://finance.yahoo.com/technology/ai/articles/pony-ai-uber-expand-robotaxi-114147657.html) |",
+        "## Co to oznacza dla flot",
+        "W Berlinie operatorem ma być wyspecjalizowana firma, a Uber jednym z dwóch kanałów zamawiania. Obsługa aut autonomicznych może więc stać się osobną działalnością, wymagającą własnych zezwoleń; to wniosek redakcji. Ogłoszenia nie mówią o udziale dotychczasowych partnerów flotowych Ubera.",
+        "W krótkim terminie projekty nie zmieniają podaży przejazdów w Berlinie, ponieważ testy mają być niekomercyjne. O przejściu do płatnej usługi zdecyduje zezwolenie na regularną eksploatację. Liczby aut dla Berlina ani cen firmy nie podały w materiałach, z których korzystaliśmy.",
+        "W obu komunikatach nie znaleźliśmy planów dla Polski. O deklaracji wspólnych testów, którą podpisała także Polska, pisaliśmy [w osobnym tekście](/artykul/p52-17-panstw-ue-za-wspolnymi-testami-robotaxi-polska-wsrod-sygnatariuszy). Wcześniejsze projekty zebraliśmy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce) (stan na 4.11.2026).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
+      ],
+      "sources": [
+        "Pony.ai — komunikat o wejściu z Verne do Niemiec, 23.12.2026 — https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-verne-enter-germany-plans-offer-autonomous-rides",
+        "TechCrunch — Uber i WeRide w Londynie, 22.12.2026 — https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "The Next Web — testy robotaxi w Berlinie, grudzień 2026 — https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027",
+        "Yahoo Finance — ekspansja robotaxi Pony.ai i Ubera, grudzień 2026 — https://finance.yahoo.com/technology/ai/articles/pony-ai-uber-expand-robotaxi-114147657.html",
+        "ariva.de — start testów Ubera i Momenty z pasażerami w Monachium, 18.11.2026 — https://www.ariva.de/news/roundup-robotaxis-uber-und-momenta-starten-testbetrieb-mit-12211877"
+      ],
+      "read": 2
+    },
+    {
+      "id": "p78",
+      "pub": "2026-12-24T23:02:00+01:00",
+      "date": "24 grudnia 2026",
+      "cat": "rynki-zagraniczne",
+      "cats": [
+        "rynki-zagraniczne",
+        "regulacje-ue"
+      ],
+      "img": "pro/n-francja-vtc-terminy.jpg",
+      "imgCaption": "Grafika: PRO.portaltaxi.pl",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Francja zakazuje użyczania wpisu VTC. Model rattachement dotyczy ok. 30 tys. kierowców",
+      "lead": "Francuska ustawa z 25 czerwca 2026 r. zakazuje firmom udostępniania wpisu do rejestru VTC innym osobom, odpłatnie i nieodpłatnie. Wobec firmy, która to robi, ustawa wprowadza domniemanie umowy o pracę z kierowcą. Platformy będą musiały sprawdzać wpisy najpóźniej od 1 grudnia 2027 r.",
+      "body": [
+        "W modelu rattachement kierowca nie ma własnego wpisu do rejestru VTC i pracuje na wpisie innej firmy. Zakazuje tego [art. 28 ustawy 2026-534](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054309736), ogłoszonej 26 czerwca 2026 r. Przepis zmienia kodeks transportowy i obejmuje zarówno firmy użyczające wpisu, jak i platformy.",
+        "Według [raportu francuskiego Senatu](https://www.senat.fr/rap/a25-104/a25-1043.html) w tym modelu pracuje ok. 30 tys. kierowców. Raport określa ich udział na ok. 40 proc. z 70 tys. kierowców działających na platformach.",
+        "## Co grozi firmie użyczającej wpisu",
+        "[Ustawa](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054309736) przewiduje kilka skutków:",
+        "- firma udostępniająca wpis jest objęta domniemaniem, że jest pracodawcą kierowcy (art. L. 3124-8),\n- organ wykreśla ją z rejestru,\n- organ może zakazać jej ponownego wpisu na okres do 3 lat, a osobom zarządzającym kierowania inną firmą z rejestru.",
+        "Ustawa podnosi też kary za prowadzenie działalności VTC bez wpisu do rejestru: do 3 lat więzienia i 45 tys. euro grzywny (art. L. 3124-7).",
+        "Warunki stosowania art. L. 3124-8 ma określić dekret. Według firmy usługowej Incom Services [do 6 listopada 2026 r.](https://www.incom-services.com/blog/reglementation-vtc/nouvelle-loi-vtc-2026-2027) nie został on wydany.",
+        "## Obowiązki platform",
+        "Platformy mają sprawdzać, czy wpis nie jest użyczony (art. L. 3141-2 i L. 3141-3). Mają też żądać od firm wykazania, że nie korzystają z pracy nierejestrowanej, i wychwytywać oczywiste niezgodności w dokumentach (art. L. 3141-4). Za naruszenie art. L. 3141-3 lub L. 3141-4 kara może wynieść [do 150 euro za każde skojarzenie](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054309736) z pasażerem. Suma kar w roku nie może przekroczyć 5 proc. obrotu platformy we Francji (art. L. 3143-5).",
+        "Obowiązki te zaczną działać w dniu wskazanym w dekrecie, a najpóźniej pierwszego dnia osiemnastego miesiąca po ogłoszeniu ustawy. Tym terminem granicznym jest 1 grudnia 2027 r. Odroczenie dotyczy tylko obowiązków platform; dla samego zakazu użyczania art. 28 nie wskazuje osobnej daty.",
+        "| Data | Zdarzenie |\n| --- | --- |\n| 25.6.2026 | data ustawy 2026-534 |\n| 26.6.2026 | ogłoszenie w Dzienniku Urzędowym |\n| data z dekretu, najpóźniej 1.12.2027 | początek obowiązków platform |",
+        "## Co to oznacza dla flot",
+        "Zakaz dotyczy użyczania uprawnienia, a nie samego prowadzenia floty. Kierowca z tego modelu będzie potrzebował innej podstawy pracy, na przykład własnego wpisu albo zatrudnienia w firmie. Jest to wniosek redakcji, a nie prognoza podziału rynku. [Ministerstwo](https://www.ecologie.gouv.fr/presse/loi-relative-lutte-contre-fraudes-sociales-fiscales-nouvelles-mesures-mieux-lutter-contre) przedstawia przepisy jako część ustawy przeciw oszustwom socjalnym i podatkowym.",
+        "Rozwiązanie nie wdraża dyrektywy platformowej. Francja [nie ma rządowego projektu takiej ustawy](https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive), a jej rząd 11 września zapowiedział, że nie dotrzyma terminu z 2 grudnia.",
+        "Francuskich przepisów nie można wprost odnosić do polskich partnerów flotowych, ponieważ dotyczą krajowego rejestru VTC. Dla polskich firm istotny jest natomiast sam mechanizm, w którym platforma sprawdza uprawnienia, a za zaniechanie grozi jej kara liczona od przejazdu.",
+        "Następnym krokiem jest dekret. Ma on określić warunki sankcji i może wyznaczyć platformom termin wcześniejszy niż grudzień 2027 r. Szersze omówienie zmian publikuje [Village de la Justice](https://www.village-justice.com/articles/societes-rattachement-vtc-fin-systeme-francaise,57827.html).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
+      ],
+      "sources": [
+        "Légifrance — art. 28 ustawy 2026-534 z 25.6.2026, Dziennik Urzędowy z 26.6.2026 — https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054309736",
+        "Senat Francji — raport nr 1043, sesja 2025–2026 — https://www.senat.fr/rap/a25-104/a25-1043.html",
+        "Incom Services — omówienie nowych przepisów VTC (firma usługowa), stan na 6.11.2026 — https://www.incom-services.com/blog/reglementation-vtc/nouvelle-loi-vtc-2026-2027",
+        "Ministerstwo transportu Francji (ecologie.gouv.fr) — komunikat o ustawie przeciw oszustwom socjalnym i podatkowym, 2026 — https://www.ecologie.gouv.fr/presse/loi-relative-lutte-contre-fraudes-sociales-fiscales-nouvelles-mesures-mieux-lutter-contre",
+        "Fisher Phillips — przegląd państw, które nie dotrzymały terminu, 18.12.2026 — https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive",
+        "Village de la Justice — artykuł o końcu spółek rattachement VTC, 2026 — https://www.village-justice.com/articles/societes-rattachement-vtc-fin-systeme-francaise,57827.html"
+      ],
+      "read": 3
+    },
+    {
+      "id": "p80",
+      "pub": "2026-12-24T23:01:00+01:00",
+      "date": "24 grudnia 2026",
+      "cat": "rynki-zagraniczne",
+      "cats": [
+        "rynki-zagraniczne",
+        "regulacje-ue"
+      ],
+      "img": "pro/n-niemcy-ceny-minimalne.jpg",
+      "imgCaption": "Grafika: PRO.portaltaxi.pl",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Niemcy: powrót do bazy utrzymany, ceny minimalne wstrzymane w trzech miastach",
+      "lead": "Federalny Trybunał Sprawiedliwości utrzymał 3 czerwca 2026 r. obowiązek powrotu do bazy dla przewozów na aplikację. Sądy administracyjne zakwestionowały natomiast w trybie pilnym miejskie ceny minimalne w Essen, Kolonii i Monachium.",
+      "body": [
+        "W Niemczech dwa rozwiązania mają oddzielać taksówki od wynajmu z kierowcą. Pierwszym jest obowiązek powrotu do bazy z ustawy federalnej, który BGH utrzymał. Drugim są miejskie ceny minimalne, które sądy wstrzymały w trzech miastach.",
+        "## BGH: auto musi wrócić do siedziby firmy",
+        "[Wyrok w sprawie I ZR 123/25](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026100.html?nn=373478) dotyczy § 49 ust. 4 niemieckiej ustawy o przewozie osób (PBefG). Trybunał (BGH) uznał, że w sprawie czysto krajowej swoboda przedsiębiorczości (art. 49 TFUE) nie ma zastosowania, a obowiązek pozostaje w mocy. Argumentacja sądu apelacyjnego oparta na tej swobodzie nie dała się utrzymać wobec wyroku TSUE C-50/21. Otwarta pozostaje ocena sytuacji transgranicznej.",
+        "Dla flot ważne jest, kto był pozwanym. Była to [firma wykonująca przejazdy Uber X](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026100.html?nn=373478), a nie Uber. Odpowiada ona także za podwykonawcę, na podstawie § 8 ust. 2 niemieckiej ustawy o nieuczciwej konkurencji.",
+        "> Ryzyko naruszenia obowiązku powrotu ponosi w tej sprawie przewoźnik, również wtedy, gdy przejazd wykonał jego podwykonawca.",
+        "## Ceny minimalne: trzy miasta, trzy powody",
+        "| Miasto | Zasada | Rozstrzygnięcie | Powód |\n| --- | --- | --- | --- |\n| Essen | cena najwyżej 7 proc. poniżej taksówki | [VG Gelsenkirchen, 1.4.2026, 7 L 141/26](https://www.lto.de/recht/nachrichten/n/7-l-141/26-vg-gelsenkirchen-uber-mindestrpeise-taxi?r=rss) | regulacja zbyt nieokreślona |\n| Kolonia | najwyżej 20 proc. poniżej taksówki, od 1.6 | [VG Köln, 24.7.2026, 18 L 1226/26](https://www.lto.de/recht/nachrichten/n/vg-koeln-18l122626-bolt-mindestpreise-taxi-rechtswidrig?r=rss) | potrzebna uchwała rady miasta; brak kompetencji poza miastem (§ 51a PBefG) |\n| Monachium | ceny minimalne od lipca | [M 23 S 26.5032, początek października 2026](https://www.kurierverlag.de/ratgeber/verbraucher/gericht-kippt-mindestpreise-fuer-uber-und-bolt-in-muenchen-zr-94533062.html) | regulacja objęła też przejazdy poza miasto, prawdopodobnie bezprawna w całości |",
+        "Wszystkie trzy rozstrzygnięcia zapadły w postępowaniach pilnych i nie przesądzają spraw co do istoty. Miasto Essen zapowiedziało, że nie zaskarży postanowienia i [zawiesi stosowanie regulacji](https://www.lto.de/recht/nachrichten/n/7-l-141/26-vg-gelsenkirchen-uber-mindestrpeise-taxi?r=rss). Rozstrzygnięcie w Monachium było nieprawomocne według stanu na [9 października](https://www.kurierverlag.de/ratgeber/verbraucher/gericht-kippt-mindestpreise-fuer-uber-und-bolt-in-muenchen-zr-94533062.html). W sprawie kolońskiej wniesiono [zażalenie do wyższego sądu administracyjnego OVG NRW](https://koeln.t-online.de/region/koeln/id_101379228/uber-und-bolt-in-koeln-streit-um-mindest-preise-erreicht-hoehere-instanz.html) (stan na 7 sierpnia). Informacji o jego rozpoznaniu nie znaleźliśmy.",
+        "Bolt podał, że w Monachium popyt spadł [o 44 proc. w ciągu miesiąca](https://www.taxi-heute.de/en/news/court-overturns-minimum-prices-uber-and-bolt-munich-32189.html) obowiązywania cen minimalnych. Są to dane platformy, która była stroną sporu, i nie mamy ich niezależnego potwierdzenia. Decyzję monachijskiego sądu opisaliśmy osobno w tekście [o wstrzymaniu cen minimalnych](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta).",
+        "## Wnioski dla flot",
+        "Sądy wskazały w tych trzech sprawach błędy konkretnych regulacji: nieprecyzyjną treść, niewłaściwy organ i zbyt szeroki obszar (ten ostatni w Kolonii i Monachium). Z opisów orzeczeń nie wynika, że cena minimalna jest w Niemczech niedopuszczalna co do zasady. Miasto może więc próbować przyjąć ją ponownie w innym trybie, co jest wnioskiem redakcji.",
+        "Firma jeżdżąca w Niemczech na aplikację powinna zatem osobno śledzić dwie sprawy:",
+        "- Powrót do bazy obowiązuje na podstawie ustawy federalnej, a jego naruszenie może być podstawą pozwu przeciwko przewoźnikowi.\n- Ceny minimalne zależą od miasta i etapu postępowania, dlatego stan w Kolonii i Monachium trzeba sprawdzać na bieżąco.",
+        "Następnym krokiem w Kolonii jest rozstrzygnięcie OVG NRW. Może ono mieć znaczenie także dla innych miast tego landu. O skutkach dla konkretnej firmy powinien wypowiedzieć się niemiecki prawnik.",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
+      ],
+      "sources": [
+        "Federalny Trybunał Sprawiedliwości (BGH) — komunikat prasowy 100/2026 o wyroku I ZR 123/25, 3.6.2026 — https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026100.html?nn=373478",
+        "Legal Tribune Online — postanowienie VG Gelsenkirchen 7 L 141/26, 1.4.2026 — https://www.lto.de/recht/nachrichten/n/7-l-141/26-vg-gelsenkirchen-uber-mindestrpeise-taxi?r=rss",
+        "Legal Tribune Online — postanowienie VG Köln 18 L 1226/26, 24.7.2026 — https://www.lto.de/recht/nachrichten/n/vg-koeln-18l122626-bolt-mindestpreise-taxi-rechtswidrig?r=rss",
+        "Kurierverlag — sąd o cenach minimalnych w Monachium, stan na 9.10.2026 — https://www.kurierverlag.de/ratgeber/verbraucher/gericht-kippt-mindestpreise-fuer-uber-und-bolt-in-muenchen-zr-94533062.html",
+        "t-online Köln — spór o ceny minimalne w wyższej instancji, stan na 7.8.2026 — https://koeln.t-online.de/region/koeln/id_101379228/uber-und-bolt-in-koeln-streit-um-mindest-preise-erreicht-hoehere-instanz.html",
+        "taxi heute — decyzja sądu o cenach minimalnych w Monachium, październik 2026 — https://www.taxi-heute.de/en/news/court-overturns-minimum-prices-uber-and-bolt-munich-32189.html"
+      ],
+      "read": 3
+    },
+    {
+      "id": "p79",
+      "pub": "2026-12-24T23:00:00+01:00",
+      "date": "24 grudnia 2026",
+      "cat": "newsy-platform",
+      "cats": [
+        "newsy-platform",
+        "rynki-zagraniczne"
+      ],
+      "img": "pro/n-bolt-uk-worker.jpg",
+      "imgCaption": "Grafika: PRO.portaltaxi.pl",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Bolt w Wielkiej Brytanii: kierowcy Standard ze statusem worker od 30 listopada",
+      "lead": "Od 30 listopada 2026 r. kierowcy Bolt Standard w Wielkiej Brytanii, którzy zaakceptują nowe warunki, mają status worker. Daje on gwarancję krajowej płacy minimalnej, płatny urlop i automatyczny zapis do programu emerytalnego. Nie jest to status pracownika etatowego.",
+      "body": [
+        "Bolt ogłosił zmianę [8 października](https://bolt.eu/en-gb/blog/bolt-standard-drivers-moving-to-worker-status/). Obejmuje ona kierowców w trybie Standard po akceptacji dokumentu Worker Terms. W brytyjskim prawie „worker” jest kategorią pośrednią i nie oznacza tego samego co „employee”, czyli pracownik z pełnym zakresem uprawnień.",
+        "## Co się zmienia",
+        "| Element | Bolt Standard po akceptacji Worker Terms |\n| --- | --- |\n| Wynagrodzenie | gwarancja krajowej płacy minimalnej |\n| Urlop | płatny, dodatek 12,07 proc. od opłat po określonych potrąceniach |\n| Emerytura | automatyczny zapis do programu |\n| Początek | [30 listopada 2026 r.](https://bolt.eu/en-gb/blog/bolt-standard-drivers-moving-to-worker-status/) |",
+        "Osobno działa tryb Flex, w którym [kierowca ma większy wpływ na akceptowaną cenę](https://www.taxi-point.co.uk/post/bolt-moves-standard-uk-drivers-to-worker-status-in-major-ride-hailing-employment-change). Zmiana opisana dla trybu Standard go nie obejmuje. Kierowca może przełączać się między trybami, więc warunki zależą od tego, z którego korzysta.",
+        "## Spór sądowy trwa",
+        "W listopadzie 2024 r. trybunał pracy uznał kierowców Bolta za [osoby o statusie worker](https://www.taxi-point.co.uk/post/bolt-moves-standard-uk-drivers-to-worker-status-in-major-ride-hailing-employment-change). Na listopad 2026 r. przewidziano rozprawę o kwotach należnych kierowcom; jej wyniku nie znamy. Rozprawa przed trybunałem apelacyjnym (Employment Appeal Tribunal), dotycząca części sprawy, jest spodziewana w październiku 2027 r.",
+        "Uber stosuje w Wielkiej Brytanii status worker [od 2021 r.](https://www.taxi-point.co.uk/post/bolt-moves-standard-uk-drivers-to-worker-status-in-major-ride-hailing-employment-change)",
+        "## Co to oznacza dla flot",
+        "Zmiana dotyczy wyłącznie rynku brytyjskiego. Wielka Brytania nie należy do UE, więc nie jest to wdrożenie dyrektywy platformowej. Bolt nie zapowiedział w wykorzystanych przez nas materiałach podobnego kroku w Polsce.",
+        "Dla operatorów obserwujących model kosztowy platform istotne są trzy świadczenia, które zapewnia platforma: dopłata do poziomu płacy minimalnej, płatny urlop i zapis do programu emerytalnego. Materiały, z których korzystaliśmy, nie podają łącznego kosztu ani wpływu na prowizję.",
+        "W Polsce status kierowców ma regulować projekt UC160, który opiera się na innej konstrukcji. Wprowadza domniemanie stosunku pracy, które może obalić [platforma lub pośrednik](https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf) (art. 10, wersja z 23–24 listopada 2026 r.).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
+      ],
+      "sources": [
+        "Bolt — komunikat o przejściu kierowców Standard na status worker, 8.10.2026 — https://bolt.eu/en-gb/blog/bolt-standard-drivers-moving-to-worker-status/",
+        "TaxiPoint — zmiana statusu kierowców Bolt Standard w Wielkiej Brytanii, 2026 — https://www.taxi-point.co.uk/post/bolt-moves-standard-uk-drivers-to-worker-status-in-major-ride-hailing-employment-change",
+        "Rządowe Centrum Legislacji — projekt ustawy UC160, wersja 2, 23–24.11.2026 — https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf"
+      ],
+      "read": 2
+    },
     {
       "id": "p74",
       "pub": "2026-12-24T22:00:00+01:00",
@@ -166,7 +431,7 @@ const PRO = {
     {
       "id": "p71",
       "pub": "2026-12-09T13:30:00+01:00",
-      "updated": "2026-12-09T13:44:00+01:00",
+      "updated": "2026-12-24T23:15:00+01:00",
       "live": true,
       "featured": true,
       "hot": true,
@@ -182,10 +447,15 @@ const PRO = {
       "title": "Wdrażanie dyrektywy platformowej na żywo: etap prac w Polsce, kto już wdrożył, stanowiska stron",
       "lead": "Termin wdrożenia dyrektywy (UE) 2024/2831 minął 2 grudnia 2026 r. Polska nie ma ustawy, a projekt UC160 jest w uzgodnieniach w komitetach Rady Ministrów. W tym artykule zapisujemy na bieżąco kolejne kroki: etap prac, treść projektu, stanowiska stron i stan wdrożenia w innych państwach UE.",
       "body": [
-        "> Ostatnia aktualizacja: 9 grudnia 2026 r., 13:44. Najnowsze wpisy są na górze. Projekt ustawy nie jest obowiązującym prawem.",
+        "> Ostatnia aktualizacja: 24 grudnia 2026 r., 23:15. Najnowsze wpisy są na górze. Projekt ustawy nie jest obowiązującym prawem.",
         "## Stan w skrócie",
-        "| | Stan na 9.12.2026 |\n| --- | --- |\n| Termin wdrożenia dyrektywy | minął 2.12.2026 (art. 29 dyrektywy) |\n| Polska — etap | projekt UC160 (druga wersja z 23.11) w uzgodnieniach w komitetach Rady Ministrów; przed nim przyjęcie przez rząd, Sejm, Senat i podpis prezydenta |\n| Polska — termin przyjęcia przez rząd | brak nowej daty; wykaz prac wskazywał IV kw. 2026 |\n| Państwa, które zdążyły (wg ETUC) | Słowacja, Włochy, Estonia, Litwa |\n| Główne spory w Polsce | definicje, domniemanie stosunku pracy, uprawnienia PIP, kary |",
+        "| | Stan na 24.12.2026 |\n| --- | --- |\n| Termin wdrożenia dyrektywy | minął 2.12.2026 (art. 29 dyrektywy) |\n| Polska — etap | projekt UC160 (druga wersja z 23.11) w uzgodnieniach w komitetach Rady Ministrów; przed nim przyjęcie przez rząd, Sejm, Senat i podpis prezydenta |\n| Polska — termin przyjęcia przez rząd | brak nowej daty; wykaz prac wskazywał IV kw. 2026 |\n| Obowiązuje na 24.12 | Słowacja, Włochy, Grecja, Estonia |\n| Państwa, które zdążyły (wg ETUC, 2.12) | Słowacja, Włochy, Estonia, Litwa |\n| Główne spory w Polsce | definicje, domniemanie stosunku pracy, uprawnienia PIP, kary |",
         "## Wpisy",
+        "### 24 grudnia 2026, 23:15 — projekt bez nowego etapu, nowe przepisy obowiązują w czterech państwach",
+        "Na [karcie projektu UC160](https://legislacja.rcl.gov.pl/projekt/12413254) ostatnie wpisy pochodzą z 1 i 2 grudnia. Nie ma wpisu o Stałym Komitecie Rady Ministrów, Radzie Ministrów ani Sejmie. Związek Przedsiębiorców i Pracodawców opublikował [2 grudnia stanowisko do drugiej wersji](https://zpp.net.pl/stanowisko-zpp-do-drugiej-wersji-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/). Chce ograniczyć odpowiedzialność solidarną platformy i pośrednika do minimum oraz dodać „bezpieczną przystań”.",
+        "Przepisy wdrażające obowiązują na Słowacji i we Włoszech od 2 grudnia, w Grecji [od 4 grudnia](https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/) (art. 9 od 1 stycznia 2027 r.), a w Estonii [od 15 grudnia](https://www.teamed.global/eu-platform-work/transposition-tracker). Litewski Seimas przyjął zmiany [1 grudnia](https://www.lrt.lt/naujienos/verslas/4/3131146/seimas-prieme-platformu-darbuotojams-palanku-pakeitima-gales-deretis-del-paslaugu-kainu). Według LRT i portalu 15min większość z nich wejdzie w życie [1 stycznia 2027 r.](https://www.15min.lt/verslas/naujiena/darbas/nuo-sausio-pokyciai-dirbantiems-per-skaitmenines-platformas-1740-2818788), ale Teamed podaje dla większości przepisów wrzesień 2027 r. Podpisu prezydenta nie potwierdziliśmy.",
+        "W Czechach ustawa po głosowaniu Izby Poselskiej z 9 grudnia [jest w Senacie](https://www.psp.cz/sqw/historie.sqw?o=10&T=301), który ma czas do 9 stycznia.",
+        "Poprawiliśmy też numery artykułów polskiego projektu oraz opis Estonii, Litwy i Niemiec. Przegląd państw: [trzy tygodnie po terminie](/artykul/p77-trzy-tygodnie-po-terminie-dyrektywy-platformowej-nowe-przepisy-uchwali).",
         "### 9 grudnia 2026, 13:44 — tydzień po terminie",
         "Etap prac nad UC160 się nie zmienił. Rząd nie podał daty przyjęcia projektu. W tym artykule będziemy zapisywać kolejne kroki: stanowiska komitetów, przyjęcie projektu przez Radę Ministrów i numer druku sejmowego.",
         "### 4 grudnia 2026 — siedem organizacji pracodawców chce wstrzymania prac",
@@ -204,14 +474,14 @@ const PRO = {
         "### 4–6 sierpnia 2026 — projekt UC160 w wykazie prac i w konsultacjach",
         "Ministerstwo Rodziny, Pracy i Polityki Społecznej wpisało projekt do wykazu prac legislacyjnych rządu, a 6 sierpnia jego tekst trafił do konsultacji. Szczegóły: [Dyrektywa platformowa: Polska nie zdąży na 2 grudnia](/artykul/p54-dyrektywa-platformowa-polska-nie-zdazy-na-2-grudnia).",
         "## Co jest w projekcie (druga wersja z 23.11.2026)",
-        "Opis według omówień [Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html) i [Finwire](https://finwire.pl/artykuly/praca-platformowa-projekt-ustawy-uc160-grzywny-2000-60000-zl); numery artykułów mogą się zmienić w kolejnych wersjach.",
-        "- **Domniemanie stosunku pracy (art. 10):** powstaje, gdy osoba wykonująca pracę lub jej przedstawiciele uprawdopodobnią, że platforma albo pośrednik sprawuje kierownictwo, w tym kontrolę; działa niezależnie od nazwy umowy; obalić je musi platforma lub pośrednik.\n- **Pośrednicy:** kierowca rozliczany przez pośrednika (np. partnera flotowego) nie jest wyłączony; domniemanie może dotyczyć platformy albo pośrednika.\n- **Tryb przed PIP:** wniosek wykonawcy albo kontrola → 14 dni na obalenie domniemania → decyzja okręgowego inspektora pracy → odwołanie do sądu pracy w ciągu miesiąca.\n- **Kary (art. 51):** grzywny od 2 tys. do 60 tys. zł.\n- **Umowy trwające (art. 55):** domniemanie stosuje się „wyłącznie do okresu trwania umowy liczonego od dnia 2 grudnia 2026 r.”.\n- **Wejście w życie (art. 57):** miesiąc po publikacji; ocena skutków regulacji zakłada 2027 r.",
+        "Opis według omówień [Prawo.pl](https://www.prawo.pl/kadry/praca-platformowa-druga-wersja-projektu,1558469.html) i [Finwire](https://finwire.pl/artykuly/praca-platformowa-projekt-ustawy-uc160-grzywny-2000-60000-zl); numery artykułów sprawdziliśmy w [tekście projektu](https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf) i mogą się zmienić w kolejnych wersjach.",
+        "- **Domniemanie stosunku pracy (art. 10):** powstaje, gdy osoba wykonująca pracę lub jej przedstawiciele uprawdopodobnią, że platforma albo pośrednik sprawuje kierownictwo, w tym kontrolę; działa niezależnie od nazwy umowy; obalić je musi platforma lub pośrednik.\n- **Pośrednicy:** kierowca rozliczany przez pośrednika (np. partnera flotowego) nie jest wyłączony; domniemanie może dotyczyć platformy albo pośrednika.\n- **Tryb przed PIP:** wniosek wykonawcy albo kontrola → 14 dni na obalenie domniemania → decyzja okręgowego inspektora pracy → odwołanie do sądu pracy w ciągu miesiąca.\n- **Kary (art. 51):** grzywny od 2 tys. do 60 tys. zł.\n- **Umowy trwające (art. 57):** domniemanie stosuje się „wyłącznie do okresu trwania umowy liczonego od dnia 2 grudnia 2026 r.”.\n- **Wejście w życie (art. 62):** miesiąc od ogłoszenia; ocena skutków regulacji zakłada 2027 r.",
         "## Stanowiska stron",
-        "| Strona | Stanowisko | Źródło |\n| --- | --- | --- |\n| 7 organizacji pracodawców z RDS | wstrzymać prace i przeprowadzić konsultacje | apel, 4.12.2026 |\n| Konfederacja Lewiatan | definicje i domniemanie niejasne, ryzyko reklasyfikacji umów w wielu branżach | stanowisko 10.09, apel 4.12 |\n| ZPP | popiera cele dyrektywy, krytykuje szczegóły projektu | stanowisko 4.09 |\n| NSZZ „Solidarność” | warunkowe poparcie; domniemanie jako realne domniemanie prawne | decyzja Prezydium KK 99/26 |\n| Ministerstwo Sprawiedliwości | brak uzasadnienia dla odpowiedzialności wykroczeniowej zamiast kar administracyjnych | Prawo.pl, 4.12 |\n| PZPA (partnerzy aplikacyjni) | rejestr pośredników i zabezpieczenie finansowe | raport, 17.11 |\n| Platformy (Uber, Bolt, Freenow) | w grudniu nie znaleźliśmy nowych publicznych stanowisk | — |",
+        "| Strona | Stanowisko | Źródło |\n| --- | --- | --- |\n| 7 organizacji pracodawców z RDS | wstrzymać prace i przeprowadzić konsultacje | apel, 4.12.2026 |\n| Konfederacja Lewiatan | definicje i domniemanie niejasne, ryzyko reklasyfikacji umów w wielu branżach | stanowisko 10.09, apel 4.12 |\n| ZPP | popiera cele dyrektywy, krytykuje szczegóły projektu; w drugiej wersji chce minimum odpowiedzialności solidarnej i „bezpiecznej przystani” | stanowiska 4.09 i [2.12](https://zpp.net.pl/stanowisko-zpp-do-drugiej-wersji-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/) |\n| NSZZ „Solidarność” | warunkowe poparcie; domniemanie jako realne domniemanie prawne | decyzja Prezydium KK 99/26 |\n| Ministerstwo Sprawiedliwości | brak uzasadnienia dla odpowiedzialności wykroczeniowej zamiast kar administracyjnych | Prawo.pl, 4.12 |\n| PZPA (partnerzy aplikacyjni) | rejestr pośredników i zabezpieczenie finansowe | raport, 17.11 |\n| Platformy (Uber, Bolt, Freenow) | w grudniu nie znaleźliśmy nowych publicznych stanowisk | — |",
         "## Stan wdrożenia w UE",
-        "| Państwo | Stan |\n| --- | --- |\n| Słowacja | ustawa uchwalona 23.09.2026, obowiązuje od 2.12.2026 |\n| Włochy | dekret wdrażający, obowiązuje od 2.12.2026 |\n| Estonia, Litwa | wdrożenie w terminie według ETUC |\n| Niemcy, Luksemburg, Polska | projekty, bez uchwalonej ustawy |\n| Francja | przyznała, że nie zdąży |",
+        "| Państwo | Stan |\n| --- | --- |\n| Słowacja | ustawa uchwalona 23.09.2026, obowiązuje od 2.12.2026 |\n| Włochy | dekret wdrażający, obowiązuje od 2.12.2026 |\n| Grecja | [ustawa 5364/2026](https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/), obowiązuje od 4.12.2026, art. 9 od 1.01.2027 |\n| Estonia | ustawa uchwalona 18.11, [ogłoszona 5.12](https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html), obowiązuje od 15.12.2026 [według Teamed](https://www.teamed.global/eu-platform-work/transposition-tracker) |\n| Litwa | uchwalona 1.12; wejście w życie 1.01.2027 [według 15min](https://www.15min.lt/verslas/naujiena/darbas/nuo-sausio-pokyciai-dirbantiems-per-skaitmenines-platformas-1740-2818788), większość przepisów od września 2027 r. według Teamed; podpis prezydenta niepotwierdzony |\n| Czechy | po głosowaniu Izby Poselskiej 9.12, w Senacie |\n| Luksemburg, Polska | projekty, bez uchwalonej ustawy |\n| Niemcy | brak projektu; Bundesrat [wezwał rząd do działania](https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive) 25.09 |\n| Francja | przyznała, że nie zdąży |",
         "Kontekst dla flot: [GIP o kierowcy na działalności](/artykul/p70-gip-kierowca-na-dzialalnosci-moze-byc-pracownikiem-co-przesadzilo-w-in) i [konsolidacja rynku pośredników](/artykul/p59-znikaja-firmy-taksowkowe-rosna-posrednicy-konsolidacja-rynku-w-2026-ro).",
-        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 9.12.2026."
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
       ],
       "sources": [
         "EUR-Lex — Dyrektywa (UE) 2024/2831 — https://eur-lex.europa.eu/eli/dir/2024/2831/oj",
@@ -225,9 +495,19 @@ const PRO = {
         "NSZZ „Solidarność” — decyzja Prezydium KK nr 99/26 — https://www.solidarnosc.org.pl/dok/wp-content/uploads/2026/09/Decyzja_Prezydium_KK_nr_99-26.pdf",
         "Agence Europe — Only four Member States transposed EU Platform Work Directive on time, says ETUC, 2.12.2026 — https://agenceurope.eu/en/bulletin/article/13995/25/only-four-member-states-transposed-eu-platform-work-directive-on-time-says-etuc",
         "DLA Piper — Updated tracker for the European Platform Work Directive, 1.11.2026 — https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/updated-tracker-for-the-european-platform-work-directive",
+        "Rządowe Centrum Legislacji — karta projektu UC160, stan na 24.12.2026 — https://legislacja.rcl.gov.pl/projekt/12413254",
+        "Związek Przedsiębiorców i Pracodawców — stanowisko do drugiej wersji projektu UC160, 2.12.2026 — https://zpp.net.pl/stanowisko-zpp-do-drugiej-wersji-projektu-ustawy-o-wykonywaniu-pracy-za-posrednictwem-cyfrowych-platform-pracy-uc160/",
+        "esd.gr — omówienie greckiej ustawy 5364/2026, grudzień 2026 — https://esd.gr/nomos-5364-2026-neo-plaisio-gia-tin-ergasia-se-psifiakes-platformes/",
+        "Teamed — zestawienie stanu wdrożenia dyrektywy (dostawca usług zatrudnienia), stan na 16.12.2026 — https://www.teamed.global/eu-platform-work/transposition-tracker",
+        "LRT — przyjęcie przepisów o pracy platformowej przez Seimas, grudzień 2026 — https://www.lrt.lt/naujienos/verslas/4/3131146/seimas-prieme-platformu-darbuotojams-palanku-pakeitima-gales-deretis-del-paslaugu-kainu",
+        "15min.lt — zmiany od stycznia dla pracujących przez platformy, grudzień 2026 — https://www.15min.lt/verslas/naujiena/darbas/nuo-sausio-pokyciai-dirbantiems-per-skaitmenines-platformas-1740-2818788",
+        "Izba Poselska Czech — przebieg prac nad drukiem 301, dostęp 24.12.2026 — https://www.psp.cz/sqw/historie.sqw?o=10&T=301",
+        "Rządowe Centrum Legislacji — projekt ustawy UC160, wersja 2, 23–24.11.2026 — https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf",
+        "Riigi Teataja — estońska ustawa o pracy platformowej, ogłoszona 5.12.2026 — https://www.riigiteataja.ee/public-api/api/v1/akt/105122026001/blob-html",
+        "Fisher Phillips — przegląd państw, które nie dotrzymały terminu, 18.12.2026 — https://www.fisherphillips.com/en/insights/insights/many-eu-countries-missed-deadline-for-platform-work-directive",
         "Wikimedia Commons — Škoda Bolt WAW.jpg, Raf24, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:%C5%A0koda_Bolt_WAW.jpg"
       ],
-      "read": 5
+      "read": 6
     },
     {
       "id": "p72",
@@ -1169,28 +1449,34 @@ const PRO = {
       "cats": [
         "rynki-zagraniczne"
       ],
-      "img": "pro/cover-zagranica-2.png",
-      "title": "Hiszpania: limity licencji VTC i obowiązek rezerwacji. Czego uczy model hiszpański",
-      "lead": "Hiszpania reguluje przewozy na aplikację ostrzej niż większość krajów UE: na jedną licencję VTC może przypadać 30 licencji taksówkowych, a w Katalonii obowiązuje rezerwacja z wyprzedzeniem. Po zmianie przepisów w 2019 r. Uber i Cabify wycofały się z Barcelony.",
+      "img": "pro/n-hiszpania-vtc-wyroki.jpg",
+      "title": "Hiszpania: limit 1:30 dla VTC pozostaje w ustawie, ale nie uzasadnia sam odmowy licencji",
+      "lead": "Hiszpańska ustawa nadal zawiera proporcję jednej licencji VTC na 30 licencji taksówkowych. Po wyroku TSUE z 2023 r. i orzeczeniach Sądu Najwyższego urząd nie może jednak odmówić zezwolenia wyłącznie z tego powodu. Odmowa wymaga uzasadnienia.",
       "author": "Redakcja PRO.portaltaxi.pl",
       "date": "30 maja 2026",
       "read": 2,
       "body": [
-        "Usługi typu Uber czy Cabify działają w Hiszpanii na licencjach VTC (wynajem pojazdu z kierowcą). Są one limitowane ilościowo i obłożone dodatkowymi wymogami w porównaniu z taksówkami.",
-        "## Proporcja 1:30",
-        "Podstawowym narzędziem jest proporcja: jedna licencja VTC na 30 licencji taksówkowych. Według źródeł branżowych w Hiszpanii wydano ok. 6,7 tys. licencji VTC, z czego ok. 2,7 tys. w Madrycie. Celem jest ochrona równowagi w transporcie miejskim i dochodów taksówkarzy.",
-        "## Katalonia: rezerwacja z wyprzedzeniem",
-        "Katalońskie przepisy z 2019 r. wprowadziły obowiązek rezerwacji przejazdu VTC z wyprzedzeniem co najmniej 15 minut. Po ich wejściu Uber i Cabify wycofały się z Barcelony; według ówczesnych szacunków pracę straciło ponad 2 tys. osób. Uber wrócił później do Barcelony we współpracy z licencjonowanymi taksówkarzami.",
-        "## Spór o konkurencję",
-        "Platformy argumentują, że limity ograniczają konkurencję i dostępność usług. Taksówkarze odpowiadają, że stabilizują rynek i chronią ich dochody. Ten sam spór toczy się w całej Europie – zob. [sąd w Monachium o cenach minimalnych](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta).",
-        "> Polska wybrała inną drogę (licencja taksówkowa dla kierowców aplikacji, lex Uber). Doświadczenia Madrytu i Barcelony pokazują skutki twardych limitów podaży.",
-        "Zastrzeżenie: tekst zaktualizowany redakcyjnie 4 listopada 2026 r."
+        "> Aktualizacja 24 grudnia 2026 r.: tekst z 30 maja napisaliśmy od nowa. Poprzednia wersja przedstawiała proporcję 1:30 jako sztywny limit i nie uwzględniała orzeczeń TSUE oraz hiszpańskiego Sądu Najwyższego.",
+        "Usługi typu Uber czy Cabify działają w Hiszpanii na licencjach VTC (wynajem pojazdu z kierowcą). Liczbę tych licencji ogranicza proporcja 1:30. Przepis [pozostaje w art. 48.3 ustawy o transporcie lądowym (LOTT)](https://movilidadconectada.com/2026/10/13/una-vtc-por-cada-treinta-taxis-de-donde-salio-la-proporcion-y-que-queda-de-ella/), ale jego rola się zmieniła: nie działa już jako automatyczna podstawa odmowy.",
+        "## Jak sądy ograniczyły limit",
+        "| Data | Rozstrzygnięcie |\n| --- | --- |\n| 8.6.2023 | TSUE, [C-50/21](https://movilidadconectada.com/2026/10/13/una-vtc-por-cada-treinta-taxis-de-donde-salio-la-proporcion-y-que-queda-de-ella/): limit 1:30 bez uzasadnienia jest sprzeczny ze swobodą przedsiębiorczości (art. 49 TFUE) |\n| 17.1.2024 | Sąd Najwyższy [uchyla odmowę wydania 1000 licencji VTC w Madrycie](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-estima-un-recurso-contra-la-denegacion-de-1-000-licencias-VTC-por-la-Comunidad-de-Madrid-que-aplico-el-limite-de-1-licencia-por-cada-30-de-taxi) |\n| 2026 | Sąd Najwyższy, wyrok 346/2026, [uchyla odmowę 42 zezwoleń w Katalonii](https://prime.tirant.com/es/actualidad-prime/la-ratio-1-30-no-basta-para-denegar-autorizaciones-vtc/) |",
+        "W sprawie katalońskiej sąd nie przyznał zezwoleń. Sprawa [wraca do administracji](https://prime.tirant.com/es/actualidad-prime/la-ratio-1-30-no-basta-para-denegar-autorizaciones-vtc/), która ma ją rozpatrzyć ponownie bez automatycznego stosowania proporcji. Omówienie wyroku ukazało się 1 kwietnia 2026 r.; daty samego orzeczenia w nim nie podano.",
+        "> Uchylenie odmowy nie jest równoznaczne z wydaniem licencji. Urząd może odmówić ponownie, jeżeli przedstawi uzasadnienie wykraczające poza samą proporcję.",
+        "## Co obowiązuje dziś",
+        "Wyroki nie usunęły proporcji z ustawy i nie zniosły ograniczeń w dostępie do rynku. Zmieniły natomiast wymagania wobec urzędu: [odmowa musi być uzasadniona](https://movilidadconectada.com/2026/10/13/una-vtc-por-cada-treinta-taxis-de-donde-salio-la-proporcion-y-que-queda-de-ella/), a samo przekroczenie wskaźnika nie wystarcza. Jakie uzasadnienie okaże się wystarczające, będą rozstrzygać kolejne postępowania.",
+        "W Katalonii trwają prace nad nową ustawą. Projekt był w katalońskim parlamencie według stanu na [2 grudnia 2026 r.](https://cronicaglobal.elespanol.com/politica/20261202/salva-partido-judicial-vtc-mantiene-guerra-interna/1003742816450_0.html), a spór wokół VTC dzieli także polityków. Nie jest to obowiązujące prawo.",
+        "## Wnioski dla flot",
+        "Dla firmy planującej wejście na rynek hiszpański liczba licencji taksówkowych w regionie nie przesądza już sama o dostępności zezwoleń. Nadal trzeba jednak liczyć się z odmową, odwołaniem i ponownym rozpatrzeniem wniosku. Sprawy z Madrytu i Katalonii pokazują, że spór może dojść do Sądu Najwyższego.",
+        "Ograniczenia konkurencji między taksówkami a przewozem na aplikację są przedmiotem spraw sądowych także w innych państwach. W Niemczech dotyczą one m.in. cen, co opisaliśmy w tekście [o sądzie w Monachium](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
       ],
       "sources": [
-        "Forsal.pl — Uber i Cabify wycofały się z Katalonii po nowelizacji prawa — https://forsal.pl/artykuly/1395688,uber-i-cabify-wycofaly-sie-z-katalonii-po-nowelizacji-prawa-ponad-2-tys-osob-straci-prace.html",
-        "EURACTIV.pl — Hiszpania: Uber i wielki strajk taksówkarzy — https://euractiv.pl/section/polityka-wewnetrzna-ue/news/hiszpania-uber-i-wielki-strajk-taksowkarzy/",
-        "Sekrety Hiszpanii — Uber, Bolt, Cabify w Hiszpanii: zasady, proporcja licencji i rezerwacja — https://www.sekretyhiszpanii.pl/praktyczne/uber-bolt-cabify-hiszpania/"
-      ]
+        "Movilidad Conectada — pochodzenie i obecna rola proporcji 1:30, 13.10.2026 — https://movilidadconectada.com/2026/10/13/una-vtc-por-cada-treinta-taxis-de-donde-salio-la-proporcion-y-que-queda-de-ella/",
+        "Rada Generalna Władzy Sądowniczej Hiszpanii — komunikat o wyroku Sądu Najwyższego w sprawie 1000 licencji VTC w Madrycie, 17.1.2024 — https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-estima-un-recurso-contra-la-denegacion-de-1-000-licencias-VTC-por-la-Comunidad-de-Madrid-que-aplico-el-limite-de-1-licencia-por-cada-30-de-taxi",
+        "Tirant Prime — omówienie wyroku Sądu Najwyższego 346/2026, 1.4.2026 — https://prime.tirant.com/es/actualidad-prime/la-ratio-1-30-no-basta-para-denegar-autorizaciones-vtc/",
+        "Crónica Global — prace nad katalońską ustawą, 2.12.2026 — https://cronicaglobal.elespanol.com/politica/20261202/salva-partido-judicial-vtc-mantiene-guerra-interna/1003742816450_0.html"
+      ],
+      "imgCaption": "Grafika: PRO.portaltaxi.pl"
     },
     {
       "id": "a9",
@@ -1239,7 +1525,7 @@ const PRO = {
         "## Niemcy",
         "W listopadzie 2024 r. strajkowano we Frankfurcie, a wiosną 2025 r. taksówkarze wyjechali na ulice Moguncji, Wiesbaden i Monachium pod hasłem równych warunków. Kierowcy Ubera i Bolta wskazywali, że wypłaty bywają za niskie, by pokryć płacę minimalną.",
         "## Hiszpania",
-        "Powracają strajki w sporze taksówek z licencjami VTC, jednym z najostrzejszych w Europie ([model hiszpański](/artykul/a8-hiszpania-limity-licencji-vtc-i-obowiazek-rezerwacji-czego-uczy-model-)).",
+        "Powracają strajki w sporze taksówek z licencjami VTC, jednym z najostrzejszych w Europie ([model hiszpański](/artykul/a8-hiszpania-limit-1-30-dla-vtc-pozostaje-w-ustawie-ale-nie-uzasadnia-sam)).",
         "## Polska i region",
         "W 2025 r. kierowcy aplikacji organizowali w polskich miastach protesty przeciw prowizjom Ubera i Bolta. W marcu 2026 r. część kierowców Bolta wyłączyła aplikację w całej Słowacji ([więcej](/artykul/p55-slowacja-pierwsza-z-ustawa-platformowa-gdzie-jest-reszta-ue))."
       ],
