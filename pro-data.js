@@ -1,4 +1,4 @@
-// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-24T23:23:51.186Z (build/build.js).
+// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-25T03:10:25.557Z (build/build.js).
 // Artykuł z polem pub (ISO) pojawia się w serwisie dopiero od tej chwili (harmonogram publikacji).
 
 const PRO = {
@@ -184,7 +184,7 @@ const PRO = {
         "## Co to oznacza dla flot",
         "W Berlinie operatorem ma być wyspecjalizowana firma, a Uber jednym z dwóch kanałów zamawiania. Obsługa aut autonomicznych może więc stać się osobną działalnością, wymagającą własnych zezwoleń; to wniosek redakcji. Ogłoszenia nie mówią o udziale dotychczasowych partnerów flotowych Ubera.",
         "W krótkim terminie projekty nie zmieniają podaży przejazdów w Berlinie, ponieważ testy mają być niekomercyjne. O przejściu do płatnej usługi zdecyduje zezwolenie na regularną eksploatację. Liczby aut dla Berlina ani cen firmy nie podały w materiałach, z których korzystaliśmy.",
-        "W obu komunikatach nie znaleźliśmy planów dla Polski. O deklaracji wspólnych testów, którą podpisała także Polska, pisaliśmy [w osobnym tekście](/artykul/p52-17-panstw-ue-za-wspolnymi-testami-robotaxi-polska-wsrod-sygnatariuszy). Wcześniejsze projekty zebraliśmy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce) (stan na 4.11.2026).",
+        "W obu komunikatach nie znaleźliśmy planów dla Polski. O deklaracji wspólnych testów, którą podpisała także Polska, pisaliśmy [w osobnym tekście](/artykul/p52-17-panstw-ue-za-wspolnymi-testami-robotaxi-polska-wsrod-sygnatariuszy). Wcześniejsze projekty zebraliśmy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-testuje-berlin-i-madryt-w-) (stan na 24.12.2026).",
         "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026."
       ],
       "sources": [
@@ -533,7 +533,7 @@ const PRO = {
         "## Branża i bezpieczeństwo",
         "- **9 listopada — kontrole.** Fałszywe prawa jazdy i kierowcy bez uprawnień w kontrolach przewozów na aplikację. Szczegóły: [wyniki kontroli](/artykul/p65-falszywe-prawa-jazdy-i-kierowcy-bez-uprawnien-co-wykazaly-kontrole-prz).\n- **16–19 listopada — PZPA.** Związek partnerów aplikacyjnych podwoił liczbę członków i 17 listopada opublikował raport z propozycją rejestru pośredników i zabezpieczenia finansowego. Szczegóły: [PZPA](/artykul/p58-pzpa-podwoil-liczbe-czlonkow-zwiazek-partnerow-aplikacyjnych-przed-ust), [raport PZPA](/artykul/p69-partnerzy-flotowi-chca-rejestru-posrednikow-i-600-tys-zl-zabezpieczeni).",
         "## Zagranica",
-        "- **12 listopada — robotaxi w Europie.** Zagrzeb ma już przejazdy, Monachium i Madryt czekają. Szczegóły: [robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce).\n- **13 listopada — Monachium.** Sąd wstrzymał miejskie ceny minimalne dla Ubera i Bolta. Szczegóły: [wyrok w Monachium](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta).",
+        "- **12 listopada — robotaxi w Europie.** Zagrzeb ma już przejazdy, Monachium i Madryt czekają. Szczegóły: [robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-testuje-berlin-i-madryt-w-).\n- **13 listopada — Monachium.** Sąd wstrzymał miejskie ceny minimalne dla Ubera i Bolta. Szczegóły: [wyrok w Monachium](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta).",
         "Poprzednie przeglądy: [wrzesień i październik](/artykul/p62-wrzesien-i-pazdziernik-2026-w-branzy-slowacja-ceny-paliw-wyrok-w-monac), [sierpień](/artykul/p61-sierpien-2026-w-branzy-projekt-ustawy-platformowej-i-robotaxi-w-europi), [lipiec](/artykul/p60-lipiec-2026-w-branzy-projekt-ud431-kontrole-w-warszawie-zwolnienia-w-p)."
       ],
       "sources": [
@@ -715,6 +715,7 @@ const PRO = {
     {
       "id": "p66",
       "pub": "2026-11-12T10:00:00+01:00",
+      "updated": "2026-12-25T04:30:00+01:00",
       "date": "12 listopada 2026",
       "cat": "autonomiczne",
       "cats": [
@@ -724,20 +725,26 @@ const PRO = {
       "img": "pro/n-robotaxi-europa.jpg",
       "imgCaption": "Ilustracja wygenerowana przez AI",
       "author": "Redakcja PRO.portaltaxi.pl",
-      "title": "Robotaxi w Europie: Zagrzeb jeździ, Monachium i Madryt w kolejce",
-      "lead": "Uber z Pony.ai prowadzi robotaxi w Zagrzebiu i zapowiada cztery kolejne miasta. Waymo wybrało Monachium, WeRide – Madryt, a Baidu celuje w Londyn. Gdzie w Europie jeżdżą lub mają jeździć autonomiczne taksówki.",
+      "title": "Robotaxi w Europie: Zagrzeb jeździ, Monachium testuje, Berlin i Madryt w kolejce",
+      "lead": "Uber z Pony.ai prowadzi robotaxi w Zagrzebiu i zapowiada testy w Berlinie. W Monachium testuje z Momentą, a w Londynie z Wayve. Gdzie w Europie jeżdżą lub mają jeździć autonomiczne taksówki, stan na 24 grudnia 2026 r.",
       "body": [
-        "Z ogłoszonych projektów dużych platform w Europie działa dziś robotaxi Ubera w Zagrzebiu, prowadzone razem z Pony.ai i lokalnym operatorem Verne. Usługa działa od wiosny 2026 r. W sierpniu firmy zapowiedziały cztery kolejne miasta w Europie i flotę ponad 2000 pojazdów, bez podania nazw miast.",
+        "Z ogłoszonych projektów dużych platform w Europie działa dziś robotaxi Ubera w Zagrzebiu, prowadzone razem z Pony.ai i lokalnym operatorem Verne. Usługa działa od wiosny 2026 r. W sierpniu firmy zapowiedziały cztery kolejne miasta w Europie i flotę ponad 2000 pojazdów, bez podania nazw miast. Do grudnia wskazały Manchester i Berlin.",
         "## Kto i gdzie",
-        "| Firma | Miasto | Status (stan na 4.11.2026) |\n| --- | --- | --- |\n| Uber + Pony.ai (operator Verne) | Zagrzeb | działa od wiosny 2026; zapowiedź 4 kolejnych miast |\n| Waymo | Monachium | ogłoszenie 25.08.2026; mapowanie z kierowcami; przejazdy komercyjne do końca 2027 r., jeśli będą zgody urzędów federalnych, Bawarii i miasta |\n| Uber + WeRide | Madryt | planowana pierwsza usługa w Hiszpanii |\n| Uber + Autobrains | Monachium | projekt |\n| Baidu (Apollo Go) + Lyft | Niemcy, Wielka Brytania | Baidu liczy na przejazdy bez kierowcy w Londynie w 2027 r. |",
+        "| Firma | Miasto | Status (stan na 24.12.2026) |\n| --- | --- | --- |\n| Uber + Pony.ai (operator Verne) | Zagrzeb | działa od wiosny 2026 |\n| Uber + Pony.ai (operator Verne) | Manchester, Berlin | zapowiedziane; w Berlinie [testy niekomercyjne na początku 2027 r.](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-verne-enter-germany-plans-offer-autonomous-rides) |\n| Uber + Momenta | Monachium | [testy z wybranymi pasażerami od 18.11.2026](https://www.ariva.de/news/roundup-robotaxis-uber-und-momenta-starten-testbetrieb-mit-12211877), bez opłat, z operatorem w aucie |\n| Uber + Autobrains | Monachium | osobny projekt testowy |\n| Uber + Wayve | Londyn | [przejazdy z nadzorem od września](https://finance.yahoo.com/technology/ai/articles/pony-ai-uber-expand-robotaxi-114147657.html) |\n| Uber + WeRide | Londyn | [mapowanie i testy zapowiedziane 22.12.2026](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/) |\n| Waymo | Monachium | ogłoszenie 25.08.2026; mapowanie z kierowcami; przejazdy komercyjne do końca 2027 r., jeśli będą zgody urzędów federalnych, Bawarii i miasta |\n| Uber + WeRide | Madryt | planowana pierwsza usługa w Hiszpanii |\n| Baidu (Apollo Go) + Lyft | Niemcy, Wielka Brytania | Baidu liczy na przejazdy bez kierowcy w Londynie w 2027 r. |",
+        "Projekty w Berlinie i Londynie opisujemy [osobno](/artykul/p81-robotaxi-uber-z-pony-ai-i-verne-wybiera-berlin-a-z-weride-londyn).",
         "Waymo podaje ponad 20 mln przejazdów w USA. Monachium będzie jej trzecim rynkiem poza USA, po Londynie i Tokio.",
         "> Platformy przewozowe wchodzą w robotaxi jako pośrednicy, nie producenci. Uber i Lyft łączą technologię Pony.ai, WeRide czy Baidu z lokalnym operatorem floty – tak jak dziś łączą kierowców z partnerami flotowymi.",
         "## Polska",
-        "W czerwcu ministrowie transportu kilkunastu państw, w tym Polski, podpisali deklarację o wspólnych testach pojazdów autonomicznych ([pisaliśmy o tym](/artykul/p52-17-panstw-ue-za-wspolnymi-testami-robotaxi-polska-wsrod-sygnatariuszy)). Komisja Europejska przeznaczyła na infrastrukturę testów 20 mln euro z instrumentu „Łącząc Europę” (CEF). W maju prezes Eternis Kamil Leszczyński mówił „Rzeczpospolitej”, że firma planuje zakup aut autonomicznych i testy, być może jeszcze w 2026 r. Daty ani miejsca testów firma nie podała."
+        "W czerwcu ministrowie transportu kilkunastu państw, w tym Polski, podpisali deklarację o wspólnych testach pojazdów autonomicznych ([pisaliśmy o tym](/artykul/p52-17-panstw-ue-za-wspolnymi-testami-robotaxi-polska-wsrod-sygnatariuszy)). Komisja Europejska przeznaczyła na infrastrukturę testów 20 mln euro z instrumentu „Łącząc Europę” (CEF). W maju prezes Eternis Kamil Leszczyński mówił „Rzeczpospolitej”, że firma planuje zakup aut autonomicznych i testy, być może jeszcze w 2026 r. Daty ani miejsca testów firma nie podała.",
+        "> Aktualizacja 25.12.2026: uzupełniliśmy tabelę projektów."
       ],
       "sources": [
         "CKPAP — Robotaxis enter Europe: Uber and Pony.ai expand fleet, Waymo chooses Munich, 4.09.2026 — https://ckpap.its.waw.pl/en/2026/09/04/robotaxis-enter-europe-uber-and-pony-ai-expand-fleet-waymo-chooses-munich/",
         "The Detroit News — China’s Baidu hopes for driverless robotaxis in London in 2027, 23.10.2026 — https://www.detroitnews.com/story/business/autos/2026/10/23/chinas-baidu-hopes-for-driverless-robotaxis-in-london-in-2027/92394440007/",
+        "Pony.ai — Pony.ai i Verne wchodzą do Niemiec, 23.12.2026 — https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-verne-enter-germany-plans-offer-autonomous-rides",
+        "ariva.de — testy robotaxi Ubera i Momenty w Monachium, 18.11.2026 — https://www.ariva.de/news/roundup-robotaxis-uber-und-momenta-starten-testbetrieb-mit-12211877",
+        "Yahoo Finance — Pony.ai i Uber rozszerzają współpracę, grudzień 2026 — https://finance.yahoo.com/technology/ai/articles/pony-ai-uber-expand-robotaxi-114147657.html",
+        "TechCrunch — Uber i WeRide rozszerzają współpracę na Londyn, 22.12.2026 — https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
         "Bezprawnik — Taksówki bez kierowcy wjadą na polskie drogi (plany Eternis), 7.05.2026 — https://bezprawnik.pl/testy-autonomicznych-taksowek-w-polsce/"
       ],
       "read": 2
@@ -919,6 +926,7 @@ const PRO = {
     {
       "id": "p55",
       "pub": "2026-11-05T10:00:00+01:00",
+      "updated": "2026-12-25T04:30:00+01:00",
       "date": "5 listopada 2026",
       "cat": "regulacje-ue",
       "cats": [
@@ -929,21 +937,22 @@ const PRO = {
       "imgCaption": "Ilustracja wygenerowana przez AI",
       "author": "Redakcja PRO.portaltaxi.pl",
       "title": "Słowacja pierwsza z ustawą platformową. Gdzie jest reszta UE",
-      "lead": "Słowacka ustawa wdrażająca dyrektywę 2024/2831 wchodzi w życie 2 grudnia 2026 r. i obejmuje wprost przewóz osób. Na miesiąc przed terminem żadne państwo UE nie ma w pełni obowiązującej transpozycji.",
+      "lead": "Słowacka ustawa wdrażająca dyrektywę 2024/2831 obowiązuje od 2 grudnia 2026 r. i obejmuje także platformy przewozowe. Zestawienie pozostałych państw UE w tym tekście pokazuje stan z 27 października.",
       "body": [
-        "Słowacja jako pierwsze państwo UE ma uchwaloną ustawę wdrażającą w całości dyrektywę o pracy platformowej. Rada Narodowa przyjęła ustawę o pracy za pośrednictwem cyfrowej platformy pracy 23 września 2026 r., a prezydent podpisał ją 14 października. Przepisy wchodzą w życie 2 grudnia 2026 r., w dniu upływu terminu transpozycji.",
+        "Słowacja jako pierwsze państwo UE ma uchwaloną ustawę wdrażającą w całości dyrektywę o pracy platformowej. Rada Narodowa przyjęła ustawę o pracy za pośrednictwem cyfrowej platformy pracy 23 września 2026 r., a prezydent podpisał ją 14 października. Przepisy obowiązują od 2 grudnia 2026 r., czyli od dnia, w którym upłynął termin transpozycji.",
         "## Co zmienia słowacka ustawa",
-        "- **Domniemanie zatrudnienia.** Jeśli wykonawca wykaże cechy pracy zależnej, np. że platforma ustala wynagrodzenie, czas lub sposób pracy, platforma musi udowodnić, że stosunku pracy nie ma. Przy umowach zawartych przed 2 grudnia domniemanie działa od tej daty.\n- **Przewóz osób.** Ustawa obejmuje wprost aplikacje do przewozu osób i kierowców.\n- **Algorytmy.** Blokady konta i obniżenia wynagrodzenia nie może przeprowadzić wyłącznie system automatyczny. Platforma musi wyjaśnić, jak działają jej algorytmy i jakie dane zbiera.\n- **Dane.** Zakaz przetwarzania danych o stanie psychicznym, prywatnej komunikacji i poglądach politycznych oraz monitorowania poza pracą.\n- **Rejestr i kary.** Platformy zgłaszają działalność Narodowemu Inspektoratowi Pracy i przekazują dane o liczbie wykonawców, ich dochodach i czasie pracy. Powstanie publiczny rejestr platform. Kara za naruszenie: do 50 000 euro.",
+        "- **Domniemanie zatrudnienia.** Jeśli wykonawca wykaże cechy pracy zależnej, np. że platforma ustala wynagrodzenie, czas lub sposób pracy, platforma musi udowodnić, że stosunku pracy nie ma. Przy umowach zawartych przed 2 grudnia domniemanie działa od tej daty.\n- **Przewóz osób.** Ustawa nie wymienia przewozu osób z nazwy. Obejmuje platformy spełniające jej definicję, w tym aplikacje przewozowe.\n- **Algorytmy.** Blokady konta i obniżenia wynagrodzenia nie może przeprowadzić wyłącznie system automatyczny. Platforma musi wyjaśnić, jak działają jej algorytmy i jakie dane zbiera.\n- **Dane.** Zakaz przetwarzania danych o stanie psychicznym, prywatnej komunikacji i poglądach politycznych oraz monitorowania poza pracą.\n- **Rejestr i kary.** Platformy zgłaszają działalność Narodowemu Inspektoratowi Pracy i przekazują dane o liczbie wykonawców, ich dochodach i czasie pracy. Powstanie publiczny rejestr platform. Kara do 50 000 euro dotyczy obowiązków zgłoszeniowych i informacyjnych wobec inspektoratu (§§ 13, 14 i 22).\n- **Pośrednicy.** Pośrednik, czyli także partner flotowy spełniający ustawową definicję, zgłasza się do inspektoratu (§ 13 ust. 2). Firmy działające przed 2 grudnia mają na to czas do 31 grudnia 2026 r. (§ 24 ust. 3). Za naruszenie przepisów o danych i algorytmach platforma i pośrednik odpowiadają solidarnie (§ 20 ust. 3). Porównanie z innymi państwami: [Platforma czy flota](/artykul/p76-platforma-czy-flota-kto-odpowiada-wobec-kierowcy-w-szesciu-panstwach-u).",
         "> Słowacki rynek przewozów zna już spory z platformami. 30 marca 2026 r. część kierowców Bolta wyłączyła aplikację w całym kraju, domagając się minimalnej stawki za kilometr i limitu prowizji. Bolt podawał, że usługa działała normalnie.",
-        "## Stan transpozycji w UE",
-        "Na miesiąc przed terminem żadne państwo nie ma w pełni obowiązujących przepisów. Zestawienie opiera się na trackerze firmy Teamed (stan na 27.10.2026). Teamed świadczy usługi zatrudniania (EOR), dlatego statusy wymagają potwierdzenia w dziennikach ustaw.",
+        "## Stan transpozycji w UE na 27 października 2026 r.",
+        "Na miesiąc przed terminem żadne państwo nie miało w pełni obowiązujących przepisów. Stan na 24 grudnia opisujemy w tekście [o sytuacji po terminie](/artykul/p77-trzy-tygodnie-po-terminie-dyrektywy-platformowej-nowe-przepisy-uchwali). Zestawienie opiera się na trackerze firmy Teamed (stan na 27.10.2026). Teamed świadczy usługi zatrudniania (EOR), dlatego statusy wymagają potwierdzenia w dziennikach ustaw.",
         "| Status | Liczba państw | Państwa |\n| --- | --- | --- |\n| Ustawa przyjęta, jeszcze nie obowiązuje | 1 | Słowacja |\n| Domniemanie zatrudnienia częściowo w prawie krajowym | 6 | Belgia, Chorwacja, Hiszpania, Malta (tylko dostawy), Portugalia, Włochy |\n| Opublikowany projekt | 11 | m.in. Polska (UC160) |\n| Brak projektu | 9 | — |",
-        "Częściowe przepisy w szóstce państw powstały zwykle przed dyrektywą i nie wdrażają jej w całości; np. hiszpańska „ley rider” dotyczy dostaw. Stan prac w Polsce opisujemy w tekście [Polska nie zdąży na 2 grudnia](/artykul/p54-dyrektywa-platformowa-polska-nie-zdazy-na-2-grudnia)."
+        "Częściowe przepisy w szóstce państw powstały zwykle przed dyrektywą i nie wdrażają jej w całości; np. hiszpańska „ley rider” dotyczy dostaw. Stan prac w Polsce opisujemy w tekście [Polska nie zdąży na 2 grudnia](/artykul/p54-dyrektywa-platformowa-polska-nie-zdazy-na-2-grudnia).",
+        "> Aktualizacja 25.12.2026: poprawiliśmy zakres kary i opis przewozu osób, dodaliśmy obowiązki pośredników."
       ],
       "sources": [
         "Právne noviny — Prácu cez digitálne platformy čaká od decembra domnienka zamestnania — https://pravnenoviny.sk/praca-cez-digitalne-platformy/",
         "Teamed — EU Platform Work Directive: transposition tracker (stan na 27.10.2026) — https://www.teamed.global/eu-platform-work/transposition-tracker",
-        "Slov-lex — tekst ustawy (numer w Zbierce zákonov do potwierdzenia) — https://static.slov-lex.sk/static/SK/ZZ/2026/262/vyhlasene_znenie.html",
+        "Slov-Lex — ustawa 262/2026 Z.z. — https://static.slov-lex.sk/pdf/SK/ZZ/2026/262/ZZ_2026_262.pdf",
         "Noviny.sk — Taxikári naprieč Slovenskom vypli aplikácie, 30.03.2026 — https://www.noviny.sk/slovensko/1189030-taxikari-napriec-slovenskom-vypli-aplikacie-a-protestovali-proti-podmienkam"
       ],
       "read": 2
@@ -1096,7 +1105,7 @@ const PRO = {
       "lead": "Rząd opublikował projekt ustawy wdrażającej dyrektywę o pracy platformowej, Waymo wybrało Monachium, a Uber i Pony.ai rozszerzyły współpracę w Europie. Najważniejsze wydarzenia sierpnia.",
       "body": [
         "W sierpniu rząd opublikował projekt ustawy wdrażającej dyrektywę o pracy platformowej, a dwie firmy ogłosiły plany robotaxi w Europie.",
-        "- **4–6 sierpnia – projekt UC160.** Projekt ustawy o wykonywaniu pracy za pośrednictwem cyfrowych platform pracy trafia do wykazu prac rządu i do konsultacji. Szczegóły: [Polska nie zdąży z dyrektywą](/artykul/p54-dyrektywa-platformowa-polska-nie-zdazy-na-2-grudnia).\n- **7 sierpnia – zlot PZPA.** Związek zrzesza 20 firm, dwa razy więcej niż rok wcześniej. Szczegóły: [PZPA](/artykul/p58-pzpa-podwoil-liczbe-czlonkow-zwiazek-partnerow-aplikacyjnych-przed-ust).\n- **14 sierpnia – Uber i Pony.ai.** Partnerzy zapowiadają robotaxi w czterech kolejnych miastach Europy i flotę ponad 2000 aut.\n- **24 sierpnia – Flow Apps w PZPA.**\n- **25 sierpnia – Waymo w Monachium.** Pierwszy rynek firmy w UE; przejazdy komercyjne do końca 2027 r., jeśli będą zgody. Szczegóły: [robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce).\n- **Sierpień – Rada Dialogu Społecznego** omawia projekt ustawy platformowej."
+        "- **4–6 sierpnia – projekt UC160.** Projekt ustawy o wykonywaniu pracy za pośrednictwem cyfrowych platform pracy trafia do wykazu prac rządu i do konsultacji. Szczegóły: [Polska nie zdąży z dyrektywą](/artykul/p54-dyrektywa-platformowa-polska-nie-zdazy-na-2-grudnia).\n- **7 sierpnia – zlot PZPA.** Związek zrzesza 20 firm, dwa razy więcej niż rok wcześniej. Szczegóły: [PZPA](/artykul/p58-pzpa-podwoil-liczbe-czlonkow-zwiazek-partnerow-aplikacyjnych-przed-ust).\n- **14 sierpnia – Uber i Pony.ai.** Partnerzy zapowiadają robotaxi w czterech kolejnych miastach Europy i flotę ponad 2000 aut.\n- **24 sierpnia – Flow Apps w PZPA.**\n- **25 sierpnia – Waymo w Monachium.** Pierwszy rynek firmy w UE; przejazdy komercyjne do końca 2027 r., jeśli będą zgody. Szczegóły: [robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-testuje-berlin-i-madryt-w-).\n- **Sierpień – Rada Dialogu Społecznego** omawia projekt ustawy platformowej."
       ],
       "sources": [
         "MRPiPS — Projekt ustawy platformowej w wykazie prac legislacyjnych — https://www.gov.pl/web/rodzina/projekt-ustawy-platformowej-wpisany-do-wykazu-prac-legislacyjnych-rzadu-jeszcze-w-tym-tygodniu-trafi-do-konsultacji-publicznych",
@@ -1199,7 +1208,7 @@ const PRO = {
         "Dziś pojazd dopuszczony do testów w jednym państwie może nie mieć zgody tuż za granicą, bo każde państwo prowadzi pilotaże według własnych reguł. Wspólne procedury mają pozwolić operatorom uzyskać zgodę raz i testować w kilku krajach.",
         "> Deklaracja to kierunek polityczny, nie prawo. Ramy dopuszczeń AV dopiero powstaną, a wpływ na polski rynek przewozów to perspektywa kilku lat.",
         "## Kontekst rynkowy",
-        "W tym samym tygodniu w Londynie zapowiedziano start usług robotaxi m.in. Waymo, Wayve z Uberem i Apollo Go (Baidu). Uber i Bolt zawierają partnerstwa z firmami AV, m.in. Pony.ai, WeRide i Momentą, z myślą o Madrycie, Monachium i Zagrzebiu. Aktualny stan wdrożeń opisujemy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce).",
+        "W tym samym tygodniu w Londynie zapowiedziano start usług robotaxi m.in. Waymo, Wayve z Uberem i Apollo Go (Baidu). Uber i Bolt zawierają partnerstwa z firmami AV, m.in. Pony.ai, WeRide i Momentą, z myślą o Madrycie, Monachium i Zagrzebiu. Aktualny stan wdrożeń opisujemy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-testuje-berlin-i-madryt-w-).",
         "## Dla polskiego rynku",
         "Warto śledzić nabór CEF (szansa dla polskich miast i firm na finansowanie miejsc testów), stanowisko Ministerstwa Infrastruktury wobec wspólnych ram UE i ewentualne polskie pilotaże. Firmy przewozowe muszą też określić swoją rolę w nowym modelu: operator floty, pośrednik czy dostawca infrastruktury."
       ],
@@ -1315,7 +1324,7 @@ const PRO = {
       "body": [
         "Kierowcy i kurierzy to najliczniejsza grupa niezależnych pracowników platform w Polsce – przekonuje partner flotowy Natviol w materiale partnerskim w serwisie Infor.pl. Firma argumentuje, że praca wymagająca fizycznej obecności i mobilności pozostaje w dużej mierze poza zasięgiem automatyzacji.",
         "Natviol przyznaje, że robotaxi i zautomatyzowane dostawy to realna perspektywa. W horyzoncie najbliższych lat branża ma jednak potrzebować więcej kierowców niż dotąd.",
-        "> To stanowisko firmy, która zatrudnia kierowców i kurierów, opublikowane jako materiał partnera. Stan wdrożeń robotaxi w Europie opisujemy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce)."
+        "> To stanowisko firmy, która zatrudnia kierowców i kurierów, opublikowane jako materiał partnera. Stan wdrożeń robotaxi w Europie opisujemy w tekście [Robotaxi w Europie](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-testuje-berlin-i-madryt-w-)."
       ],
       "hot": true,
       "author": "Redakcja PRO.portaltaxi.pl",
@@ -1505,16 +1514,19 @@ const PRO = {
         "## Obowiązek powrotu (Rückkehrpflicht)",
         "Zgodnie z § 49 ust. 4 ustawy o przewozie osób (PBefG) pojazd wynajmu z kierowcą musi po wykonaniu zlecenia wrócić do siedziby firmy, chyba że w drodze przyjmie nowe zlecenie. Generuje to puste przebiegi, których taksówka nie ma.",
         "## Wyrok BGH z 3 czerwca 2026 r.",
-        "Federalny Trybunał Sprawiedliwości (BGH, sygn. I ZR 123/25) potwierdził, że auta zamawiane przez Ubera muszą po każdym kursie wracać do bazy – podaje serwis LTO. Wcześniej urzędy cofały zezwolenia za powtarzające się naruszenia tej zasady (jednej firmie cofnięto cztery zezwolenia).",
+        "Federalny Trybunał Sprawiedliwości (BGH, sygn. I ZR 123/25) [utrzymał obowiązek powrotu do bazy](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026100.html?nn=373478). Pozwaną była firma wykonująca przejazdy Uber X, a nie Uber. Odpowiada ona także za naruszenia swojego podwykonawcy. Trybunał uznał sprawę za czysto krajową, dlatego nie zastosował unijnej swobody przedsiębiorczości. Ocena sytuacji transgranicznej pozostaje otwarta. Wcześniej urzędy cofały zezwolenia za powtarzające się naruszenia tej zasady (jednej firmie cofnięto cztery zezwolenia).",
         "## Wpływ na ekonomikę floty",
         "Im dalej baza od centrum, tym więcej nieodpłatnych kilometrów. O opłacalności decyduje więc nie tylko prowizja, ale i szczegóły przepisów.",
-        "> W październiku 2026 r. sąd administracyjny w Monachium wstrzymał miejskie ceny minimalne dla tych samych przewozów – [szczegóły](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta)."
+        "> W październiku 2026 r. sąd administracyjny w Monachium wstrzymał miejskie ceny minimalne dla tych samych przewozów – [szczegóły](/artykul/p67-monachium-sad-wstrzymal-ceny-minimalne-dla-ubera-i-bolta). Podobne spory toczyły się w Essen i Kolonii – [przegląd](/artykul/p80-niemcy-powrot-do-bazy-utrzymany-ceny-minimalne-wstrzymane-w-trzech-mia).",
+        "> Aktualizacja 25.12.2026: doprecyzowaliśmy, kto był pozwanym i czego wyrok nie rozstrzyga."
       ],
       "sources": [
+        "Bundesgerichtshof — komunikat prasowy 100/2026, sprawa I ZR 123/25, 3.06.2026 — https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026100.html?nn=373478",
         "LTO — BGH: Uber muss nach Fahrt zurück zum Betriebsgelände (sygn. I ZR 123/25) — https://www.lto.de/recht/nachrichten/n/bgh-izr12325-rueckkehr-mietwagen-uber-taxis-betriebsgelaende",
         "taxi heute — Verstöße gegen die Rückkehrpflicht wiegen immer schwer (PBefG) — https://www.taxi-heute.de/de/news/personenbefoerderungsrecht-auch-pbefg_verstoesse-gegen-die-rueckkehrpflicht-wiegen-immer-schwer-22781.html",
         "Juraarchiv — Rückkehrpflicht für Mietwagenanbieter: BGH-Entscheidung, EU-Kontext und Folgen — https://www.juraarchiv.de/rueckkehrpflicht-fuer-mietwagenanbieter-bgh-entscheidung-eu-kontext-und-folgen-fuer-die-branche/"
       ],
+      "updated": "2026-12-25T04:30:00+01:00",
       "imgCaption": "Ilustracja wygenerowana przez AI"
     },
     {
@@ -2352,7 +2364,7 @@ const PRO = {
       "date": "6 maja 2026",
       "read": 2,
       "body": [
-        "> Aktualizacja 9 grudnia 2026 r.: ten przegląd łączy cztery wcześniejsze wpisy z 6 maja 2026 r. Stan robotaxi w Europie w listopadzie opisujemy w tekście [Robotaxi w Europie: Zagrzeb jeździ, Monachium i Madryt w kolejce](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-i-madryt-w-kolejce).",
+        "> Aktualizacja 9 grudnia 2026 r.: ten przegląd łączy cztery wcześniejsze wpisy z 6 maja 2026 r. Stan robotaxi w Europie opisujemy w tekście [Robotaxi w Europie: Zagrzeb jeździ, Monachium testuje, Berlin i Madryt w kolejce](/artykul/p66-robotaxi-w-europie-zagrzeb-jezdzi-monachium-testuje-berlin-i-madryt-w-).",
         "## Co pisały media",
         "- **Rzeczpospolita (Cyfrowa):** według ustaleń dziennika Eternis planuje jeszcze w 2026 r. zakup pojazdów autonomicznych i pierwsze testy w Polsce. Umożliwia to nowelizacja Prawa o ruchu drogowym podpisana w grudniu 2025 r. i wchodząca w życie pod koniec czerwca 2026 r. Uber także analizuje polski rynek ([rp.pl](https://cyfrowa.rp.pl/globalne-interesy/art44314931-taksowki-bez-kierowcow-wyjada-na-polskie-ulice-szykuje-sie-przelom)).\n- **Spider's Web:** Bolt rozwija współpracę z Nvidią, Pony.ai i Stellantisem i zapowiada 100 tys. robotaxi do 2035 r. ([spidersweb.pl](https://spidersweb.pl/2026/05/taksowki-autonomiczne-w-polsce.html)).\n- **Interia (GeekWeek):** nowelizacja tworzy ramy prawne dla testów pojazdów zautomatyzowanych; 35 proc. Polaków deklaruje pozytywne nastawienie do tej technologii ([interia.pl](https://geekweek.interia.pl/transport/news-robotaxi-nad-wisla-taksowki-bez-kierowcy-wyjada-jeszcze-w-ty,nId,23473343)).\n- **Business Insider Polska:** za „Rzeczpospolitą” pisze, że pierwsze autonomiczne taksówki mogą pojawić się na polskich drogach przed końcem 2026 r.; wśród liderów wymienia Waymo, Zoox i Baidu ([biznesinfo.pl](https://www.biznesinfo.pl/taksowki-bez-kierowcy-wyjada-na-polskie-ulice-jeszcze-w-2026-r-rozpocznie-sie-nowa-era-js-wem-060506)).",
         "## Co z tego wynika dla flot",

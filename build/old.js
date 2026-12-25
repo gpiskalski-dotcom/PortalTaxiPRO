@@ -12,7 +12,7 @@ p35: {
   title: 'Robotaxi w Polsce: co pisały media w maju 2026 r. Eternis, Bolt i nowelizacja Prawa o ruchu drogowym',
   lead: 'Na początku maja 2026 r. kilka redakcji opisało plany testów pojazdów autonomicznych w Polsce po nowelizacji Prawa o ruchu drogowym. Zebraliśmy cztery teksty w jednym przeglądzie i dodaliśmy aktualizację z listopada.',
   body: [
-    '> Aktualizacja 9 grudnia 2026 r.: ten przegląd łączy cztery wcześniejsze wpisy z 6 maja 2026 r. Stan robotaxi w Europie w listopadzie opisujemy w tekście [Robotaxi w Europie: Zagrzeb jeździ, Monachium i Madryt w kolejce](@p66).',
+    '> Aktualizacja 9 grudnia 2026 r.: ten przegląd łączy cztery wcześniejsze wpisy z 6 maja 2026 r. Stan robotaxi w Europie opisujemy w tekście [Robotaxi w Europie: Zagrzeb jeździ, Monachium testuje, Berlin i Madryt w kolejce](@p66).',
     '## Co pisały media',
     '- **Rzeczpospolita (Cyfrowa):** według ustaleń dziennika Eternis planuje jeszcze w 2026 r. zakup pojazdów autonomicznych i pierwsze testy w Polsce. Umożliwia to nowelizacja Prawa o ruchu drogowym podpisana w grudniu 2025 r. i wchodząca w życie pod koniec czerwca 2026 r. Uber także analizuje polski rynek ([rp.pl](https://cyfrowa.rp.pl/globalne-interesy/art44314931-taksowki-bez-kierowcow-wyjada-na-polskie-ulice-szykuje-sie-przelom)).\n- **Spider\'s Web:** Bolt rozwija współpracę z Nvidią, Pony.ai i Stellantisem i zapowiada 100 tys. robotaxi do 2035 r. ([spidersweb.pl](https://spidersweb.pl/2026/05/taksowki-autonomiczne-w-polsce.html)).\n- **Interia (GeekWeek):** nowelizacja tworzy ramy prawne dla testów pojazdów zautomatyzowanych; 35 proc. Polaków deklaruje pozytywne nastawienie do tej technologii ([interia.pl](https://geekweek.interia.pl/transport/news-robotaxi-nad-wisla-taksowki-bez-kierowcy-wyjada-jeszcze-w-ty,nId,23473343)).\n- **Business Insider Polska:** za „Rzeczpospolitą” pisze, że pierwsze autonomiczne taksówki mogą pojawić się na polskich drogach przed końcem 2026 r.; wśród liderów wymienia Waymo, Zoox i Baidu ([biznesinfo.pl](https://www.biznesinfo.pl/taksowki-bez-kierowcy-wyjada-na-polskie-ulice-jeszcze-w-2026-r-rozpocznie-sie-nowa-era-js-wem-060506)).',
     '## Co z tego wynika dla flot',
@@ -178,6 +178,7 @@ a7: {
 },
 a8: require('./old_a8.js'),
 a9: {
+  updated: '2026-12-25T04:30:00+01:00',
   title: 'Niemcy: obowiązek powrotu do bazy. Jak prawo ogranicza Ubera i Bolta',
   lead: 'Niemiecka ustawa o przewozie osób nakłada na wynajem pojazdu z kierowcą, w którym działają Uber i Bolt, obowiązek powrotu do bazy po każdym kursie. W czerwcu 2026 r. Federalny Trybunał Sprawiedliwości potwierdził tę zasadę.',
   body: [
@@ -185,10 +186,17 @@ a9: {
     '## Obowiązek powrotu (Rückkehrpflicht)',
     'Zgodnie z § 49 ust. 4 ustawy o przewozie osób (PBefG) pojazd wynajmu z kierowcą musi po wykonaniu zlecenia wrócić do siedziby firmy, chyba że w drodze przyjmie nowe zlecenie. Generuje to puste przebiegi, których taksówka nie ma.',
     '## Wyrok BGH z 3 czerwca 2026 r.',
-    'Federalny Trybunał Sprawiedliwości (BGH, sygn. I ZR 123/25) potwierdził, że auta zamawiane przez Ubera muszą po każdym kursie wracać do bazy – podaje serwis LTO. Wcześniej urzędy cofały zezwolenia za powtarzające się naruszenia tej zasady (jednej firmie cofnięto cztery zezwolenia).',
+    'Federalny Trybunał Sprawiedliwości (BGH, sygn. I ZR 123/25) [utrzymał obowiązek powrotu do bazy](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026100.html?nn=373478). Pozwaną była firma wykonująca przejazdy Uber X, a nie Uber. Odpowiada ona także za naruszenia swojego podwykonawcy. Trybunał uznał sprawę za czysto krajową, dlatego nie zastosował unijnej swobody przedsiębiorczości. Ocena sytuacji transgranicznej pozostaje otwarta. Wcześniej urzędy cofały zezwolenia za powtarzające się naruszenia tej zasady (jednej firmie cofnięto cztery zezwolenia).',
     '## Wpływ na ekonomikę floty',
     'Im dalej baza od centrum, tym więcej nieodpłatnych kilometrów. O opłacalności decyduje więc nie tylko prowizja, ale i szczegóły przepisów.',
-    '> W październiku 2026 r. sąd administracyjny w Monachium wstrzymał miejskie ceny minimalne dla tych samych przewozów – [szczegóły](@p67).',
+    '> W październiku 2026 r. sąd administracyjny w Monachium wstrzymał miejskie ceny minimalne dla tych samych przewozów – [szczegóły](@p67). Podobne spory toczyły się w Essen i Kolonii – [przegląd](@p80).',
+    '> Aktualizacja 25.12.2026: doprecyzowaliśmy, kto był pozwanym i czego wyrok nie rozstrzyga.',
+  ],
+  sources: [
+    'Bundesgerichtshof — komunikat prasowy 100/2026, sprawa I ZR 123/25, 3.06.2026 — https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026100.html?nn=373478',
+    'LTO — BGH: Uber muss nach Fahrt zurück zum Betriebsgelände (sygn. I ZR 123/25) — https://www.lto.de/recht/nachrichten/n/bgh-izr12325-rueckkehr-mietwagen-uber-taxis-betriebsgelaende',
+    'taxi heute — Verstöße gegen die Rückkehrpflicht wiegen immer schwer (PBefG) — https://www.taxi-heute.de/de/news/personenbefoerderungsrecht-auch-pbefg_verstoesse-gegen-die-rueckkehrpflicht-wiegen-immer-schwer-22781.html',
+    'Juraarchiv — Rückkehrpflicht für Mietwagenanbieter: BGH-Entscheidung, EU-Kontext und Folgen — https://www.juraarchiv.de/rueckkehrpflicht-fuer-mietwagenanbieter-bgh-entscheidung-eu-kontext-und-folgen-fuer-die-branche/',
   ],
 },
 a10: {
