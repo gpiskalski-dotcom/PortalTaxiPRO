@@ -42,7 +42,10 @@ const enCaption = (id, s) => {
 // Dopiski redakcyjne w źródłach; tytuły źródeł zostają w oryginale.
 const SOURCE_NOTES = [
   [/\(stan na ([\d.]+)\)/g, '(as of $1)'], [/\(dostęp ([\d.]+)\)/g, '(accessed $1)'], [/\(po grecku\)/g, '(in Greek)'],
-  ['tekst ustawy (numer w Zbierce zákonov do potwierdzenia)', 'Act No. 262/2026 Z. z., full text (in Slovak)'],
+  ['ustawa 262/2026 Z.z.', 'Act No. 262/2026 Z. z., full text (in Slovak)'],
+  ['komunikat prasowy 100/2026, sprawa I ZR 123/25', 'press release 100/2026, case I ZR 123/25 (in German)'], ['(sygn. I ZR 123/25)', '(case I ZR 123/25)'],
+  ['Pony.ai i Verne wchodzą do Niemiec', 'Pony.ai and Verne enter Germany'], ['testy robotaxi Ubera i Momenty w Monachium', 'Uber and Momenta robotaxi tests in Munich (in German)'],
+  ['Pony.ai i Uber rozszerzają współpracę, grudzień 2026', 'Pony.ai and Uber expand their cooperation, December 2026'], ['Uber i WeRide rozszerzają współpracę na Londyn', 'Uber and WeRide extend their cooperation to London'],
   ['Analiza własna PRO.portaltaxi.pl na podstawie danych operatorów (szacunki, nie dane rejestrowe).', 'PRO.portaltaxi.pl analysis based on information from operators (estimates, not registry data).'],
   ['Analiza własna PRO.portaltaxi.pl na podstawie danych operatorów (model i szacunki).', 'PRO.portaltaxi.pl analysis based on information from operators (model and estimates).'],
   ['ustawa 5290/2026, art. 67', 'Law 5290/2026, Article 67'], ['komunikat o strajku', 'strike announcement'],

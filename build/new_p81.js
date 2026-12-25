@@ -20,7 +20,7 @@ module.exports = {
     '## Co to oznacza dla flot',
     'W Berlinie operatorem ma być wyspecjalizowana firma, a Uber jednym z dwóch kanałów zamawiania. Obsługa aut autonomicznych może więc stać się osobną działalnością, wymagającą własnych zezwoleń; to wniosek redakcji. Ogłoszenia nie mówią o udziale dotychczasowych partnerów flotowych Ubera.',
     'W krótkim terminie projekty nie zmieniają podaży przejazdów w Berlinie, ponieważ testy mają być niekomercyjne. O przejściu do płatnej usługi zdecyduje zezwolenie na regularną eksploatację. Liczby aut dla Berlina ani cen firmy nie podały w materiałach, z których korzystaliśmy.',
-    'W obu komunikatach nie znaleźliśmy planów dla Polski. O deklaracji wspólnych testów, którą podpisała także Polska, pisaliśmy [w osobnym tekście](@p52). Wcześniejsze projekty zebraliśmy w tekście [Robotaxi w Europie](@p66) (stan na 4.11.2026).',
+    'W obu komunikatach nie znaleźliśmy planów dla Polski. O deklaracji wspólnych testów, którą podpisała także Polska, pisaliśmy [w osobnym tekście](@p52). Wcześniejsze projekty zebraliśmy w tekście [Robotaxi w Europie](@p66) (stan na 24.12.2026).',
     'Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 24.12.2026.'
   ],
   sources: [
