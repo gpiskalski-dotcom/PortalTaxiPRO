@@ -60,8 +60,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "9 December 2026",
-      "img": "pro/n-live-dyrektywa-bolt-warszawa.jpg",
-      "imgCaption": "Car with Bolt markings in Warsaw, 31 May 2024 (archive photo, illustrative). Photo: Raf24 / Wikimedia Commons, CC BY 4.0",
+      "img": "pro/c-bruksela-komisja.jpg",
+      "imgCaption": "The Berlaymont, seat of the European Commission in Brussels, August 2024 (illustrative). Photo: Cbliu / Wikimedia Commons, CC BY-SA 4.0",
       "hot": true,
       "live": true,
       "updated": "2026-12-24T23:15:00+01:00",
@@ -142,7 +142,7 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "6 November 2026",
-      "img": "pro/komiks-flota-miasto.jpg",
+      "img": "pro/i-warszawa-ruch.jpg",
       "featured": false,
       "hot": true,
       "author": "PRO.portaltaxi.pl editorial team",
@@ -209,7 +209,8 @@ window.PRO_EN = {
         "Directive (EU) 2024/2831, EUR-Lex — https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202402831",
         "National Bank of Poland – EUR mid rate, table 216/A/NBP/2026 of 5.11.2026."
       ],
-      "read": 9
+      "read": 9,
+      "imgCaption": "Photo: own materials"
     },
     {
       "id": "p77",
@@ -695,7 +696,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "19 November 2026",
-      "img": "pro/n-pzpa-raport-taxi-warszawa.jpg",
+      "img": "pro/c-sejm-wiejska.jpg",
+      "imgCaption": "The Sejm building on Wiejska Street in Warsaw, April 2026 (illustrative). Photo: Januszk57 / Wikimedia Commons, CC BY-SA 4.0",
       "hot": true,
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Polish fleet partners want a register of intermediaries and a PLN 600,000 guarantee: what the PZPA report proposes",
@@ -1261,7 +1263,8 @@ window.PRO_EN = {
         "przeglad-prasy"
       ],
       "date": "19 June 2026",
-      "img": "pro/komiks-urzad.jpg",
+      "img": "pro/i-kolejka-urzad.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "IBRiS poll: 84 per cent want taxi drivers from abroad to pass a Polish driving test",
       "lead": "83.9 per cent of respondents in an IBRiS poll believe that every taxi driver should pass a driving test in Poland. The poll for the daily Rzeczpospolita came after the crash in Ząbki, amid a debate on stricter requirements for drivers from abroad.",
@@ -1290,7 +1293,8 @@ window.PRO_EN = {
         "regulacje-ue"
       ],
       "date": "15 June 2026",
-      "img": "uploads/av-robotaxi-pe.png",
+      "img": "pro/komiks-regulacje-ue.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "17 EU countries back joint robotaxi testing. Poland is among the signatories",
       "lead": "On 8 June 2026 in Luxembourg, transport ministers of 17 EU countries, including Poland, signed a declaration supporting cross-border testing of autonomous vehicles. The European Commission has allocated EUR 20 million for testing infrastructure.",
@@ -1326,7 +1330,8 @@ window.PRO_EN = {
         "regulacje-ue"
       ],
       "date": "11 June 2026",
-      "img": "uploads/przeglad-nowe-zasady.png",
+      "img": "pro/c-ministerstwo-infrastruktury.jpg",
+      "imgCaption": "Seat of the Ministry of Infrastructure in Warsaw, 2007 (illustrative). Photo: Marcin Białek / Wikimedia Commons, CC BY-SA 3.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Licence with verification: Poland to tighten rules for foreign taxi drivers",
       "lead": "The Ministry of Infrastructure has announced that taxi drivers from outside the EU and EFTA will have to present a criminal-record certificate from their country of origin as well. Today a certificate from the Polish register is enough.",
@@ -1353,7 +1358,8 @@ window.PRO_EN = {
         "przeglad-prasy"
       ],
       "date": "9 June 2026",
-      "img": "uploads/jazda-deszcz-warszawa.png",
+      "img": "pro/c-zabki-ulica.jpg",
+      "imgCaption": "Powstańców Street in Ząbki, 2009 (illustrative). Photo: geo573 / Wikimedia Commons, CC BY 3.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Fatal crash in Ząbki reopens the debate on the safety of app-based rides",
       "lead": "A driver on an app-based ride made a U-turn just before a junction in Ząbki near Warsaw; two people died. Lawyers quoted by the daily Rzeczpospolita say that swift suspension of licences for breaches would be more effective than tests.",
@@ -1379,7 +1385,8 @@ window.PRO_EN = {
         "przeglad-prasy"
       ],
       "date": "9 June 2026",
-      "img": "pro/real-byd-taxi.png",
+      "img": "pro/c-byd-seal-u.jpg",
+      "imgCaption": "BYD Seal U DM-i, May 2025 (illustrative). Photo: Alexander Migl / Wikimedia Commons, CC BY-SA 4.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "BYD Seal U DM-i after 40,000 km as a taxi: a driver's experience",
       "lead": "A driver working with Freenow covered 40,000 km in half a year in a Chinese plug-in hybrid. Speaking to the magazine Auto Świat, the driver praises its durability and comfort. For fleets, it is one of the first documented cases of a BYD in Polish passenger transport.",
@@ -1410,7 +1417,8 @@ window.PRO_EN = {
         "przeglad-prasy"
       ],
       "date": "2 June 2026",
-      "img": "uploads/rynek-skrzyzowanie-warszawa.png",
+      "img": "pro/c-kurier-warszawa.jpg",
+      "imgCaption": "Bicycle courier in Warsaw, 2011 (illustrative). Photo: Artur Kuczmarski / Wikimedia Commons, CC BY-SA 3.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Natviol: driving and courier work are resistant to AI. What the fleet partner's material says",
       "lead": "In sponsored material published on Infor.pl, the fleet company Natviol argues that drivers and couriers are the largest group of independent platform workers and that their work cannot be automated in the coming years.",
@@ -1435,7 +1443,8 @@ window.PRO_EN = {
         "analizy"
       ],
       "date": "31 May 2026",
-      "img": "pro/komiks-flota-miasto.jpg",
+      "img": "pro/c-mechanik-warsztat.jpg",
+      "imgCaption": "Suspension repair in a car workshop (illustrative). Photo: Shixart1985 (cropped) / Wikimedia Commons, CC BY 2.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Fleet operating costs are rising faster than fares. Operators are cutting margins",
       "lead": "Insurance for passenger transport vehicles, servicing and depreciation are rising faster than fares. We estimate the cost of running a hybrid in intensive use at about PLN 0.72 per km. This is an estimate, not registry data.",
@@ -1468,7 +1477,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "31 May 2026",
-      "img": "pro/komiks-regulacje-ue.jpg",
+      "img": "pro/i-flaga-ue-parlament.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Presumption of employment: what the Platform Work Directive changes for operators",
       "lead": "Directive 2024/2831 shifts the burden of proof to the platform: if the facts indicate direction and control, the relationship is presumed to be an employment relationship. For the Polish model of working through fleet partners, this tests the whole arrangement. The implementation deadline is 2 December 2026.",
@@ -1507,6 +1517,7 @@ window.PRO_EN = {
       ],
       "date": "30 May 2026",
       "img": "pro/komiks-kontrola.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Licences, inspections and intermediaries' duties: liability after Poland's \"lex Uber\"",
       "lead": "The amendments known as \"lex Uber\" require intermediaries to verify drivers in person, check them in the driver register and archive documents. Breaches carry high penalties. Bill UD431 provides for further duties but lower penalties.",
@@ -1542,7 +1553,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "28 May 2026",
-      "img": "pro/komiks-urzad.jpg",
+      "img": "pro/c-katowice-metropolia.jpg",
+      "imgCaption": "Aerial view of central Katowice, April 2026 (illustrative). Photo: Adrian Tync / Wikimedia Commons, CC BY-SA 4.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Metropolitan taxi licences are back under discussion in Poland. An end to the licence-area trap?",
       "lead": "A Polish taxi licence is valid in the area of one municipality, so in metropolitan areas a driver can easily risk a fine. The idea of licences covering whole metropolitan areas is back in the debate. The law already allows agreements between municipalities.",
@@ -1610,7 +1622,8 @@ window.PRO_EN = {
         "rynki-zagraniczne"
       ],
       "date": "5 June 2026",
-      "img": "pro/cover-zagranica-3.png",
+      "img": "pro/n-monachium-ceny.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Germany: the return-to-base obligation. How the law constrains Uber and Bolt",
       "lead": "Germany's Passenger Transport Act requires vehicles hired with a driver, the category in which Uber and Bolt operate, to return to base after every trip. In June 2026 the Federal Court of Justice confirmed this rule.",
@@ -1641,7 +1654,8 @@ window.PRO_EN = {
         "rynki-zagraniczne"
       ],
       "date": "25 May 2026",
-      "img": "pro/cover-zagranica-4.png",
+      "img": "pro/c-hanower-protest.jpg",
+      "imgCaption": "Taxi drivers’ protest in Hanover, 28 March 2019 (illustrative). Photo: C.Suthorn / Wikimedia Commons, CC BY-SA 4.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Transport protests in Western Europe: two fronts, taxi drivers and app drivers",
       "lead": "In Germany and Spain, both taxi drivers demanding equal rules for all and app drivers protesting against commissions and low payouts are taking to the streets. Similar tensions can be seen in Poland.",
@@ -1674,7 +1688,8 @@ window.PRO_EN = {
         "analizy"
       ],
       "date": "31 May 2026",
-      "img": "pro/komiks-przeglad-rynek.jpg",
+      "img": "pro/i-aplikacja-telefon.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Press review: Poland's ride-hailing market in the Jagiellonian Institute report",
       "lead": "The Jagiellonian Institute valued the Polish ride-hailing market at PLN 2.5 billion in 2022 and forecast about PLN 4.7 billion for 2025. According to the daily Rzeczpospolita, over 70 per cent of taxi rides are ordered through apps.",
@@ -1706,7 +1721,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "1 June 2026",
-      "img": "pro/komiks-flota.jpg",
+      "img": "pro/c-taksometr.jpg",
+      "imgCaption": "Taximeter in a Polish taxi, 2013 (illustrative). Photo: MOs810 / Wikimedia Commons, CC BY-SA 3.0",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Taxi fleet profitability in 2026: an estimate of the break-even point per vehicle",
       "lead": "With an estimated cost of about PLN 0.72 per km and commissions of 28–31 per cent of turnover, a vehicle breaks even at around PLN 3,500 of weekly turnover. This is our model, not registry data.",
@@ -1736,7 +1752,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "29 May 2026",
-      "img": "pro/komiks-elektryczne.jpg",
+      "img": "pro/i-elektryk-ladowanie.jpg",
+      "imgCaption": "AI-generated illustration",
       "author": "PRO.portaltaxi.pl editorial team",
       "title": "Electric cars in taxi fleets: when an EV starts to pay off",
       "lead": "Energy from a home charger on a night tariff costs about PLN 7–10 per 100 km. However, the high purchase price and charging time, which in the taxi business means lost working hours, move the break-even point further away.",
@@ -1817,8 +1834,8 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "9 December 2026",
-      "img": "pro/n-live-dyrektywa-bolt-warszawa.jpg",
-      "imgCaption": "Car with Bolt markings in Warsaw, 31 May 2024 (archive photo, illustrative). Photo: Raf24 / Wikimedia Commons, CC BY 4.0",
+      "img": "pro/c-bruksela-komisja.jpg",
+      "imgCaption": "The Berlaymont, seat of the European Commission in Brussels, August 2024 (illustrative). Photo: Cbliu / Wikimedia Commons, CC BY-SA 4.0",
       "hot": true,
       "live": true,
       "updated": "2026-12-24T23:15:00+01:00",
@@ -1899,7 +1916,7 @@ window.PRO_EN = {
         "rynek-polski"
       ],
       "date": "6 November 2026",
-      "img": "pro/komiks-flota-miasto.jpg",
+      "img": "pro/i-warszawa-ruch.jpg",
       "featured": false,
       "hot": true,
       "author": "PRO.portaltaxi.pl editorial team",
@@ -1966,7 +1983,8 @@ window.PRO_EN = {
         "Directive (EU) 2024/2831, EUR-Lex — https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202402831",
         "National Bank of Poland – EUR mid rate, table 216/A/NBP/2026 of 5.11.2026."
       ],
-      "read": 9
+      "read": 9,
+      "imgCaption": "Photo: own materials"
     },
     {
       "id": "p77",

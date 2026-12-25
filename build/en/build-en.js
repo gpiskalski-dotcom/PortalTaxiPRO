@@ -30,6 +30,9 @@ const CAPTIONS = {
   'Ilustracja wygenerowana przez AI': 'AI-generated illustration',
   'Autonomiczny Jaguar I-Pace firmy Waymo w San Francisco, styczeń 2026 r. (ilustracyjne). Fot. 4300streetcar / Wikimedia Commons, CC BY 4.0': 'Autonomous Waymo Jaguar I-Pace in San Francisco, January 2026 (illustrative). Photo: 4300streetcar / Wikimedia Commons, CC BY 4.0',
 };
+// Podpisy ilustracji z build/images.js (wspólne dla PL i EN)
+const IMAGES = require('../images.js');
+Object.values(IMAGES).forEach((i) => { CAPTIONS[i.pl] = i.en; });
 const enCaption = (id, s) => {
   if (!s) return undefined;
   if (!CAPTIONS[s]) throw new Error('Brak tłumaczenia podpisu ilustracji (CAPTIONS) dla ' + id + ': ' + s);
@@ -143,6 +146,12 @@ front.forEach((h) => {
     hot: h.hot === 'true' || undefined, author: 'PRO.portaltaxi.pl editorial team', title: h.title, lead: h.lead, body: blocks,
     sources: sources.length ? sources : (p.sources || []).map(enSource), read: readMin(blocks), translated: h.translated || '24 December 2026',
   });
+});
+
+out.forEach((a) => {
+  const i = IMAGES[a.plId || a.id]; if (!i) return;
+  a.img = i.img; a.imgCaption = i.en;
+  delete a.imgHome; delete a.imgHomeCaption;
 });
 
 const byId = Object.fromEntries(out.map((a) => [a.id, a]));
