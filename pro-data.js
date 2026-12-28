@@ -1,4 +1,4 @@
-// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-25T03:10:25.557Z (build/build.js).
+// pro-data.js — treści PRO.portaltaxi.pl. Wygenerowano 2026-12-28T14:32:06.783Z (build/build.js).
 // Artykuł z polem pub (ISO) pojawia się w serwisie dopiero od tej chwili (harmonogram publikacji).
 
 const PRO = {
@@ -50,6 +50,116 @@ const PRO = {
     }
   ],
   "articles": [
+    {
+      "id": "p84",
+      "pub": "2026-12-28T15:32:00+01:00",
+      "date": "28 grudnia 2026",
+      "cat": "rynki-zagraniczne",
+      "cats": [
+        "rynki-zagraniczne",
+        "regulacje-ue"
+      ],
+      "img": "pro/n-austria-plag.jpg",
+      "imgCaption": "Grafika: PRO.portaltaxi.pl",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Austria: projekt zakłada domniemanie stosunku pracy z platformą, także przy pracy przez pośrednika",
+      "lead": "Austriackie ministerstwo pracy skierowało 10 grudnia do konsultacji projekt ustawy o pracy platformowej (Plattformarbeitsgesetz, PlAG). Jeżeli fakty wskażą na sterowanie pracą i jej kontrolę, będzie się domniemywać stosunek pracy z platformą, także gdy kierowca ma umowę z pośrednikiem. Obalić to domniemanie będzie mogła platforma albo pośrednik.",
+      "body": [
+        "Projekt ma wdrożyć dyrektywę (UE) 2024/2831 o pracy platformowej, na co państwa miały czas do 2 grudnia. Taxi nie wymienia z nazwy, ale [uzasadnienie](https://www.parlament.gv.at/dokument/XXVIII/ME/171/fname_1794766.pdf) podaje przewóz osób jako przykład usługi zamawianej przez platformę.",
+        "## Platforma, pośrednik i kierowca",
+        "Pośrednikiem jest podmiot, który ma umowę z platformą i z wykonującym pracę albo działa w łańcuchu podwykonawców ([§ 3 pkt 5](https://www.parlament.gv.at/dokument/XXVIII/ME/171/fnameorig_1794764.html)). Naszym zdaniem ta definicja może objąć partnerów flotowych.",
+        "Domniemanie z § 5 ma działać w postępowaniach administracyjnych i sądowych, z wyjątkiem karnych sądowych. Uzasadnienie zalicza do przesłanek między innymi uzależnianie przydziału zleceń od ocen i wskaźników akceptacji. Po stwierdzeniu stosunku pracy trzeba będzie ustalić, czy pracodawcą jest platforma, czy pośrednik (§ 4 ust. 2).",
+        "Projekt nie wprowadza ogólnej odpowiedzialności solidarnej. Według § 19 do obu podmiotów będzie można kierować tylko wybrane roszczenia, na przykład o informacje. Platformy i pośrednicy mają też zgłaszać pracę platformową ministerstwu (§ 6). Za brak zgłoszenia grozi do 20 tys. euro grzywny, a przy recydywie do 40 tys. euro (§ 37).",
+        "## Bolt chce wyłączenia dla taxi",
+        "Bolt złożył [opinię do projektu](https://www.parlament.gv.at/gegenstand/XXVIII/SNME/7739/) 21 grudnia. Proponuje, żeby ustawa nie obejmowała samego pośrednictwa w zamawianiu taxi, jeżeli koncesjonowany przedsiębiorca samodzielnie decyduje o pracy kierowców. Chce też wyłączyć domniemanie w postępowaniach podatkowych. Związek zawodowy ÖGB [popiera projekt](https://www.ots.at/presseaussendung/OTS_20261211_OTS0072/schluss-mit-scheinselbststaendigkeit-auf-knopfdruck), ale domaga się zablokowania obchodzenia przepisów przez wielostopniowe umowy i outsourcing.",
+        "## Co to oznacza dla flot",
+        "Projekt nie dotyczy umów w Polsce. Polski projekt UC160 także pozwala obalać domniemanie platformie lub pośrednikowi, ale przewiduje solidarną odpowiedzialność za obowiązki dotyczące danych, algorytmów i BHP oraz za część odszkodowań. Według stanu z 24 grudnia nie trafił jeszcze do Sejmu. Przebieg prac opisujemy [w tekście o wdrażaniu dyrektywy](/artykul/p71-wdrazanie-dyrektywy-platformowej-na-zywo-etap-prac-w-polsce-kto-juz-wd), a rozwiązania pięciu innych państw [w porównaniu platform i flot](/artykul/p76-platforma-czy-flota-kto-odpowiada-wobec-kierowcy-w-szesciu-panstwach-u).",
+        "Konsultacje trwają do 6 stycznia, a na stronie parlamentu opinie można składać do 7 stycznia 2027 r. Ustawa ma wejść w życie dzień po ogłoszeniu. Dla istniejących umów domniemanie obejmie tylko okres od tej daty (§ 42). Projekt może się jeszcze zmienić (stan na 28.12.2026).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 28.12.2026."
+      ],
+      "sources": [
+        "Parlament Austrii, projekt 171/ME, przebieg konsultacji — https://www.parlament.gv.at/gegenstand/XXVIII/ME/171",
+        "Tekst projektu PlAG — https://www.parlament.gv.at/dokument/XXVIII/ME/171/fnameorig_1794764.html",
+        "Uzasadnienie projektu — https://www.parlament.gv.at/dokument/XXVIII/ME/171/fname_1794766.pdf",
+        "Opinia Bolt ATX GmbH, 21.12.2026 — https://www.parlament.gv.at/gegenstand/XXVIII/SNME/7739/",
+        "Opinia Bolt ATX GmbH, pełny tekst — https://www.parlament.gv.at/PtWeb/api/s3serv/file/2ca5ae2f-b4c5-418c-af7b-2181c0d064dd",
+        "ÖGB, komunikat z 11.12.2026 — https://www.ots.at/presseaussendung/OTS_20261211_OTS0072/schluss-mit-scheinselbststaendigkeit-auf-knopfdruck",
+        "Polski projekt UC160, wersja z listopada 2026 r. (opis za tekstami PRO z 24.12.2026) — https://legislacja.rcl.gov.pl/docs//2/12413254/13219761/13219762/dokument809066.pdf"
+      ],
+      "read": 2
+    },
+    {
+      "id": "p83",
+      "pub": "2026-12-28T15:30:00+01:00",
+      "date": "28 grudnia 2026",
+      "cat": "autonomiczne",
+      "cats": [
+        "autonomiczne",
+        "rynki-zagraniczne"
+      ],
+      "img": "pro/n-robotaxi-waymo-2026.jpg",
+      "imgCaption": "Autonomiczny Jaguar I-Pace firmy Waymo w San Francisco, styczeń 2026 r. (ilustracyjne). Fot. 4300streetcar / Wikimedia Commons, CC BY 4.0",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Hamburg chce dopuścić po 100 robotaxi na operatora. W rozmowach Uber, Bolt i Tesla",
+      "lead": "Hamburg chce w pierwszym etapie dopuścić do ruchu po 100 robotaxi każdego operatora. Zapowiedział to senator ds. transportu Anjes Tjarks w rozmowie ze „Spieglem”, opublikowanej 23 grudnia. O spotkaniach z firmami mówi także hamburski urząd transportu, na który powołuje się NDR.",
+      "body": [
+        "Tego samego dnia swoje plany dla Berlina ogłosili Uber, Pony.ai i Verne, o czym pisaliśmy [w osobnym tekście](/artykul/p81-robotaxi-uber-z-pony-ai-i-verne-wybiera-berlin-a-z-weride-londyn). W Hamburgu nie ogłoszono na razie operatorów ani zezwoleń w ramach tego planu. Przygotowania mają ruszyć w 2027 r., a w autach będą początkowo kierowcy bezpieczeństwa. Osobne testy z pasażerami [prowadzi już od lipca Moia](https://www.cleanthinking.de/robotaxis-hamburg/), spółka Volkswagena.",
+        "W drugiej turze rozmów, w połowie grudnia, uczestniczyło [według Reutersa](https://www.onvista.de/news/2026/12-23-bericht-hamburg-will-100-robotaxis-zulassen-auch-tesla-im-gespraech-0-20-26596254) dziewięć firm: Tesla, Waymo, Uber, Lyft, Bolt, Moia, Sixt, Miles i Motor Ai. Obecni byli też hamburscy przedsiębiorcy taxi. Tjarks spodziewa się wniosków od kilku firm.",
+        "Podstawą testów ma być klauzula eksperymentalna niemieckiej ustawy o przewozie osób (Personenbeförderungsgesetz). Urząd [nie podał daty ich rozpoczęcia](https://www.ariva.de/news/roundup-robotaxis-in-deutschland-ruecken-naeher-12250573). Według NDR klauzula pozwala na testy trwające do pięciu lat, a pojazdy muszą mieć odpowiednie dopuszczenie. Zwiększenie flot ma zależeć między innymi od tego, czy robotaxi [ograniczą przejazdy prywatnymi autami](https://www.cleanthinking.de/robotaxis-hamburg/).",
+        "## Co to oznacza dla flot",
+        "Dla flot w Polsce zapowiedź nie ma bezpośrednich skutków. Trzej uczestnicy rozmów, czyli Uber, Bolt i Lyft (przez należący do niego Freenow), działają jednak także na polskim rynku.",
+        "W rozmowach uczestniczyły lokalne firmy taxi, ale ich roli w nowym planie nie podano. Udział branży taxi zakładał wcześniejszy list intencyjny miasta i Freenow by Lyft, [przedstawiony w styczniu](https://www.electrive.net/2026/01/29/freenow-by-lyft-will-robotaxis-nach-hamburg-bringen/). Nie wiadomo też, ilu operatorów miasto dopuści ani jakie będą zasady ustalania cen. Kolejnym krokiem mają być wnioski operatorów, a ich terminu nie podano (stan na 28.12.2026).",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 28.12.2026."
+      ],
+      "sources": [
+        "„Der Spiegel”, artykuł z wypowiedziami Anjesa Tjarksa, 23.12.2026 (dostęp płatny, przeczytany wstęp) — https://www.spiegel.de/mobilitaet/tesla-hamburg-will-100-robotaxis-auf-die-strassen-lassen-a-f145a72c-1b0d-4c52-9a74-4af77707f033",
+        "NDR, 23.12.2026 — https://www.ndr.de/nachrichten/hamburg/hamburg-will-mehrere-hundert-robotaxis-auf-strassen-testen,robotaxi-104.html",
+        "Reuters za onvista, 23.12.2026 — https://www.onvista.de/news/2026/12-23-bericht-hamburg-will-100-robotaxis-zulassen-auch-tesla-im-gespraech-0-20-26596254",
+        "dpa-AFX za Ariva, 23.12.2026 — https://www.ariva.de/news/roundup-robotaxis-in-deutschland-ruecken-naeher-12250573",
+        "Cleanthinking, 23.12.2026 (omówienie artykułu „Spiegla”, testy Moia) — https://www.cleanthinking.de/robotaxis-hamburg/",
+        "Electrive, 29.01.2026 (list intencyjny Hamburga i Freenow by Lyft) — https://www.electrive.net/2026/01/29/freenow-by-lyft-will-robotaxis-nach-hamburg-bringen/"
+      ],
+      "read": 2
+    },
+    {
+      "id": "p82",
+      "pub": "2026-12-28T15:28:00+01:00",
+      "date": "28 grudnia 2026",
+      "cat": "autonomiczne",
+      "cats": [
+        "autonomiczne",
+        "regulacje-ue"
+      ],
+      "img": "pro/c-bruksela-komisja.jpg",
+      "imgCaption": "Berlaymont, siedziba Komisji Europejskiej w Brukseli, sierpień 2024 r. (zdjęcie ilustracyjne). Fot. Cbliu / Wikimedia Commons, CC BY-SA 4.0",
+      "author": "Redakcja PRO.portaltaxi.pl",
+      "title": "Tesla Assisted Driving: państwa UE za, w Polsce system nadal niedostępny",
+      "lead": "Państwa UE poparły 15 grudnia dopuszczenie systemu Tesla Assisted Driving w całej Unii, ale zgoda jeszcze nie obowiązuje. Komisja Europejska musi formalnie przyjąć decyzję, a zapowiada to na styczeń. W Polsce kierowcy nie mogą na razie korzystać z systemu (stan na 28.12.2026).",
+      "body": [
+        "Za głosowały [22 państwa, a jedno się wstrzymało](https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-driving-system). Przeciw [nie był nikt](https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/). Po publikacji decyzji w Dzienniku Urzędowym UE holenderski urząd RDW [zmieni homologację](https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving), a Tesla roześle aktualizację. Przedstawiciel Komisji zapowiadał decyzję mniej więcej w połowie stycznia, a krok RDW około tygodnia później. Reuters podaje, że formalności mają się zakończyć do końca stycznia.",
+        "## Kierowca nadal odpowiada za jazdę",
+        "System, wcześniej sprzedawany jako FSD Supervised, nie jest robotaxi. To [wspomaganie kierowcy poziomu 2](https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/): może kierować, przyspieszać i hamować, ale przy prędkości ponad 130 km/h kierowca musi trzymać kierownicę. [Według RDW](https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving) za jazdę nadal odpowiada kierowca, a system jest dostępny tylko w autach z komputerem HW4 (AI4) lub nowszym.",
+        "Homologacja nie zmienia krajowych przepisów ruchu drogowego. Kierowcy nie skorzystają z systemu w krajach, których przepisy wymagają trzymania kierownicy, choć sprzedaż będzie tam dozwolona, mówi [urzędnik Komisji cytowany przez Agence Europe](https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-driving-system). Takie przepisy ma mniejszość państw UE, jednak w artykule ich nie wymieniono.",
+        "## Niemcy uznały homologację wcześniej, w Polsce decyzji brak",
+        "Niemcy [uznały holenderską homologację](https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html) 22 grudnia, przed decyzją Komisji. O takiej decyzji w Polsce nie znaleźliśmy informacji. W kwietniu Ministerstwo Infrastruktury odpisało czytelnikowi serwisu Elektrowoz, że [„nie planuje dokonania natychmiastowej akceptacji”](https://elektrowoz.pl/drogi/kiedy-tesla-fsd-supervised-w-polsce-ministerstwom-sie-nie-spieszy-najpierw-decyzje-na-forum-unijnym/). Według serwisu [LovEV](https://lovev.pl/tesla-fsd-polska-tdt/) Tesla złożyła wniosek 14 kwietnia, a Transportowy Dozór Techniczny analizował go jeszcze pod koniec września.",
+        "Tesla nie podała daty uruchomienia systemu w Polsce. Na [polskiej stronie](https://www.tesla.com/pl_PL/compare) zaznacza, że nie jest on jeszcze dostępny. Podaje tam cenę 420 zł miesięcznie, ale za pakiet Tesla Assisted Driving Basic, czyli węższy zestaw funkcji wspomagania. Ceny pełnego systemu dla Polski na tej stronie nie ma. W Niemczech abonament na pełny system [kosztuje 99 euro miesięcznie](https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/).",
+        "## Co to oznacza dla flot",
+        "System nie zastąpi kierowcy ani nie zwolni go z odpowiedzialności. Dla flot z Teslami istotna jest wersja komputera, ponieważ auta z HW3 nie są objęte zgodą.",
+        "Nie znaleźliśmy stanowisk ubezpieczycieli, firm leasingowych ani platform przewozowych o używaniu systemu w kursach z pasażerami. Naszym zdaniem floty powinny ustalić te warunki przed jego włączeniem, podobnie jak zasady korzystania z płatnego abonamentu przez kierowców.",
+        "Zastrzeżenie: tekst ma charakter informacyjny i nie stanowi porady prawnej. Źródła sprawdzone 28.12.2026."
+      ],
+      "sources": [
+        "RDW, wyjaśnienie dotyczące homologacji — https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "Niemieckie ministerstwo transportu (BMV), komunikat 118/2026 — https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+        "Tesla, polska strona z porównaniem modeli — https://www.tesla.com/pl_PL/compare",
+        "Agence Europe, 15.12.2026 — https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-driving-system",
+        "Reuters, 15.12.2026 — https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/",
+        "Electrive, 23.12.2026 — https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/",
+        "Elektrowoz, odpowiedź Ministerstwa Infrastruktury dla czytelnika, 17.04.2026 — https://elektrowoz.pl/drogi/kiedy-tesla-fsd-supervised-w-polsce-ministerstwom-sie-nie-spieszy-najpierw-decyzje-na-forum-unijnym/",
+        "LovEV, 30.09.2026 — https://lovev.pl/tesla-fsd-polska-tdt/"
+      ],
+      "read": 2
+    },
     {
       "id": "p77",
       "pub": "2026-12-24T23:05:00+01:00",

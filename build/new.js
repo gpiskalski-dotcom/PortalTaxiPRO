@@ -330,4 +330,7 @@ require('./new_p78.js'),
 require('./new_p79.js'),
 require('./new_p80.js'),
 require('./new_p81.js'),
+require('./new_p82.js'),
+require('./new_p83.js'),
+require('./new_p84.js'),
 ];
