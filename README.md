@@ -17,6 +17,7 @@ Branżowy serwis informacyjny B2B rynku taxi w Polsce (Portal Taxi). Serwis dla 
 | `pro-data.js` | treści PL — **generowane**, nie edytować ręcznie |
 | `pro-data-en.js`, `pro-i18n.js` | wersja EN (treści generowane + słownik UI) |
 | `build/` | generator treści: `build.js` (nowe `new.js` + przeredagowane `old.js` → `pro-data.js`; publikacja wg pola `pub`), `build/en/build-en.js` → `pro-data-en.js` |
+| `redakcja/`, `.claude/` | zespół agentów redakcyjnych: role i zasady (`redakcja/ZESPOL.md`), kontrola i wgrywanie szkiców (`redakcja/szkic.mjs`) |
 | `partner.html`, `logowanie-partnera.html` | logowanie i panel partnera (`/partner`) |
 | `cookie-consent.js`, `polityka-*.html`, `regulamin.html` | zgody (PostHog EU) i strony prawne |
 | `pro/`, `thumbs/pro/`, `uploads/` | obrazy: każdy obraz artykułu w 2 wersjach — `pro/<nazwa>` (~1100 px) i `thumbs/pro/<nazwa>` (540 px), nazwy ASCII bez spacji |
